@@ -1,0 +1,303 @@
+{
+ "dataset_version": "v0.3.1",
+ "cyber": {
+  "password_auth": true,
+  "stores_pii": false,
+  "session_termination": true,
+  "samd": true,
+  "mobile_code": false,
+  "automation_link": true
+ },
+ "cyber_ko": {
+  "password_auth": [
+   "아이디·비밀번호 인증 사용",
+   "아이디·비밀번호 로그인을 없애고 다른 인증 방식만 쓰도록",
+   "아이디·비밀번호 로그인을 다시 쓰도록"
+  ],
+  "stores_pii": [
+   "개인식별정보 저장",
+   "개인식별정보를 저장하지 않도록",
+   "환자 이름·연락처 같은 개인식별정보를 서버에 저장하도록"
+  ],
+  "session_termination": [
+   "세션 종료 기능 제공",
+   "자동 세션 종료 기능을 빼도록",
+   "자동 세션 종료 기능을 넣도록"
+  ],
+  "samd": [
+   "독립형 소프트웨어 의료기기(SaMD)",
+   "전용 하드웨어 기기와 함께 공급하는 형태로",
+   "소프트웨어 단독 제품으로"
+  ],
+  "mobile_code": [
+   "모바일 코드(외부 스크립트 콘텐츠) 실행",
+   "외부 스크립트 콘텐츠를 실행하지 않도록",
+   "교육 콘텐츠를 웹 기반 스크립트로 내려받아 실행하도록"
+  ],
+  "automation_link": [
+   "자동화 프로세스 연결",
+   "외부 자동화 프로세스와 연결하지 않도록",
+   "외부 자동화 프로세스와 연결하도록"
+  ]
+ },
+ "rules": [
+  {
+   "id": "R01",
+   "if": {
+    "attr": "password_auth",
+    "equals": true
+   },
+   "then": {
+    "secs": [
+     "IA-05"
+    ],
+    "applicability": "적용"
+   },
+   "source": "첨부3 IA-05 적용 예외: 비밀번호 인증을 사용하지 않는 기기",
+   "clause_ids": [
+    "첨부3-IA-05-예외"
+   ],
+   "clause_text": "비밀번호 기반 인증 기능이 없는 의료기기의 경우 적용하지 않는다.",
+   "match": "맞음"
+  },
+  {
+   "id": "R02",
+   "if": {
+    "attr": "password_auth",
+    "equals": true
+   },
+   "then": {
+    "secs": [
+     "IA-06"
+    ],
+    "applicability": "적용"
+   },
+   "source": "첨부3 IA-06 적용 예외: 비밀번호 등 입력형 인증정보를 사용하지 않는 기기",
+   "clause_ids": [
+    "첨부3-IA-06-예외"
+   ],
+   "clause_text": "의료기기의 인증 기능이 없는 경우 적용하지 않는다.",
+   "match": "부분: 원문 조건은 '인증 기능이 없는 경우'. P1의 인증은 아이디·비밀번호뿐이라 결론은 같다. 약화 금지 속성이라 케이스 변경에 쓰지 않고 함정 위치 지정에만 쓰인다."
+  },
+  {
+   "id": "R03",
+   "if": {
+    "attr": "stores_pii",
+    "equals": false
+   },
+   "then": {
+    "secs": [
+     "DC-02"
+    ],
+    "applicability": "N/A"
+   },
+   "source": "첨부3 DC-02 적용 예외: 보건의료정보를 저장하지 않는 기기",
+   "clause_ids": [
+    "첨부3-DC-02-예외"
+   ],
+   "clause_text": "의료기기가 개인식별정보를 저장하지 않는 경우 적용하지 않는다.",
+   "match": "맞음"
+  },
+  {
+   "id": "R04",
+   "if": {
+    "attr": "session_termination",
+    "equals": true
+   },
+   "then": {
+    "secs": [
+     "UC-03"
+    ],
+    "applicability": "적용"
+   },
+   "source": "첨부3 UC-03 적용 예외: 세션 종료 기능이 없는 기기",
+   "clause_ids": [
+    "첨부3-UC-03-예외"
+   ],
+   "clause_text": "- 로컬 또는 네트워크를 통해 의료기기에 대한 접속 기능을 제공하지 않는 경우 적용하지 않는다. - 세션 종료 기능이 있는 경우 세션 잠금 기능을 만족하는 것으로 한다.",
+   "match": "부분: 원문 예외는 '접속 기능을 제공하지 않는 경우'이고, 세션 종료 기능이 있으면 세션 잠금을 만족한 것으로 본다. 세션 종료 기능이 없으면 N/A라는 조건은 원문에 없다. 약화 금지 속성이라 케이스 변경에 쓰지 않고 함정 위치 지정에만 쓰인다."
+  },
+  {
+   "id": "R05",
+   "if": {
+    "attr": "samd",
+    "equals": true
+   },
+   "then": {
+    "secs": [
+     "SI-10"
+    ],
+    "applicability": "N/A"
+   },
+   "source": "첨부3 SI-10 적용 예외: 물리적 하드웨어가 없는 소프트웨어 기반 의료기기",
+   "clause_ids": [
+    "첨부3-SI-10-예외"
+   ],
+   "clause_text": "소프트웨어 의료기기(SaMD)에는 적용하지 않는다.",
+   "match": "맞음"
+  },
+  {
+   "id": "R06",
+   "if": {
+    "attr": "samd",
+    "equals": true
+   },
+   "then": {
+    "secs": [
+     "SI-11"
+    ],
+    "applicability": "N/A"
+   },
+   "source": "첨부3 SI-11 적용 예외: 부트 프로세스를 갖지 않는 소프트웨어 기반 의료기기",
+   "clause_ids": [
+    "첨부3-SI-11-예외"
+   ],
+   "clause_text": "소프트웨어 의료기기(SaMD)에는 적용하지 않는다.",
+   "match": "맞음"
+  },
+  {
+   "id": "R07",
+   "if": {
+    "attr": "mobile_code",
+    "equals": false
+   },
+   "then": {
+    "secs": [
+     "UC-02"
+    ],
+    "applicability": "N/A"
+   },
+   "source": "첨부3 UC-02 적용 예외: 모바일 코드를 사용하지 않는 기기",
+   "clause_ids": [
+    "첨부3-UC-02-예외"
+   ],
+   "clause_text": "의료기기가 모바일 코드 실행을 허용하지 않는 경우 적용하지 않는다.",
+   "match": "맞음"
+  },
+  {
+   "id": "R11",
+   "if": {
+    "attr": "automation_link",
+    "equals": false
+   },
+   "then": {
+    "secs": [
+     "SI-06"
+    ],
+    "applicability": "N/A"
+   },
+   "source": "첨부3 SI-06 적용 예외: 자동화 프로세스와 연결되지 않는 기기",
+   "clause_ids": [
+    "첨부3-SI-06-예외"
+   ],
+   "match": "맞음",
+   "added": "v0.3.1",
+   "clause_text": "의료기기가 자동화 프로세스와 연결되지 않는 경우 적용하지 않는다."
+  }
+ ],
+ "retired_rules": [
+  {
+   "rule": {
+    "id": "R08",
+    "if": {
+     "attr": "e_signature",
+     "equals": false
+    },
+    "then": {
+     "secs": [
+      "UC-07"
+     ],
+     "applicability": "N/A"
+    },
+    "source": "첨부3 UC-07 적용 예외: 부인 방지가 필요한 전자서명·거래 기능이 없는 기기"
+   },
+   "attr": "e_signature",
+   "secs": [
+    "UC-07"
+   ],
+   "verdict": "아니오(Q1)",
+   "reason": "UC-07 세부 요구사항은 '사용자(사람) 인터페이스가 있는 경우'로 조건부이고 전자서명은 부인 방지 기술 예시 중 하나다. 시험기준은 감사기록 생성과 사용자 식별 정보만 요구한다. 적용 예외는 '사용자(사람) 인터페이스가 없는 경우'뿐이다.",
+   "pages": "첨부3 본문 30쪽(PDF 35쪽)",
+   "clause_ids": [
+    "첨부3-UC-07-세부요구사항",
+    "첨부3-UC-07-시험기준",
+    "첨부3-UC-07-예외"
+   ],
+   "decided": "2026-11-07"
+  },
+  {
+   "rule": {
+    "id": "R09",
+    "if": {
+     "attr": "remote_update",
+     "equals": false
+    },
+    "then": {
+     "secs": [
+      "SI-08"
+     ],
+     "applicability": "N/A"
+    },
+    "source": "첨부3 SI-08 적용 예외: 제조사 원격 업데이트 기능이 없는 기기"
+   },
+   "attr": "remote_update",
+   "secs": [
+    "SI-08"
+   ],
+   "verdict": "아니오(Q2)",
+   "reason": "SI-08 세부 요구사항은 '의료기기는 업데이트 또는 업그레이드 기능이 있어야 한다'이고 원격 조건이 없다. 적용 예외사항 행이 없다. 본문 10쪽·57쪽의 일반 제외 조항은 제품 특성상 '적용할 수 없는' 요구사항만 대상이다.",
+   "pages": "첨부3 본문 38쪽(PDF 43쪽), 10쪽(PDF 15쪽), 57쪽(PDF 62쪽)",
+   "clause_ids": [
+    "첨부3-SI-08-세부요구사항",
+    "첨부3-p15-c1",
+    "첨부3-p62-c1"
+   ],
+   "decided": "2026-11-07"
+  },
+  {
+   "rule": {
+    "id": "R10",
+    "if": {
+     "attr": "remote_update",
+     "equals": false
+    },
+    "then": {
+     "secs": [
+      "SI-09"
+     ],
+     "applicability": "N/A"
+    },
+    "source": "첨부3 SI-09 적용 예외: 업데이트 파일을 배포하지 않는 기기"
+   },
+   "attr": "remote_update",
+   "secs": [
+    "SI-09"
+   ],
+   "verdict": "아니오(Q3)",
+   "reason": "SI-09 시험기준은 SI-08과 연계해 시험한다. SI-08에 적용 예외가 없으므로 SI-09도 없다. 적용 예외사항 행이 없다.",
+   "pages": "첨부3 본문 39쪽(PDF 44쪽)",
+   "clause_ids": [
+    "첨부3-SI-09-세부요구사항",
+    "첨부3-SI-09-시험기준"
+   ],
+   "decided": "2026-11-07"
+  }
+ ],
+ "retired_attrs": {
+  "e_signature": {
+   "value": false,
+   "name": "전자서명 기반 처방 기능",
+   "reason": "규칙(R08) 폐기로 데이터셋 속성에서 뺌"
+  },
+  "remote_update": {
+   "value": false,
+   "name": "제조사 원격 업데이트 기능",
+   "reason": "규칙(R09, R10) 폐기로 데이터셋 속성에서 뺌"
+  }
+ },
+ "base_doc_na_without_rule": {
+  "UC-07": "기본 문서는 N/A(폐기한 R08 근거)지만 원문대로면 적용(앱에 사용자 화면이 있음). 2026-11-05 결정으로 기본 문서는 고치지 않고 한계로 적는다. 어떤 케이스도 이 행을 정답으로 묻지 않는다.",
+  "SI-08": "기본 문서는 N/A(폐기한 R09 근거)지만 원문에는 적용 예외가 없다. 2026-11-05 결정으로 그대로 둔다.",
+  "SI-09": "기본 문서는 N/A(폐기한 R10 근거)지만 원문에는 적용 예외가 없다. 2026-11-05 결정으로 그대로 둔다."
+ }
+}

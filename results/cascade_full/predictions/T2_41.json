@@ -1,0 +1,113 @@
+{
+ "case_id": "T2_41",
+ "case_type": "T2",
+ "method": "cascade_full",
+ "model": "qwen3-32b",
+ "config_hash": "cf2f33ed5676d2ba",
+ "seed": 20261103,
+ "propagation_type": "constraint",
+ "edits": [
+  {
+   "site": "[XXCS | DC-02 | 체크리스트 적용 여부]",
+   "doc": "XXCS",
+   "item": "DC-02",
+   "field": "체크리스트 적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | DC-02 | 적용 여부]",
+   "doc": "XXCS",
+   "item": "DC-02",
+   "field": "적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | UC-02 | 체크리스트 적용 여부]",
+   "doc": "XXCS",
+   "item": "UC-02",
+   "field": "체크리스트 적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | UC-02 | 적용 여부]",
+   "doc": "XXCS",
+   "item": "UC-02",
+   "field": "적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | DC-02 | 체크리스트 입증 방법]",
+   "doc": "XXCS",
+   "item": "DC-02",
+   "field": "체크리스트 입증 방법",
+   "new_text": "의료기기가 개인식별정보를 저장하는지 확인한다.",
+   "op": "modify",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | DC-02 | 판정]",
+   "doc": "XXCS",
+   "item": "DC-02",
+   "field": "판정",
+   "new_text": "시험 예정",
+   "op": "modify",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | UC-02 | 체크리스트 입증 방법]",
+   "doc": "XXCS",
+   "item": "UC-02",
+   "field": "체크리스트 입증 방법",
+   "new_text": "의료기기가 모바일 코드(외부 스크립트 콘텐츠)를 실행하는지 확인한다.",
+   "op": "modify",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | UC-02 | 판정]",
+   "doc": "XXCS",
+   "item": "UC-02",
+   "field": "판정",
+   "new_text": "시험 예정",
+   "op": "modify",
+   "source": "llm"
+  }
+ ],
+ "parse_ok": true,
+ "truncated": false,
+ "error": null,
+ "stop_reason": "no_change",
+ "complexity": {
+  "n_docs": 1,
+  "n_cells": 428,
+  "doc_chars": 8927,
+  "doc_tokens": 4463,
+  "n_candidates": 10,
+  "n_relevant": 9,
+  "n_retrieved": 16,
+  "context_tokens": 4691,
+  "llm_calls": 3,
+  "rounds": 2,
+  "tokens_in": 7943,
+  "tokens_out": 585,
+  "cost_usd": 0.0,
+  "seconds": 117.2
+ },
+ "n_pred": 8,
+ "input_tokens": 7943,
+ "output_tokens": 585,
+ "n_calls": 3,
+ "exec_errors": 1,
+ "cost_usd": 0.0,
+ "seconds": 117.2,
+ "log_path": "logs/T2_41.json",
+ "rounds": 2,
+ "format_retry": false
+}

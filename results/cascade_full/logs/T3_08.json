@@ -1,0 +1,105 @@
+{
+ "case_id": "T3_08",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 384,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 1,
+   "doc_chars": 10788
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "candidates": 8,
+   "units": 0,
+   "relevant": 8,
+   "by_kind": {
+    "delete": 5,
+    "unlink": 3
+   }
+  },
+  "editor": {
+   "targets": 0,
+   "structural": 8,
+   "edits": 8
+  }
+ },
+ "llm_calls": 0,
+ "calls": [],
+ "tokens_in": 0,
+ "tokens_out": 0,
+ "cost_usd": 0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 8,
+   "exec_errors": 0,
+   "tokens": 0,
+   "sites": [
+    "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | Req. 12 | 기준#p1]",
+    "[MDSR | Req. 12 | 기준#p2]",
+    "[MDSR | Req. 12 | 목적]",
+    "[MDSR | Req. 12 | 설명]",
+    "[MDSR | Req. 12 | 제목]",
+    "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]"
+   ],
+   "issue_list": []
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T3_08/input/MDSR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T3_08/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "work/cascade_full/T3_08/round0/MDSR.docx",
+  "work/cascade_full/T3_08/final/MDSR.docx"
+ ],
+ "violations": [],
+ "seconds": 0.452,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T3_08/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 1,
+  "n_cells": 384,
+  "doc_chars": 10788,
+  "doc_tokens": 5394,
+  "n_candidates": 8,
+  "n_relevant": 8,
+  "n_retrieved": 0,
+  "context_tokens": 0,
+  "llm_calls": 0,
+  "rounds": 1,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost_usd": 0,
+  "seconds": 0.45
+ }
+}

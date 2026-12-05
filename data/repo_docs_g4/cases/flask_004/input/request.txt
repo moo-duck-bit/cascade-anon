@@ -1,0 +1,1 @@
+CONTRIBUTING.rst 'Running the testsuite'의 값을 py.test에서 pytest(으)로 변경한다.

@@ -1,0 +1,1 @@
+README.rst 'Requests: HTTP for Humans'의 값을 https://pypi.python.org/pypi/requests에서 https://pypi.org/project/requests/(으)로 변경한다.

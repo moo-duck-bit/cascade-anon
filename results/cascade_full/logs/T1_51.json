@@ -1,0 +1,179 @@
+{
+ "case_id": "T1_51",
+ "config_hash": "31fb367887edac80",
+ "stages": {
+  "graph": {
+   "cells": 384,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 1,
+   "doc_chars": 10788
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 2301,
+   "candidates": 5,
+   "units": 5,
+   "relevant": 5,
+   "by_kind": {
+    "value": 3,
+    "origin": 2
+   }
+  },
+  "editor": {
+   "context_chars": 3010,
+   "exec_errors": 0,
+   "targets": 5,
+   "structural": 0,
+   "edits": 5
+  }
+ },
+ "llm_calls": 2,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1412,
+   "tokens_out": 268,
+   "seconds": 23.923,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 1876,
+   "tokens_out": 455,
+   "seconds": 39.625,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 3288,
+ "tokens_out": 723,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 5,
+   "exec_errors": 0,
+   "tokens": 4011,
+   "sites": [
+    "[MDSR | 3.4 일반적 제한 | 본문#p1]",
+    "[MDSR | Req. 1 | 기준#p2]",
+    "[MDSR | Req. 1 | 설명]",
+    "[MDSR | Req. 2 | 기준#p1]",
+    "[MDSR | Req. 2 | 설명]"
+   ],
+   "issue_list": []
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_51/input/MDSR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_51/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_51/round0/MDSR.docx",
+  "work/cascade_full/T1_51/final/MDSR.docx"
+ ],
+ "violations": [],
+ "seconds": 64.007,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_51/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | 3.4 일반적 제한 | 본문#p1]"
+    ],
+    "relevant": true,
+    "reason": "5회 이상 로그인 실패 시 계정 잠금에 대한 값이 포함되어 있으며, 변경 요청과 동일한 사실을 다룬다."
+   },
+   {
+    "id": 1,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 1 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "5회 이상 로그인 시도 실패 시 추가 인증 절차를 수행해야 한다는 사실이 포함되어 있으며, 변경 요청과 동일한 사실을 다룬다."
+   },
+   {
+    "id": 2,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 1 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "5회 이상 로그인 시도 실패 시 추가 인증 절차가 실행된다는 사실이 포함되어 있으며, 변경 요청과 동일한 사실을 다룬다."
+   },
+   {
+    "id": 3,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 2 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "5번 로그인 실패 시 계정 잠금에 대한 값이 포함되어 있으며, 변경 요청과 동일한 사실을 다룬다."
+   },
+   {
+    "id": 4,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 2 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "5회 이상 로그인 실패 시 계정 잠금에 대한 값이 포함되어 있으며, 변경 요청과 동일한 사실을 다룬다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 1,
+  "n_cells": 384,
+  "doc_chars": 10788,
+  "doc_tokens": 5394,
+  "n_candidates": 5,
+  "n_relevant": 5,
+  "n_retrieved": 0,
+  "context_tokens": 3288,
+  "llm_calls": 2,
+  "rounds": 1,
+  "tokens_in": 3288,
+  "tokens_out": 723,
+  "cost_usd": 0.0,
+  "seconds": 64.01
+ }
+}

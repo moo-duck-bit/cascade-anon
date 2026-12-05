@@ -1,0 +1,117 @@
+{
+ "case_id": "T3_21",
+ "config_hash": "31fb367887edac80",
+ "stages": {
+  "graph": {
+   "cells": 975,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 3,
+   "doc_chars": 24729
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "candidates": 14,
+   "units": 0,
+   "relevant": 14,
+   "by_kind": {
+    "delete": 8,
+    "unlink": 6
+   }
+  },
+  "editor": {
+   "targets": 0,
+   "structural": 14,
+   "edits": 14
+  }
+ },
+ "llm_calls": 0,
+ "calls": [],
+ "tokens_in": 0,
+ "tokens_out": 0,
+ "cost_usd": 0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 14,
+   "exec_errors": 0,
+   "tokens": 0,
+   "sites": [
+    "[MDDR | Req. 14 | 설계#p1]",
+    "[MDDR | Req. 14 | 설계#p2]",
+    "[MDDR | Req. 14 | 설계#p3]",
+    "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | Req. 14 | 기준#p1]",
+    "[MDSR | Req. 14 | 기준#p2]",
+    "[MDSR | Req. 14 | 목적]",
+    "[MDSR | Req. 14 | 설명]",
+    "[MDSR | Req. 14 | 제목]",
+    "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]",
+    "[XXCS | IA-07 | 해당 요구사항]",
+    "[XXCS | RA-03 | 해당 요구사항]",
+    "[XXCS | SI-05 | 해당 요구사항]"
+   ],
+   "issue_list": []
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T3_21/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T3_21/input/MDDR.docx",
+  "data/sleepcoach_v0.3.1/cases/T3_21/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T3_21/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "work/cascade_full/T3_21/round0/MDSR.docx",
+  "work/cascade_full/T3_21/round0/MDDR.docx",
+  "work/cascade_full/T3_21/round0/XXCS.docx",
+  "work/cascade_full/T3_21/final/MDSR.docx",
+  "work/cascade_full/T3_21/final/MDDR.docx",
+  "work/cascade_full/T3_21/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 1.031,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T3_21/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 3,
+  "n_cells": 975,
+  "doc_chars": 24729,
+  "doc_tokens": 12364,
+  "n_candidates": 14,
+  "n_relevant": 14,
+  "n_retrieved": 0,
+  "context_tokens": 0,
+  "llm_calls": 0,
+  "rounds": 1,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost_usd": 0,
+  "seconds": 1.03
+ }
+}

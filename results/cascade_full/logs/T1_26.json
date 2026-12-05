@@ -1,0 +1,263 @@
+{
+ "case_id": "T1_26",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 812,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 2,
+   "doc_chars": 19715
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 3087,
+   "candidates": 9,
+   "units": 9,
+   "relevant": 9,
+   "by_kind": {
+    "origin": 2,
+    "value": 3,
+    "trace": 4
+   }
+  },
+  "editor": {
+   "context_chars": 3398,
+   "exec_errors": 0,
+   "targets": 9,
+   "structural": 0,
+   "edits": 9
+  }
+ },
+ "llm_calls": 3,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1853,
+   "tokens_out": 498,
+   "seconds": 44.223,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 2075,
+   "tokens_out": 693,
+   "seconds": 61.099,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 2846,
+   "tokens_out": 633,
+   "seconds": 54.565,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 6774,
+ "tokens_out": 1824,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 2,
+   "real_issues": 2,
+   "by_type": {
+    "V6": 2
+   },
+   "edits": 9,
+   "exec_errors": 0,
+   "tokens": 5119,
+   "sites": [
+    "[MDSR | Req. 100 | 기준#p1]",
+    "[MDSR | Req. 100 | 설명]",
+    "[MDSR | Req. 101 | 기준#p1]",
+    "[MDSR | Req. 101 | 기준#p2]",
+    "[MDSR | Req. 101 | 설명]",
+    "[XXCS | RA-02 | 시험방법#p2]",
+    "[XXCS | RA-02 | 확인결과#p2]",
+    "[XXCS | SI-01 | 시험방법#p2]",
+    "[XXCS | SI-01 | 확인결과#p3]"
+   ],
+   "issue_list": [
+    {
+     "type": "V6",
+     "site": "[MDSR | Req. 101 | 설명]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 120분이(가) 없음"
+    },
+    {
+     "type": "V6",
+     "site": "[XXCS | SI-01 | 확인결과#p3]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 120분이(가) 없음"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "issues": 2,
+   "real_issues": 2,
+   "by_type": {
+    "V6": 2
+   },
+   "edits": 9,
+   "tokens": 8598,
+   "unchanged": true
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_26/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T1_26/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_26/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_26/round0/MDSR.docx",
+  "work/cascade_full/T1_26/round0/XXCS.docx",
+  "work/cascade_full/T1_26/final/MDSR.docx",
+  "work/cascade_full/T1_26/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 161.464,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_26/final",
+  "final_issues": {
+   "V6": 2
+  },
+  "structural_deficit": 0,
+  "consistency_regression": 2
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 100 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "바뀌는 사실인 '동기화 주기'의 값인 60분이 칸에 명시되어 있으며, 이는 출발 요구사항의 설명에 해당한다."
+   },
+   {
+    "id": 1,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 100 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "동기화 주기 60분이 칸에 명시되어 있으며, 이는 바뀌는 사실을 포함한다."
+   },
+   {
+    "id": 2,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 101 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드의 60분 주기 업데이트는 동기화 주기와 관련된 사실을 포함하므로 변경 영향이 있다."
+   },
+   {
+    "id": 3,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 101 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "의료진이 60 분 이내의 최신 데이터를 조회하는 것은 동기화 주기와 직접적으로 관련된 사실이다."
+   },
+   {
+    "id": 4,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | SI-01 | 시험방법#p2]"
+    ],
+    "relevant": true,
+    "reason": "보안 시험에서 동기화 주기 60 분을 시험 조건으로 명시하고 있으므로 변경 영향이 있다."
+   },
+   {
+    "id": 5,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | RA-02 | 시험방법#p2]"
+    ],
+    "relevant": true,
+    "reason": "동기화 주기 60분 동안 백업 데이터 전송을 확인하는 시험이므로 변경 영향이 있다."
+   },
+   {
+    "id": 6,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | RA-02 | 확인결과#p2]"
+    ],
+    "relevant": true,
+    "reason": "동기화 주기 60 분 동안 데이터 전송을 확인하는 결과를 기술하고 있으므로 변경 영향이 있다."
+   },
+   {
+    "id": 7,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 101 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드의 1시간(60분) 주기 데이터 조회는 동기화 주기와 관련된 사실을 포함하므로 변경 영향이 있다."
+   },
+   {
+    "id": 8,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | SI-01 | 확인결과#p3]"
+    ],
+    "relevant": true,
+    "reason": "1시간 주기의 동기화가 명시되어 있으므로 변경 영향이 있다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_change",
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 812,
+  "doc_chars": 19715,
+  "doc_tokens": 9857,
+  "n_candidates": 9,
+  "n_relevant": 9,
+  "n_retrieved": 0,
+  "context_tokens": 3928,
+  "llm_calls": 3,
+  "rounds": 2,
+  "tokens_in": 6774,
+  "tokens_out": 1824,
+  "cost_usd": 0.0,
+  "seconds": 161.46
+ }
+}

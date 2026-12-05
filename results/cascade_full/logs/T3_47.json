@@ -1,0 +1,422 @@
+{
+ "case_id": "T3_47",
+ "config_hash": "31fb367887edac80",
+ "stages": {
+  "graph": {
+   "cells": 547,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 2,
+   "doc_chars": 15802
+  },
+  "retrieval": {
+   "calls": 1,
+   "chunks": 10,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "코골이 메모 사용자는 코골이에 관한 메모를 수면일기에 남길 수 있어야 하며, 앱은 메모의 길이와 허용 문자를 검증한 뒤 저장하여야 한다.",
+   "clause_ids": [
+    "첨부3-SI-05-세부요구사항",
+    "첨부3-p58-c1",
+    "첨부3-UC-07-시험기준",
+    "첨부3-UC-02-시험기준",
+    "첨부4-p12-c3",
+    "첨부5-p9-c1",
+    "첨부3-DC-02-세부요구사항",
+    "첨부4-p12-c4",
+    "첨부3-RA-04-세부요구사항",
+    "첨부3-DC-01-세부요구사항"
+   ]
+  },
+  "locator": {
+   "context_chars": 11479,
+   "candidates": 37,
+   "units": 27,
+   "relevant": 11,
+   "by_kind": {
+    "insert": 10,
+    "link": 1
+   }
+  },
+  "editor": {
+   "context_chars": 5185,
+   "exec_errors": 0,
+   "targets": 7,
+   "structural": 4,
+   "edits": 11
+  }
+ },
+ "llm_calls": 2,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 7029,
+   "tokens_out": 1482,
+   "seconds": 170.056,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 3241,
+   "tokens_out": 464,
+   "seconds": 59.544,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 10270,
+ "tokens_out": 1946,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 11,
+   "exec_errors": 0,
+   "tokens": 12216,
+   "sites": [
+    "[MDDR | Req. 19 | 번호]",
+    "[MDDR | Req. 19 | 설계#p1]",
+    "[MDDR | Req. 19 | 설계#p2]",
+    "[MDDR | Req. 19 | 설계#p3]",
+    "[MDSR | Req. 19 | 기준#p1]",
+    "[MDSR | Req. 19 | 기준#p2]",
+    "[MDSR | Req. 19 | 목적]",
+    "[MDSR | Req. 19 | 번호]",
+    "[MDSR | Req. 19 | 설명]",
+    "[MDSR | Req. 19 | 제목]",
+    "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+   ],
+   "issue_list": []
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T3_47/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T3_47/input/MDDR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T3_47/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T3_47/round0/MDSR.docx",
+  "work/cascade_full/T3_47/round0/MDDR.docx",
+  "work/cascade_full/T3_47/final/MDSR.docx",
+  "work/cascade_full/T3_47/final/MDDR.docx"
+ ],
+ "violations": [],
+ "seconds": 230.272,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T3_47/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "link",
+    "sec": "IA-01",
+    "sites": [
+     "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "사용자 식별 및 인증은 로그인과 관련된 요구사항에만 적용되며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 1,
+    "kind": "link",
+    "sec": "IA-02",
+    "sites": [
+     "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "계정 관리는 사용자 계정 생성 및 관리와 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 2,
+    "kind": "link",
+    "sec": "IA-03",
+    "sites": [
+     "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "식별정보 관리는 환자 정보와 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 3,
+    "kind": "link",
+    "sec": "IA-04",
+    "sites": [
+     "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "인증정보 관리는 로그인 및 인증 과정과 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 4,
+    "kind": "link",
+    "sec": "IA-05",
+    "sites": [
+     "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "비밀번호 강도 설정은 로그인 시 비밀번호 정책과 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 5,
+    "kind": "link",
+    "sec": "IA-06",
+    "sites": [
+     "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "인증정보에 대한 피드백은 로그인 시도 실패 시의 피드백과 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 6,
+    "kind": "link",
+    "sec": "IA-07",
+    "sites": [
+     "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "연속적인 로그인 시도 실패 시 로그인 제한은 로그인 보안과 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 7,
+    "kind": "link",
+    "sec": "IA-08",
+    "sites": [
+     "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "시스템 사용 알림 메시지는 시스템 사용 시의 알림과 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 8,
+    "kind": "link",
+    "sec": "UC-01",
+    "sites": [
+     "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "권한 부여는 사용자 권한 설정과 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 9,
+    "kind": "link",
+    "sec": "UC-03",
+    "sites": [
+     "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "세션 잠금은 세션 관리와 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 10,
+    "kind": "link",
+    "sec": "UC-04",
+    "sites": [
+     "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "감사기록 생성은 시스템 내 사용자 행동 추적과 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 11,
+    "kind": "link",
+    "sec": "UC-05",
+    "sites": [
+     "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "감사 처리 실패 대응은 감사 시스템의 오류 처리와 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 12,
+    "kind": "link",
+    "sec": "UC-06",
+    "sites": [
+     "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "타임스탬프는 감사기록에 시간 정보를 추가하는 것과 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 13,
+    "kind": "link",
+    "sec": "SI-01",
+    "sites": [
+     "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "통신에 대한 무결성 보장은 데이터 전송 시 무결성 보장을 위한 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 14,
+    "kind": "link",
+    "sec": "SI-02",
+    "sites": [
+     "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "악성코드로부터 보호는 앱 내 악성코드 실행 방지를 위한 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 15,
+    "kind": "link",
+    "sec": "SI-03",
+    "sites": [
+     "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "보안 기능 검증은 보안 기능 자체의 검증과 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 16,
+    "kind": "link",
+    "sec": "SI-04",
+    "sites": [
+     "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "소프트웨어 및 정보에 대한 무결성 점검은 시스템 전체의 무결성 점검과 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 17,
+    "kind": "link",
+    "sec": "SI-05",
+    "sites": [
+     "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "입력값 검증은 사용자 입력 데이터의 길이와 허용 문자 검증을 요구하며, 코골이 메모 기능의 핵심 요구사항과 직접적으로 관련됨"
+   },
+   {
+    "id": 18,
+    "kind": "link",
+    "sec": "SI-06",
+    "sites": [
+     "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "오류 시 사전 결정된 상태로 출력은 시스템 오류 처리와 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 19,
+    "kind": "link",
+    "sec": "SI-07",
+    "sites": [
+     "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "오류 처리는 시스템 오류 시의 대응과 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 20,
+    "kind": "link",
+    "sec": "DC-01",
+    "sites": [
+     "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "정보에 대한 기밀성 보장은 데이터 암호화와 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 21,
+    "kind": "link",
+    "sec": "DC-03",
+    "sites": [
+     "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "안전한 암호화 사용은 암호화 알고리즘 사용과 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 22,
+    "kind": "link",
+    "sec": "TRE-01",
+    "sites": [
+     "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "감사로그에 대한 비인가된 접근 제한은 감사 시스템 보안과 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 23,
+    "kind": "link",
+    "sec": "RA-01",
+    "sites": [
+     "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "서비스 거부 방지은 시스템의 안정성과 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 24,
+    "kind": "link",
+    "sec": "RA-02",
+    "sites": [
+     "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "의료기기 백업은 데이터 백업과 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 25,
+    "kind": "link",
+    "sec": "RA-03",
+    "sites": [
+     "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "의료기기 복구 및 재구성은 시스템 복구와 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   },
+   {
+    "id": 26,
+    "kind": "link",
+    "sec": "RA-04",
+    "sites": [
+     "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "네트워크 및 보안 구성 설정은 네트워크 설정과 관련된 요구사항이며, 코골이 메모 기능과 직접적인 관련이 없음"
+   }
+  ],
+  "anchors": {
+   "MDSR": "Req. 18",
+   "MDDR": "Req. 18"
+  },
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 547,
+  "doc_chars": 15802,
+  "doc_tokens": 7901,
+  "n_candidates": 37,
+  "n_relevant": 11,
+  "n_retrieved": 10,
+  "context_tokens": 10270,
+  "llm_calls": 2,
+  "rounds": 1,
+  "tokens_in": 10270,
+  "tokens_out": 1946,
+  "cost_usd": 0.0,
+  "seconds": 230.27
+ }
+}

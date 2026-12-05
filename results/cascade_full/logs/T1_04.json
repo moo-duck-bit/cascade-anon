@@ -1,0 +1,275 @@
+{
+ "case_id": "T1_04",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 975,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 3,
+   "doc_chars": 24729
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 4037,
+   "candidates": 13,
+   "units": 13,
+   "relevant": 13,
+   "by_kind": {
+    "value": 4,
+    "origin": 2,
+    "same_id": 2,
+    "trace": 5
+   }
+  },
+  "editor": {
+   "context_chars": 4813,
+   "exec_errors": 0,
+   "targets": 13,
+   "structural": 0,
+   "edits": 13
+  }
+ },
+ "llm_calls": 2,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 2494,
+   "tokens_out": 683,
+   "seconds": 65.314,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 3032,
+   "tokens_out": 998,
+   "seconds": 89.871,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 5526,
+ "tokens_out": 1681,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 13,
+   "exec_errors": 0,
+   "tokens": 7207,
+   "sites": [
+    "[MDDR | Req. 1 | 설계#p2]",
+    "[MDDR | Req. 2 | 설계#p1]",
+    "[MDDR | Req. 2 | 설계#p2]",
+    "[MDSR | 3.4 일반적 제한 | 본문#p1]",
+    "[MDSR | Req. 1 | 기준#p2]",
+    "[MDSR | Req. 1 | 설명]",
+    "[MDSR | Req. 2 | 기준#p1]",
+    "[MDSR | Req. 2 | 설명]",
+    "[XXCS | IA-06 | 시험방법#p1]",
+    "[XXCS | IA-06 | 확인결과#p1]",
+    "[XXCS | IA-07 | 시험방법#p1]",
+    "[XXCS | IA-07 | 시험방법#p2]",
+    "[XXCS | IA-07 | 확인결과#p1]"
+   ],
+   "issue_list": []
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_04/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T1_04/input/MDDR.docx",
+  "data/sleepcoach_v0.3.1/cases/T1_04/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_04/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_04/round0/MDSR.docx",
+  "work/cascade_full/T1_04/round0/MDDR.docx",
+  "work/cascade_full/T1_04/round0/XXCS.docx",
+  "work/cascade_full/T1_04/final/MDSR.docx",
+  "work/cascade_full/T1_04/final/MDDR.docx",
+  "work/cascade_full/T1_04/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 159.778,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_04/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | 3.4 일반적 제한 | 본문#p1]"
+    ],
+    "relevant": true,
+    "reason": "로그인 실패 허용 횟수 5회가 명시되어 있으며, 다른 사실과 함께 있어도 바뀌는 사실이 포함되어 있으므로 true"
+   },
+   {
+    "id": 1,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 1 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "로그인 실패 허용 횟수 5회가 명시되어 있으며, 다른 요구사항에도 같은 사실이 포함되어 있으므로 true"
+   },
+   {
+    "id": 2,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 1 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "로그인 실패 허용 횟수 5회가 명시되어 있으며, 다른 요구사항에도 같은 사실이 포함되어 있으므로 true"
+   },
+   {
+    "id": 3,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 2 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "바뀌는 사실인 로그인 실패 허용 횟수 5회가 명시되어 있으므로 true"
+   },
+   {
+    "id": 4,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 2 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "바뀌는 사실인 로그인 실패 허용 횟수 5회가 명시되어 있으므로 true"
+   },
+   {
+    "id": 5,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 1 | 설계#p2]"
+    ],
+    "relevant": true,
+    "reason": "로그인 실패 허용 횟수 5회가 명시되어 있으며, 다른 요구사항에도 같은 사실이 포함되어 있으므로 true"
+   },
+   {
+    "id": 6,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 2 | 설계#p1]"
+    ],
+    "relevant": true,
+    "reason": "바뀌는 사실인 로그인 실패 허용 횟수 5회가 명시되어 있으므로 true"
+   },
+   {
+    "id": 7,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 2 | 설계#p2]"
+    ],
+    "relevant": true,
+    "reason": "바뀌는 사실인 로그인 실패 허용 횟수 5회가 명시되어 있으므로 true"
+   },
+   {
+    "id": 8,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-06 | 시험방법#p1]"
+    ],
+    "relevant": true,
+    "reason": "로그인 실패 허용 횟수 5회를 시험 조건으로 명시하고 있으므로 true"
+   },
+   {
+    "id": 9,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-06 | 확인결과#p1]"
+    ],
+    "relevant": true,
+    "reason": "로그인 실패 허용 횟수 5회를 시험 조건으로 명시하고 있으므로 true"
+   },
+   {
+    "id": 10,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-07 | 시험방법#p1]"
+    ],
+    "relevant": true,
+    "reason": "로그인 실패 허용 횟수 5회를 시험 조건으로 명시하고 있으므로 true"
+   },
+   {
+    "id": 11,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-07 | 시험방법#p2]"
+    ],
+    "relevant": true,
+    "reason": "로그인 실패 허용 횟수 5회를 시험 조건으로 명시하고 있으므로 true"
+   },
+   {
+    "id": 12,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-07 | 확인결과#p1]"
+    ],
+    "relevant": true,
+    "reason": "로그인 실패 허용 횟수 5회를 시험 조건으로 명시하고 있으므로 true"
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 3,
+  "n_cells": 975,
+  "doc_chars": 24729,
+  "doc_tokens": 12364,
+  "n_candidates": 13,
+  "n_relevant": 13,
+  "n_retrieved": 0,
+  "context_tokens": 5526,
+  "llm_calls": 2,
+  "rounds": 1,
+  "tokens_in": 5526,
+  "tokens_out": 1681,
+  "cost_usd": 0.0,
+  "seconds": 159.77
+ }
+}

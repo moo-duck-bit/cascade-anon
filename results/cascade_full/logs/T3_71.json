@@ -1,0 +1,1210 @@
+{
+ "case_id": "T3_71",
+ "config_hash": "cf2f33ed5676d2ba",
+ "stages": {
+  "graph": {
+   "cells": 975,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 3,
+   "doc_chars": 24729
+  },
+  "retrieval": {
+   "calls": 3,
+   "chunks": 20
+  },
+  "locator": {
+   "context_chars": 14527,
+   "candidates": 76,
+   "units": 31,
+   "relevant": 28
+  },
+  "editor": {
+   "context_chars": 9668,
+   "exec_errors": 4,
+   "targets": 15,
+   "structural": 13,
+   "edits": 24
+  }
+ },
+ "llm_calls": 6,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 7059,
+   "tokens_out": 1012,
+   "seconds": 205.528,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 3498,
+   "tokens_out": 449,
+   "seconds": 49.507,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1953,
+   "tokens_out": 202,
+   "seconds": 22.97,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 2618,
+   "tokens_out": 425,
+   "seconds": 41.233,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 3543,
+   "tokens_out": 479,
+   "seconds": 81.073,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r2",
+   "calls": 1,
+   "tokens_in": 3441,
+   "tokens_out": 223,
+   "seconds": 31.886,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 22112,
+ "tokens_out": 2790,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 16,
+   "exec_errors": 0,
+   "tokens": 12018,
+   "sites": [
+    "[MDDR | Req. 19 | 번호]",
+    "[MDDR | Req. 19 | 설계#p1]",
+    "[MDDR | Req. 19 | 설계#p2]",
+    "[MDDR | Req. 19 | 설계#p3]",
+    "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | Req. 19 | 기준#p1]",
+    "[MDSR | Req. 19 | 기준#p2]",
+    "[MDSR | Req. 19 | 목적]",
+    "[MDSR | Req. 19 | 번호]",
+    "[MDSR | Req. 19 | 설명]",
+    "[MDSR | Req. 19 | 제목]",
+    "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]",
+    "[XXCS | DC-01 | 해당 요구사항]",
+    "[XXCS | DC-03 | 해당 요구사항]",
+    "[XXCS | UC-04 | 해당 요구사항]"
+   ],
+   "issue_list": [],
+   "part": 0
+  },
+  {
+   "round": 0,
+   "issues": 8,
+   "real_issues": 8,
+   "by_type": {
+    "V4": 4,
+    "E": 4
+   },
+   "edits": 8,
+   "exec_errors": 4,
+   "tokens": 17216,
+   "sites": [
+    "[XXCS | SI-10 | 적용 여부]",
+    "[XXCS | SI-10 | 체크리스트 입증 방법]",
+    "[XXCS | SI-10 | 체크리스트 적용 여부]",
+    "[XXCS | SI-10 | 판정]",
+    "[XXCS | SI-11 | 적용 여부]",
+    "[XXCS | SI-11 | 체크리스트 입증 방법]",
+    "[XXCS | SI-11 | 체크리스트 적용 여부]",
+    "[XXCS | SI-11 | 판정]"
+   ],
+   "issue_list": [
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 입증 방법]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 판정]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "E",
+     "site": "[MDSR | SI-10 | 소프트웨어 기능 요구사항 번호]",
+     "detail": "TargetError: 연결 칸은 set_cell로 바꿀 수 없습니다. add_link 또는 remove_link를 쓰세요."
+    },
+    {
+     "type": "E",
+     "site": "[XXCS | SI-10 | 해당 요구사항]",
+     "detail": "TargetError: 연결 칸은 set_cell로 바꿀 수 없습니다. add_link 또는 remove_link를 쓰세요."
+    },
+    {
+     "type": "E",
+     "site": "[MDSR | SI-11 | 소프트웨어 기능 요구사항 번호]",
+     "detail": "TargetError: 연결 칸은 set_cell로 바꿀 수 없습니다. add_link 또는 remove_link를 쓰세요."
+    },
+    {
+     "type": "E",
+     "site": "[XXCS | SI-11 | 해당 요구사항]",
+     "detail": "TargetError: 연결 칸은 set_cell로 바꿀 수 없습니다. add_link 또는 remove_link를 쓰세요."
+    }
+   ],
+   "part": 1
+  },
+  {
+   "round": 1,
+   "issues": 8,
+   "real_issues": 8,
+   "by_type": {
+    "V5": 4,
+    "E": 4
+   },
+   "edits": 12,
+   "exec_errors": 4,
+   "tokens": 21238,
+   "sites": [
+    "[XXCS | SI-10 | 적용 여부]",
+    "[XXCS | SI-10 | 체크리스트 입증 방법]",
+    "[XXCS | SI-10 | 체크리스트 적용 여부]",
+    "[XXCS | SI-10 | 판정]",
+    "[XXCS | SI-11 | 적용 여부]",
+    "[XXCS | SI-11 | 체크리스트 입증 방법]",
+    "[XXCS | SI-11 | 체크리스트 적용 여부]",
+    "[XXCS | SI-11 | 판정]",
+    "[XXCS | UC-07 | 적용 여부]",
+    "[XXCS | UC-07 | 체크리스트 입증 방법]",
+    "[XXCS | UC-07 | 체크리스트 적용 여부]",
+    "[XXCS | UC-07 | 판정]"
+   ],
+   "issue_list": [
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 체크리스트 적용 여부]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 체크리스트 입증 방법]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 적용 여부]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 판정]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "E",
+     "site": "[XXCS]",
+     "detail": "SiteNotFound: 연결 칸이 있는 항목 XXCS이(가) 없습니다."
+    },
+    {
+     "type": "E",
+     "site": "[XXCS]",
+     "detail": "SiteNotFound: 연결 칸이 있는 항목 XXCS이(가) 없습니다."
+    },
+    {
+     "type": "E",
+     "site": "[MDSR]",
+     "detail": "SiteNotFound: 연결 칸이 있는 항목 MDSR이(가) 없습니다."
+    },
+    {
+     "type": "E",
+     "site": "[MDSR]",
+     "detail": "SiteNotFound: 연결 칸이 있는 항목 MDSR이(가) 없습니다."
+    }
+   ],
+   "part": 1
+  },
+  {
+   "round": 2,
+   "issues": 4,
+   "real_issues": 4,
+   "by_type": {
+    "V4": 4
+   },
+   "edits": 8,
+   "exec_errors": 0,
+   "tokens": 24902,
+   "sites": [
+    "[XXCS | SI-10 | 적용 여부]",
+    "[XXCS | SI-10 | 체크리스트 입증 방법]",
+    "[XXCS | SI-10 | 체크리스트 적용 여부]",
+    "[XXCS | SI-10 | 판정]",
+    "[XXCS | SI-11 | 적용 여부]",
+    "[XXCS | SI-11 | 체크리스트 입증 방법]",
+    "[XXCS | SI-11 | 체크리스트 적용 여부]",
+    "[XXCS | SI-11 | 판정]"
+   ],
+   "issue_list": [
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 입증 방법]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 판정]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    }
+   ],
+   "part": 1
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T3_71/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T3_71/input/MDDR.docx",
+  "data/sleepcoach_v0.3.1/cases/T3_71/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T3_71/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T3_71/part0/round0/MDSR.docx",
+  "work/cascade_full/T3_71/part0/round0/MDDR.docx",
+  "work/cascade_full/T3_71/part0/round0/XXCS.docx",
+  "work/cascade_full/T3_71/part1/round0/MDSR.docx",
+  "work/cascade_full/T3_71/part1/round0/MDDR.docx",
+  "work/cascade_full/T3_71/part1/round0/XXCS.docx",
+  "work/cascade_full/T3_71/part1/round1/MDSR.docx",
+  "work/cascade_full/T3_71/part1/round1/MDDR.docx",
+  "work/cascade_full/T3_71/part1/round1/XXCS.docx",
+  "work/cascade_full/T3_71/part1/round2/MDSR.docx",
+  "work/cascade_full/T3_71/part1/round2/MDDR.docx",
+  "work/cascade_full/T3_71/part1/round2/XXCS.docx",
+  "work/cascade_full/T3_71/final/MDSR.docx",
+  "work/cascade_full/T3_71/final/MDDR.docx",
+  "work/cascade_full/T3_71/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 435.207,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T3_71/final",
+  "final_issues": {
+   "V4": 4
+  },
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "parts": [
+  {
+   "kind": "T3_add",
+   "stop_reason": "no_issues",
+   "stages": {
+    "retrieval": {
+     "calls": 1,
+     "chunks": 10,
+     "retriever": "hybrid",
+     "k": 10,
+     "query": "동거인 방해 기록 사용자는 동거인 때문에 잠을 깬 경우를 기록할 수 있어야 하며, 타인 정보가 담길 수 있는 이 기록은 기기 내부에 암호화된 형태로 저장되어야 한다.",
+     "clause_ids": [
+      "첨부3-DC-01-시험방법",
+      "첨부3-DC-02-세부요구사항",
+      "첨부3-IA-04-세부요구사항",
+      "첨부3-UC-07-시험기준",
+      "첨부3-p69-c1",
+      "첨부3-UC-07-세부요구사항",
+      "첨부4-p6-c2",
+      "첨부3-UC-07-시험방법",
+      "첨부3-RA-04-세부요구사항",
+      "첨부3-UC-03-세부요구사항"
+     ]
+    },
+    "locator": {
+     "context_chars": 11512,
+     "candidates": 64,
+     "units": 27,
+     "relevant": 16,
+     "by_kind": {
+      "insert": 10,
+      "link": 6
+     }
+    },
+    "editor": {
+     "context_chars": 5583,
+     "exec_errors": 0,
+     "targets": 7,
+     "structural": 9,
+     "edits": 16
+    }
+   },
+   "judgments": [
+    {
+     "id": 0,
+     "kind": "link",
+     "sec": "IA-01",
+     "sites": [
+      "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-01 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 사용자 식별 및 인증과 직접 관련되지 않음"
+    },
+    {
+     "id": 1,
+     "kind": "link",
+     "sec": "IA-02",
+     "sites": [
+      "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-02 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 계정 관리와 직접 관련되지 않음"
+    },
+    {
+     "id": 2,
+     "kind": "link",
+     "sec": "IA-03",
+     "sites": [
+      "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-03 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 식별정보 관리와 직접 관련되지 않음"
+    },
+    {
+     "id": 3,
+     "kind": "link",
+     "sec": "IA-04",
+     "sites": [
+      "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-04 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 인증정보 관리와 직접 관련되지 않음"
+    },
+    {
+     "id": 4,
+     "kind": "link",
+     "sec": "IA-05",
+     "sites": [
+      "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-05 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 비밀번호 강도 설정과 직접 관련되지 않음"
+    },
+    {
+     "id": 5,
+     "kind": "link",
+     "sec": "IA-06",
+     "sites": [
+      "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-06 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 인증정보에 대한 피드백과 직접 관련되지 않음"
+    },
+    {
+     "id": 6,
+     "kind": "link",
+     "sec": "IA-07",
+     "sites": [
+      "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-07 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 연속적인 로그인 시도 실패 시 로그인 제한과 직접 관련되지 않음"
+    },
+    {
+     "id": 7,
+     "kind": "link",
+     "sec": "IA-08",
+     "sites": [
+      "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-08 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 시스템 사용 알림 메시지와 직접 관련되지 않음"
+    },
+    {
+     "id": 8,
+     "kind": "link",
+     "sec": "UC-01",
+     "sites": [
+      "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | UC-01 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 권한 부여와 직접 관련되지 않음"
+    },
+    {
+     "id": 9,
+     "kind": "link",
+     "sec": "UC-03",
+     "sites": [
+      "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | UC-03 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 세션 잠금과 직접 관련되지 않음"
+    },
+    {
+     "id": 10,
+     "kind": "link",
+     "sec": "UC-04",
+     "sites": [
+      "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | UC-04 | 해당 요구사항]"
+     ],
+     "relevant": true,
+     "reason": "새로운 요구사항은 감사기록 생성과 관련이 있으며, 타인 정보 기록이 포함됨"
+    },
+    {
+     "id": 11,
+     "kind": "link",
+     "sec": "UC-05",
+     "sites": [
+      "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | UC-05 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 감사 처리 실패 대응과 직접 관련되지 않음"
+    },
+    {
+     "id": 12,
+     "kind": "link",
+     "sec": "UC-06",
+     "sites": [
+      "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | UC-06 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 타임스탬프와 직접 관련되지 않음"
+    },
+    {
+     "id": 13,
+     "kind": "link",
+     "sec": "SI-01",
+     "sites": [
+      "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-01 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 통신 무결성 보장과 직접 관련되지 않음"
+    },
+    {
+     "id": 14,
+     "kind": "link",
+     "sec": "SI-02",
+     "sites": [
+      "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-02 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 악성코드로부터 보호와 직접 관련되지 않음"
+    },
+    {
+     "id": 15,
+     "kind": "link",
+     "sec": "SI-03",
+     "sites": [
+      "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-03 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 보안 기능 검증과 직접 관련되지 않음"
+    },
+    {
+     "id": 16,
+     "kind": "link",
+     "sec": "SI-04",
+     "sites": [
+      "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-04 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 무결성 점검과 직접 관련되지 않음"
+    },
+    {
+     "id": 17,
+     "kind": "link",
+     "sec": "SI-05",
+     "sites": [
+      "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-05 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 입력값 검증과 직접 관련되지 않음"
+    },
+    {
+     "id": 18,
+     "kind": "link",
+     "sec": "SI-06",
+     "sites": [
+      "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-06 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 오류 시 출력 상태와 직접 관련되지 않음"
+    },
+    {
+     "id": 19,
+     "kind": "link",
+     "sec": "SI-07",
+     "sites": [
+      "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-07 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 오류 처리와 직접 관련되지 않음"
+    },
+    {
+     "id": 20,
+     "kind": "link",
+     "sec": "DC-01",
+     "sites": [
+      "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | DC-01 | 해당 요구사항]"
+     ],
+     "relevant": true,
+     "reason": "새로운 요구사항은 정보 기밀성 보장과 관련이 있으며, 암호화 저장이 명시됨"
+    },
+    {
+     "id": 21,
+     "kind": "link",
+     "sec": "DC-03",
+     "sites": [
+      "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | DC-03 | 해당 요구사항]"
+     ],
+     "relevant": true,
+     "reason": "새로운 요구사항은 안전한 암호화 사용과 관련이 있으며, 암호화 저장이 명시됨"
+    },
+    {
+     "id": 22,
+     "kind": "link",
+     "sec": "TRE-01",
+     "sites": [
+      "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | TRE-01 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 감사로그 접근 제한과 직접 관련되지 않음"
+    },
+    {
+     "id": 23,
+     "kind": "link",
+     "sec": "RA-01",
+     "sites": [
+      "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | RA-01 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 서비스 거부 방지와 직접 관련되지 않음"
+    },
+    {
+     "id": 24,
+     "kind": "link",
+     "sec": "RA-02",
+     "sites": [
+      "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | RA-02 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 의료기기 백업과 직접 관련되지 않음"
+    },
+    {
+     "id": 25,
+     "kind": "link",
+     "sec": "RA-03",
+     "sites": [
+      "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | RA-03 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 복구 및 재구성과 직접 관련되지 않음"
+    },
+    {
+     "id": 26,
+     "kind": "link",
+     "sec": "RA-04",
+     "sites": [
+      "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | RA-04 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 네트워크 및 보안 구성 설정과 직접 관련되지 않음"
+    }
+   ],
+   "anchors": {
+    "MDSR": "Req. 18",
+    "MDDR": "Req. 18"
+   },
+   "rule_info": {}
+  },
+  {
+   "kind": "T2",
+   "stop_reason": "max_rounds",
+   "stages": {
+    "retrieval": {
+     "calls": 2,
+     "chunks": 10,
+     "retriever": "hybrid",
+     "k": 10,
+     "query": "독립형 소프트웨어 의료기기(SaMD) samd 적용 예외사항 적용하지 않는다",
+     "clause_ids": [
+      "첨부3-SI-10-예외",
+      "첨부3-SI-11-예외",
+      "첨부3-p9-c2",
+      "첨부3-SI-02-세부요구사항",
+      "첨부5-p6-c2",
+      "첨부3-SI-06-예외",
+      "첨부4-p3-c14",
+      "첨부5-p7-c3",
+      "첨부3-DC-02-예외",
+      "첨부4-p4-c1"
+     ]
+    },
+    "locator": {
+     "context_chars": 3015,
+     "candidates": 12,
+     "units": 4,
+     "relevant": 12,
+     "by_kind": {
+      "rule": 8,
+      "rule_link": 4
+     }
+    },
+    "editor": {
+     "context_chars": 4085,
+     "exec_errors": 4,
+     "targets": 8,
+     "structural": 4,
+     "edits": 8
+    }
+   },
+   "judgments": [
+    {
+     "id": 0,
+     "kind": "rule_link",
+     "sec": "",
+     "sites": [
+      "[MDSR | SI-10 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": true,
+     "reason": "samd 속성이 false로 변경되면서 SI-10이 적용 예외가 되므로 연결 정보도 변경되어야 한다."
+    },
+    {
+     "id": 1,
+     "kind": "rule_link",
+     "sec": "",
+     "sites": [
+      "[XXCS | SI-10 | 해당 요구사항]"
+     ],
+     "relevant": true,
+     "reason": "samd 속성이 false로 변경되면서 SI-10이 적용 예외가 되므로 보안 항목과 요구사항의 연결 정보도 변경되어야 한다."
+    },
+    {
+     "id": 2,
+     "kind": "rule_link",
+     "sec": "",
+     "sites": [
+      "[MDSR | SI-11 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": true,
+     "reason": "samd 속성이 false로 변경되면서 SI-11이 적용 예외가 되므로 연결 정보도 변경되어야 한다."
+    },
+    {
+     "id": 3,
+     "kind": "rule_link",
+     "sec": "",
+     "sites": [
+      "[XXCS | SI-11 | 해당 요구사항]"
+     ],
+     "relevant": true,
+     "reason": "samd 속성이 false로 변경되면서 SI-11이 적용 예외가 되므로 보안 항목과 요구사항의 연결 정보도 변경되어야 한다."
+    }
+   ],
+   "anchors": {},
+   "rule_info": {
+    "flips": [
+     {
+      "sec": "SI-10",
+      "before": "N/A",
+      "after": "적용",
+      "rule": "R08"
+     },
+     {
+      "sec": "SI-11",
+      "before": "N/A",
+      "after": "적용",
+      "rule": "R08"
+     }
+    ],
+    "notes": [],
+    "attr": "samd"
+   }
+  }
+ ],
+ "merge": {
+  "conflicts": []
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "link",
+    "sec": "IA-01",
+    "sites": [
+     "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 사용자 식별 및 인증과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 1,
+    "kind": "link",
+    "sec": "IA-02",
+    "sites": [
+     "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-02 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 계정 관리와 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 2,
+    "kind": "link",
+    "sec": "IA-03",
+    "sites": [
+     "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 식별정보 관리와 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 3,
+    "kind": "link",
+    "sec": "IA-04",
+    "sites": [
+     "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-04 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 인증정보 관리와 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 4,
+    "kind": "link",
+    "sec": "IA-05",
+    "sites": [
+     "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-05 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 비밀번호 강도 설정과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 5,
+    "kind": "link",
+    "sec": "IA-06",
+    "sites": [
+     "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-06 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 인증정보에 대한 피드백과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 6,
+    "kind": "link",
+    "sec": "IA-07",
+    "sites": [
+     "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-07 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 연속적인 로그인 시도 실패 시 로그인 제한과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 7,
+    "kind": "link",
+    "sec": "IA-08",
+    "sites": [
+     "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-08 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 시스템 사용 알림 메시지와 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 8,
+    "kind": "link",
+    "sec": "UC-01",
+    "sites": [
+     "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 권한 부여와 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 9,
+    "kind": "link",
+    "sec": "UC-03",
+    "sites": [
+     "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 세션 잠금과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 10,
+    "kind": "link",
+    "sec": "UC-04",
+    "sites": [
+     "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-04 | 해당 요구사항]"
+    ],
+    "relevant": true,
+    "reason": "새로운 요구사항은 감사기록 생성과 관련이 있으며, 타인 정보 기록이 포함됨",
+    "part": 0
+   },
+   {
+    "id": 11,
+    "kind": "link",
+    "sec": "UC-05",
+    "sites": [
+     "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-05 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 감사 처리 실패 대응과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 12,
+    "kind": "link",
+    "sec": "UC-06",
+    "sites": [
+     "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-06 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 타임스탬프와 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 13,
+    "kind": "link",
+    "sec": "SI-01",
+    "sites": [
+     "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 통신 무결성 보장과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 14,
+    "kind": "link",
+    "sec": "SI-02",
+    "sites": [
+     "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-02 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 악성코드로부터 보호와 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 15,
+    "kind": "link",
+    "sec": "SI-03",
+    "sites": [
+     "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 보안 기능 검증과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 16,
+    "kind": "link",
+    "sec": "SI-04",
+    "sites": [
+     "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-04 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 무결성 점검과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 17,
+    "kind": "link",
+    "sec": "SI-05",
+    "sites": [
+     "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-05 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 입력값 검증과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 18,
+    "kind": "link",
+    "sec": "SI-06",
+    "sites": [
+     "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-06 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 오류 시 출력 상태와 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 19,
+    "kind": "link",
+    "sec": "SI-07",
+    "sites": [
+     "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-07 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 오류 처리와 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 20,
+    "kind": "link",
+    "sec": "DC-01",
+    "sites": [
+     "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | DC-01 | 해당 요구사항]"
+    ],
+    "relevant": true,
+    "reason": "새로운 요구사항은 정보 기밀성 보장과 관련이 있으며, 암호화 저장이 명시됨",
+    "part": 0
+   },
+   {
+    "id": 21,
+    "kind": "link",
+    "sec": "DC-03",
+    "sites": [
+     "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | DC-03 | 해당 요구사항]"
+    ],
+    "relevant": true,
+    "reason": "새로운 요구사항은 안전한 암호화 사용과 관련이 있으며, 암호화 저장이 명시됨",
+    "part": 0
+   },
+   {
+    "id": 22,
+    "kind": "link",
+    "sec": "TRE-01",
+    "sites": [
+     "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | TRE-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 감사로그 접근 제한과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 23,
+    "kind": "link",
+    "sec": "RA-01",
+    "sites": [
+     "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 서비스 거부 방지와 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 24,
+    "kind": "link",
+    "sec": "RA-02",
+    "sites": [
+     "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-02 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 의료기기 백업과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 25,
+    "kind": "link",
+    "sec": "RA-03",
+    "sites": [
+     "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 복구 및 재구성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 26,
+    "kind": "link",
+    "sec": "RA-04",
+    "sites": [
+     "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-04 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 네트워크 및 보안 구성 설정과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 0,
+    "kind": "rule_link",
+    "sec": "",
+    "sites": [
+     "[MDSR | SI-10 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "samd 속성이 false로 변경되면서 SI-10이 적용 예외가 되므로 연결 정보도 변경되어야 한다.",
+    "part": 1
+   },
+   {
+    "id": 1,
+    "kind": "rule_link",
+    "sec": "",
+    "sites": [
+     "[XXCS | SI-10 | 해당 요구사항]"
+    ],
+    "relevant": true,
+    "reason": "samd 속성이 false로 변경되면서 SI-10이 적용 예외가 되므로 보안 항목과 요구사항의 연결 정보도 변경되어야 한다.",
+    "part": 1
+   },
+   {
+    "id": 2,
+    "kind": "rule_link",
+    "sec": "",
+    "sites": [
+     "[MDSR | SI-11 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "samd 속성이 false로 변경되면서 SI-11이 적용 예외가 되므로 연결 정보도 변경되어야 한다.",
+    "part": 1
+   },
+   {
+    "id": 3,
+    "kind": "rule_link",
+    "sec": "",
+    "sites": [
+     "[XXCS | SI-11 | 해당 요구사항]"
+    ],
+    "relevant": true,
+    "reason": "samd 속성이 false로 변경되면서 SI-11이 적용 예외가 되므로 보안 항목과 요구사항의 연결 정보도 변경되어야 한다.",
+    "part": 1
+   }
+  ],
+  "anchors": {
+   "MDSR": "Req. 18",
+   "MDDR": "Req. 18"
+  },
+  "rule_info": {
+   "flips": [
+    {
+     "sec": "SI-10",
+     "before": "N/A",
+     "after": "적용",
+     "rule": "R08"
+    },
+    {
+     "sec": "SI-11",
+     "before": "N/A",
+     "after": "적용",
+     "rule": "R08"
+    }
+   ],
+   "notes": [],
+   "attr": "samd"
+  }
+ },
+ "stop_reason": "no_issues+max_rounds",
+ "complexity": {
+  "n_docs": 3,
+  "n_cells": 975,
+  "doc_chars": 24729,
+  "doc_tokens": 12364,
+  "n_candidates": 76,
+  "n_relevant": 28,
+  "n_retrieved": 20,
+  "context_tokens": 15128,
+  "llm_calls": 6,
+  "rounds": 4,
+  "tokens_in": 22112,
+  "tokens_out": 2790,
+  "cost_usd": 0.0,
+  "seconds": 435.21
+ }
+}

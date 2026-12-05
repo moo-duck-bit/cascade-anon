@@ -1,0 +1,1 @@
+CONTRIBUTING.rst 'Support questions'의 값을 https://discord.gg/t6rrQZH에서 https://discord.gg/pallets(으)로 변경한다.

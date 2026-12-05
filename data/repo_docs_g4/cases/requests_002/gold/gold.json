@@ -1,0 +1,36 @@
+{
+ "case_id": "requests_002",
+ "old": "https://pypi.python.org/pypi/requests",
+ "new": "https://pypi.org/project/requests/",
+ "origin": {
+  "file": "README.rst",
+  "line": 5
+ },
+ "changed": [
+  {
+   "file": "README.rst",
+   "line": 5
+  },
+  {
+   "file": "README.rst",
+   "line": 8
+  },
+  {
+   "file": "README.rst",
+   "line": 11
+  },
+  {
+   "file": "docs/index.rst",
+   "line": 12
+  },
+  {
+   "file": "docs/index.rst",
+   "line": 15
+  },
+  {
+   "file": "docs/index.rst",
+   "line": 18
+  }
+ ],
+ "traps": []
+}

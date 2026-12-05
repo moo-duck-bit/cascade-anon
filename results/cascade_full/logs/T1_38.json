@@ -1,0 +1,332 @@
+{
+ "case_id": "T1_38",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 812,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 2,
+   "doc_chars": 19715
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 4379,
+   "candidates": 15,
+   "units": 15,
+   "relevant": 8,
+   "by_kind": {
+    "value": 2,
+    "origin": 2,
+    "trace": 4
+   }
+  },
+  "editor": {
+   "context_chars": 4010,
+   "exec_errors": 0,
+   "targets": 8,
+   "structural": 0,
+   "edits": 8
+  }
+ },
+ "llm_calls": 3,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 2634,
+   "tokens_out": 817,
+   "seconds": 71.036,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 2476,
+   "tokens_out": 559,
+   "seconds": 52.264,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 4367,
+   "tokens_out": 503,
+   "seconds": 46.685,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 9477,
+ "tokens_out": 1879,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 4,
+   "real_issues": 4,
+   "by_type": {
+    "V6b": 4
+   },
+   "edits": 8,
+   "exec_errors": 0,
+   "tokens": 6486,
+   "sites": [
+    "[MDSR | 3.4 일반적 제한 | 본문#p7]",
+    "[MDSR | Req. 107 | 기준#p2]",
+    "[MDSR | Req. 7 | 기준#p2]",
+    "[MDSR | Req. 7 | 설명]",
+    "[XXCS | DC-01 | 시험방법#p2]",
+    "[XXCS | DC-01 | 확인결과#p2]",
+    "[XXCS | UC-05 | 시험방법#p2]",
+    "[XXCS | UC-05 | 확인결과#p2]"
+   ],
+   "issue_list": [
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 18 | 설명]",
+     "detail": "옛 값 365일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 18 | 기준#p1]",
+     "detail": "옛 값 365일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | UC-04 | 시험방법#p2]",
+     "detail": "옛 값 365일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | TRE-01 | 확인결과#p3]",
+     "detail": "옛 값 365일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "issues": 4,
+   "real_issues": 4,
+   "by_type": {
+    "V6b": 4
+   },
+   "edits": 8,
+   "tokens": 11356,
+   "unchanged": true
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_38/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T1_38/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_38/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_38/round0/MDSR.docx",
+  "work/cascade_full/T1_38/round0/XXCS.docx",
+  "work/cascade_full/T1_38/final/MDSR.docx",
+  "work/cascade_full/T1_38/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 171.279,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_38/final",
+  "final_issues": {
+   "V6b": 4
+  },
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | 3.4 일반적 제한 | 본문#p7]"
+    ],
+    "relevant": true,
+    "reason": "개인정보 파기 기한 365일이 포함되어 있으며, 변경 요청과 동일한 사실을 다루고 있다."
+   },
+   {
+    "id": 1,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 7 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "바뀌는 사실인 '개인정보 파기 기한 365일'이 직접적으로 명시되어 있다."
+   },
+   {
+    "id": 2,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 7 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "365일 경과 후 파기라는 사실이 포함되어 있으며, 변경 요청과 동일한 사실을 다루고 있다."
+   },
+   {
+    "id": 3,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 18 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "365일이 포함되어 있으나, 이는 '처방 변경 이력 보관 기간'으로 다른 사실을 다루고 있다."
+   },
+   {
+    "id": 4,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 18 | 기준#p1]"
+    ],
+    "relevant": false,
+    "reason": "365일이 포함되어 있으나, 이는 '처방 변경 이력 보관 기간'으로 다른 사실을 다루고 있다."
+   },
+   {
+    "id": 5,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 107 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "개인정보 파기 기한 365일이 포함되어 있으며, 변경 요청과 동일한 사실을 다루고 있다."
+   },
+   {
+    "id": 6,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-04 | 시험방법#p2]"
+    ],
+    "relevant": false,
+    "reason": "365일이 포함되어 있으나, 이는 '처방 변경 이력 보관 기간'으로 다른 사실을 다루고 있다."
+   },
+   {
+    "id": 7,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-05 | 시험방법#p2]"
+    ],
+    "relevant": true,
+    "reason": "개인정보 파기 기한 365일을 시험 대상으로 명시하고 있으며, 변경 요청과 직접적으로 관련된다."
+   },
+   {
+    "id": 8,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | DC-01 | 시험방법#p2]"
+    ],
+    "relevant": true,
+    "reason": "개인정보 파기 기한 365일을 시험 조건으로 명시하고 있으며, 변경 요청과 직접적으로 관련된다."
+   },
+   {
+    "id": 9,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | DC-01 | 확인결과#p2]"
+    ],
+    "relevant": true,
+    "reason": "개인정보 파기 기한 365일을 확인 결과로 명시하고 있으며, 변경 요청과 직접적으로 관련된다."
+   },
+   {
+    "id": 10,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | TRE-01 | 확인결과#p3]"
+    ],
+    "relevant": false,
+    "reason": "365일이 포함되어 있으나, 이는 '처방 변경 이력 보관 기간'으로 다른 사실을 다루고 있다."
+   },
+   {
+    "id": 11,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | 3.4 일반적 제한 | 본문#p6]"
+    ],
+    "relevant": false,
+    "reason": "365일이 포함되어 있으나, 이는 '처방 변경 이력 보관 기간'으로 다른 사실을 다루고 있다."
+   },
+   {
+    "id": 12,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 107 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "1년(365일)이 포함되어 있으나, 이는 '파기 요청 후 파기 기한'으로 다른 사실을 다루고 있다."
+   },
+   {
+    "id": 13,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-04 | 확인결과#p2]"
+    ],
+    "relevant": false,
+    "reason": "1년(365일)이 포함되어 있으나, 이는 '처방 변경 이력 보관 기간'으로 다른 사실을 다루고 있다."
+   },
+   {
+    "id": 14,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-05 | 확인결과#p2]"
+    ],
+    "relevant": true,
+    "reason": "개인정보 파기 기한 1년(365일)을 확인 결과로 명시하고 있으며, 변경 요청과 직접적으로 관련된다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_change",
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 812,
+  "doc_chars": 19715,
+  "doc_tokens": 9857,
+  "n_candidates": 15,
+  "n_relevant": 8,
+  "n_retrieved": 0,
+  "context_tokens": 5110,
+  "llm_calls": 3,
+  "rounds": 2,
+  "tokens_in": 9477,
+  "tokens_out": 1879,
+  "cost_usd": 0.0,
+  "seconds": 171.28
+ }
+}

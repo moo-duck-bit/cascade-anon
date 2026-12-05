@@ -1,0 +1,113 @@
+{
+ "case_id": "T2_48",
+ "case_type": "T2",
+ "method": "cascade_full",
+ "model": "qwen3-32b",
+ "config_hash": "cf2f33ed5676d2ba",
+ "seed": 20261103,
+ "propagation_type": "constraint",
+ "edits": [
+  {
+   "site": "[XXCS | UC-02 | 체크리스트 적용 여부]",
+   "doc": "XXCS",
+   "item": "UC-02",
+   "field": "체크리스트 적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | UC-02 | 적용 여부]",
+   "doc": "XXCS",
+   "item": "UC-02",
+   "field": "적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-06 | 체크리스트 적용 여부]",
+   "doc": "XXCS",
+   "item": "SI-06",
+   "field": "체크리스트 적용 여부",
+   "new_text": "N/A",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-06 | 적용 여부]",
+   "doc": "XXCS",
+   "item": "SI-06",
+   "field": "적용 여부",
+   "new_text": "N/A",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-06 | 판정]",
+   "doc": "XXCS",
+   "item": "SI-06",
+   "field": "판정",
+   "new_text": "해당 없음",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | UC-02 | 체크리스트 입증 방법]",
+   "doc": "XXCS",
+   "item": "UC-02",
+   "field": "체크리스트 입증 방법",
+   "new_text": "의료기기 설계 문서, 사용자 설명서 등에서 정의된 모바일 코드 사용 통제 기능에 대해 정상 동작하는지 확인한다. 모바일 코드를 다운로드 받아 실행 전 진위성(예. 전자서명 검증) 또는 무결성 검사 수행 후 이상 없을 때 모바일 코드를 실행하는지 확인한다.",
+   "op": "modify",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | UC-02 | 판정]",
+   "doc": "XXCS",
+   "item": "UC-02",
+   "field": "판정",
+   "new_text": "시험 예정",
+   "op": "modify",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | SI-06 | 해당 요구사항]",
+   "doc": "XXCS",
+   "item": "SI-06",
+   "field": "해당 요구사항",
+   "new_text": "Req. 108",
+   "op": "modify",
+   "source": "llm"
+  }
+ ],
+ "parse_ok": true,
+ "truncated": false,
+ "error": null,
+ "stop_reason": "max_rounds",
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 591,
+  "doc_chars": 13941,
+  "doc_tokens": 6970,
+  "n_candidates": 9,
+  "n_relevant": 9,
+  "n_retrieved": 15,
+  "context_tokens": 4760,
+  "llm_calls": 4,
+  "rounds": 3,
+  "tokens_in": 11645,
+  "tokens_out": 1005,
+  "cost_usd": 0.0,
+  "seconds": 514.45
+ },
+ "n_pred": 8,
+ "input_tokens": 11645,
+ "output_tokens": 1005,
+ "n_calls": 4,
+ "exec_errors": 4,
+ "cost_usd": 0.0,
+ "seconds": 514.45,
+ "log_path": "logs/T2_48.json",
+ "rounds": 3,
+ "format_retry": false
+}

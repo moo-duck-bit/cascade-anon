@@ -1,0 +1,17 @@
+{
+ "case_id": "requests_004",
+ "repo": "requests",
+ "sha": "f6c0619d892a41dcf84933810ffda89e9f6b10d4",
+ "parent": "33cf965f7271ab4978ed551754db37865c4085db",
+ "cover": 1.0,
+ "files_changed": [
+  "README.md",
+  "docs/community/faq.rst",
+  "docs/index.rst"
+ ],
+ "inputs": [
+  "README.md",
+  "docs/community/faq.rst",
+  "docs/index.rst"
+ ]
+}

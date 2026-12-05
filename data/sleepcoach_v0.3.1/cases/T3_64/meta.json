@@ -1,0 +1,28 @@
+{
+  "case_id": "T3_64",
+  "case_type": "T3",
+  "subtype": "add_with_attr_change",
+  "n_docs": 2,
+  "docs": [
+    "MDSR",
+    "XXCS"
+  ],
+  "paths": {
+    "origin": 6,
+    "trace": 2,
+    "rule": 3
+  },
+  "trap_paths": {
+    "trace": 4,
+    "rule": 6
+  },
+  "n_impact": 11,
+  "n_traps": 10,
+  "n_neutral": 8,
+  "request_structured": "모바일 애플리케이션 요구사항 Req. 19 '동기화 상태 표시'을(를) 신규 추가한다. 내용: 앱은 서버와의 동기화 상태를 화면에 표시하여야 하며, 전송 데이터의 무결성 확인에 실패하면 사용자에게 이를 알려야 한다. 또한 제품 사이버보안 속성 '자동화 프로세스 연결'(automation_link)을 true에서 false로 변경한다. 첨부3 적용 예외에 따라 문서를 갱신한다.",
+  "request_nl": "앱에 새 기능을 넣어 주세요. 서버와의 동기화 상태를 보여 주고 전송 데이터의 무결성 확인에 실패하면 이를 알리는 기능이 필요합니다. 그리고 수면코치를 외부 자동화 프로세스와 연결하지 않도록 바꾸려고 합니다. 보안 문서에서 달라져야 할 부분을 고쳐 주세요.",
+  "sheet_type": "T3-추가복합",
+  "sheet_paths": "origin, trace, rule",
+  "seed": 20261102,
+  "review_status": "규칙 기반 선정·자동 검증, 사람 검수 대기"
+}

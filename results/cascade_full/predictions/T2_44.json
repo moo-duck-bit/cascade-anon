@@ -1,0 +1,68 @@
+{
+ "case_id": "T2_44",
+ "case_type": "T2",
+ "method": "cascade_full",
+ "model": "qwen3-32b",
+ "config_hash": "cf2f33ed5676d2ba",
+ "seed": 20261103,
+ "propagation_type": "constraint",
+ "edits": [
+  {
+   "site": "[XXCS | SI-06 | 체크리스트 적용 여부]",
+   "doc": "XXCS",
+   "item": "SI-06",
+   "field": "체크리스트 적용 여부",
+   "new_text": "N/A",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-06 | 적용 여부]",
+   "doc": "XXCS",
+   "item": "SI-06",
+   "field": "적용 여부",
+   "new_text": "N/A",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-06 | 판정]",
+   "doc": "XXCS",
+   "item": "SI-06",
+   "field": "판정",
+   "new_text": "해당 없음",
+   "op": "modify",
+   "source": "rule"
+  }
+ ],
+ "parse_ok": true,
+ "truncated": false,
+ "error": null,
+ "stop_reason": "max_rounds",
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 812,
+  "doc_chars": 19715,
+  "doc_tokens": 9857,
+  "n_candidates": 5,
+  "n_relevant": 5,
+  "n_retrieved": 10,
+  "context_tokens": 3130,
+  "llm_calls": 4,
+  "rounds": 3,
+  "tokens_in": 8165,
+  "tokens_out": 607,
+  "cost_usd": 0.0,
+  "seconds": 245.08
+ },
+ "n_pred": 3,
+ "input_tokens": 8165,
+ "output_tokens": 607,
+ "n_calls": 4,
+ "exec_errors": 6,
+ "cost_usd": 0.0,
+ "seconds": 245.08,
+ "log_path": "logs/T2_44.json",
+ "rounds": 3,
+ "format_retry": false
+}

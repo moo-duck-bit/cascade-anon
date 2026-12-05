@@ -1,0 +1,24 @@
+{
+ "case_id": "requests_003",
+ "old": "https://docs.python.org/2/tutorial/inputoutput.html",
+ "new": "https://docs.python.org/3/tutorial/inputoutput.html",
+ "origin": {
+  "file": "docs/user/advanced.rst",
+  "line": 360
+ },
+ "changed": [
+  {
+   "file": "docs/user/advanced.rst",
+   "line": 360
+  },
+  {
+   "file": "docs/user/advanced.rst",
+   "line": 417
+  },
+  {
+   "file": "docs/user/quickstart.rst",
+   "line": 351
+  }
+ ],
+ "traps": []
+}

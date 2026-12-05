@@ -1,0 +1,15 @@
+{
+ "case_id": "httpx_006",
+ "repo": "httpx",
+ "sha": "ceccb964e6342c337f4a7d85758334fa8ecc0e55",
+ "parent": "84dca25b8eb3997186ae1c0946a6505bdd056d7f",
+ "cover": 1.0,
+ "files_changed": [
+  "README.md",
+  "docs/index.md"
+ ],
+ "inputs": [
+  "README.md",
+  "docs/index.md"
+ ]
+}

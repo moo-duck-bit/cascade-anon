@@ -1,0 +1,180 @@
+{
+ "case_id": "T3_72",
+ "case_type": "T3",
+ "method": "cascade_full",
+ "model": "qwen3-32b",
+ "config_hash": "cf2f33ed5676d2ba",
+ "seed": 20261103,
+ "propagation_type": "structural_add+constraint",
+ "edits": [
+  {
+   "site": "[MDSR | Req. 19 | 번호]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "번호",
+   "new_text": "Req. 19",
+   "op": "insert",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 제목]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "제목",
+   "new_text": "침구 점검",
+   "op": "insert",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]",
+   "doc": "MDSR",
+   "item": "SI-05",
+   "field": "소프트웨어 기능 요구사항 번호",
+   "new_text": "Req. 1, Req. 8, Req. 10, Req. 13, Req. 14, Req. 19, Req. 106",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-05 | 해당 요구사항]",
+   "doc": "XXCS",
+   "item": "SI-05",
+   "field": "해당 요구사항",
+   "new_text": "Req. 1, Req. 8, Req. 10, Req. 13, Req. 14, Req. 19, Req. 106",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 설명]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "설명",
+   "new_text": "앱은 베개와 매트리스 등 침구 상태에 관한 점검 문항에 응답하도록 하여야 하며, 응답 값이 정해진 선택지와 형식에 맞는지 검증하여야 한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 목적]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "목적",
+   "new_text": "침구 상태를 정기적으로 점검하여 사용자의 편의성과 안전성을 보장하고, 의료적 위험 요소를 사전에 예방한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 기준#p1]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "기준#p1",
+   "new_text": "침구 점검 문항에 대한 응답이 정해진 선택지와 형식에 맞는지 검증되었음을 확인함",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 기준#p2]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "기준#p2",
+   "new_text": "침구 점검 문항이 사용자에게 제시되었으며, 응답 데이터가 저장되었음을 확인함",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDDR | Req. 19 | 설계#p1]",
+   "doc": "MDDR",
+   "item": "Req. 19",
+   "field": "설계#p1",
+   "new_text": "• 침구 점검 문항은 사용자 인터페이스에 표시되며, 응답 형식은 정해진 선택지로 제한한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDDR | Req. 19 | 설계#p2]",
+   "doc": "MDDR",
+   "item": "Req. 19",
+   "field": "설계#p2",
+   "new_text": "• 응답 값은 입력 시 실시간으로 형식 검증을 수행하여 오류가 발생하면 사용자에게 경고를 표시한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDDR | Req. 19 | 설계#p3]",
+   "doc": "MDDR",
+   "item": "Req. 19",
+   "field": "설계#p3",
+   "new_text": "• 점검 응답 데이터는 사용자 프로필에 연결되어 저장되며, 추후 조회 및 관리가 가능하도록 구현한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | UC-02 | 체크리스트 적용 여부]",
+   "doc": "XXCS",
+   "item": "UC-02",
+   "field": "체크리스트 적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | UC-02 | 적용 여부]",
+   "doc": "XXCS",
+   "item": "UC-02",
+   "field": "적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | UC-02 | 체크리스트 입증 방법]",
+   "doc": "XXCS",
+   "item": "UC-02",
+   "field": "체크리스트 입증 방법",
+   "new_text": "의료기기 설계 문서, 사용자 설명서 등에서 정의된 모바일 코드 사용 통제 기능에 대해 정상 동작하는지 확인한다.",
+   "op": "modify",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | UC-02 | 판정]",
+   "doc": "XXCS",
+   "item": "UC-02",
+   "field": "판정",
+   "new_text": "시험 예정",
+   "op": "modify",
+   "source": "llm"
+  }
+ ],
+ "parse_ok": true,
+ "truncated": false,
+ "error": null,
+ "stop_reason": "no_issues+max_rounds",
+ "changes": [
+  "T3_add",
+  "T2"
+ ],
+ "complexity": {
+  "n_docs": 3,
+  "n_cells": 975,
+  "doc_chars": 24729,
+  "doc_tokens": 12364,
+  "n_candidates": 70,
+  "n_relevant": 16,
+  "n_retrieved": 20,
+  "context_tokens": 13589,
+  "llm_calls": 6,
+  "rounds": 4,
+  "tokens_in": 18417,
+  "tokens_out": 2024,
+  "cost_usd": 0.0,
+  "seconds": 276.64
+ },
+ "n_pred": 15,
+ "input_tokens": 18417,
+ "output_tokens": 2024,
+ "n_calls": 6,
+ "exec_errors": 0,
+ "cost_usd": 0.0,
+ "seconds": 276.64,
+ "log_path": "logs/T3_72.json",
+ "rounds": 4,
+ "format_retry": false
+}

@@ -1,0 +1,15 @@
+{
+ "case_id": "flask_001",
+ "repo": "flask",
+ "sha": "606b006e2391d12fec5313ce606d82463d7aad07",
+ "parent": "d22428bc8e8c3cf5e6006497cb8164decde31924",
+ "cover": 1.0,
+ "files_changed": [
+  "docs/index.rst",
+  "docs/latexindex.rst"
+ ],
+ "inputs": [
+  "docs/index.rst",
+  "docs/latexindex.rst"
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "case_id": "T3_01",
+ "config_hash": "31fb367887edac80",
+ "stages": {
+  "graph": {
+   "cells": 384,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 1,
+   "doc_chars": 10788
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "candidates": 10,
+   "units": 0,
+   "relevant": 10,
+   "by_kind": {
+    "delete": 5,
+    "unlink": 5
+   }
+  },
+  "editor": {
+   "targets": 0,
+   "structural": 10,
+   "edits": 10
+  }
+ },
+ "llm_calls": 0,
+ "calls": [],
+ "tokens_in": 0,
+ "tokens_out": 0,
+ "cost_usd": 0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 10,
+   "exec_errors": 0,
+   "tokens": 0,
+   "sites": [
+    "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | Req. 10 | 기준#p1]",
+    "[MDSR | Req. 10 | 기준#p2]",
+    "[MDSR | Req. 10 | 목적]",
+    "[MDSR | Req. 10 | 설명]",
+    "[MDSR | Req. 10 | 제목]",
+    "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+   ],
+   "issue_list": []
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T3_01/input/MDSR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T3_01/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "work/cascade_full/T3_01/round0/MDSR.docx",
+  "work/cascade_full/T3_01/final/MDSR.docx"
+ ],
+ "violations": [],
+ "seconds": 0.566,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T3_01/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 1,
+  "n_cells": 384,
+  "doc_chars": 10788,
+  "doc_tokens": 5394,
+  "n_candidates": 10,
+  "n_relevant": 10,
+  "n_retrieved": 0,
+  "context_tokens": 0,
+  "llm_calls": 0,
+  "rounds": 1,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost_usd": 0,
+  "seconds": 0.57
+ }
+}

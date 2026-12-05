@@ -1,0 +1,333 @@
+{
+ "case_id": "T2_44",
+ "config_hash": "cf2f33ed5676d2ba",
+ "stages": {
+  "graph": {
+   "cells": 812,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 2,
+   "doc_chars": 19715
+  },
+  "retrieval": {
+   "calls": 1,
+   "chunks": 10,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "자동화 프로세스 연결 automation_link 적용 예외사항 적용하지 않는다",
+   "clause_ids": [
+    "첨부3-SI-06-예외",
+    "첨부3-SI-11-예외",
+    "첨부3-IA-07-예외",
+    "첨부3-IA-08-예외",
+    "첨부3-IA-01-예외",
+    "첨부3-UC-07-예외",
+    "첨부3-IA-06-예외",
+    "첨부3-SI-10-예외",
+    "첨부3-IA-02-예외",
+    "첨부3-DC-02-예외"
+   ]
+  },
+  "locator": {
+   "context_chars": 2040,
+   "candidates": 5,
+   "units": 2,
+   "relevant": 5,
+   "by_kind": {
+    "rule": 3,
+    "rule_link": 2
+   }
+  },
+  "editor": {
+   "context_chars": 3059,
+   "exec_errors": 2,
+   "targets": 2,
+   "structural": 3,
+   "edits": 3
+  }
+ },
+ "llm_calls": 4,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1257,
+   "tokens_out": 98,
+   "seconds": 29.094,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 1873,
+   "tokens_out": 213,
+   "seconds": 28.272,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 2480,
+   "tokens_out": 290,
+   "seconds": 83.24,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r2",
+   "calls": 1,
+   "tokens_in": 2555,
+   "tokens_out": 6,
+   "seconds": 99.866,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 8165,
+ "tokens_out": 607,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 6,
+   "real_issues": 6,
+   "by_type": {
+    "V4": 4,
+    "E": 2
+   },
+   "edits": 3,
+   "exec_errors": 2,
+   "tokens": 3441,
+   "sites": [
+    "[XXCS | SI-06 | 적용 여부]",
+    "[XXCS | SI-06 | 체크리스트 적용 여부]",
+    "[XXCS | SI-06 | 판정]"
+   ],
+   "issue_list": [
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 입증 방법]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 판정]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "E",
+     "site": "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]",
+     "detail": "TargetError: 연결 칸은 set_cell로 바꿀 수 없습니다. add_link 또는 remove_link를 쓰세요."
+    },
+    {
+     "type": "E",
+     "site": "[XXCS | SI-06 | 해당 요구사항]",
+     "detail": "TargetError: 연결 칸은 set_cell로 바꿀 수 없습니다. add_link 또는 remove_link를 쓰세요."
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "issues": 8,
+   "real_issues": 8,
+   "by_type": {
+    "V5": 4,
+    "E": 4
+   },
+   "edits": 7,
+   "exec_errors": 4,
+   "tokens": 6211,
+   "sites": [
+    "[XXCS | SI-06 | 적용 여부]",
+    "[XXCS | SI-06 | 체크리스트 적용 여부]",
+    "[XXCS | SI-06 | 판정]",
+    "[XXCS | UC-07 | 적용 여부]",
+    "[XXCS | UC-07 | 체크리스트 입증 방법]",
+    "[XXCS | UC-07 | 체크리스트 적용 여부]",
+    "[XXCS | UC-07 | 판정]"
+   ],
+   "issue_list": [
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 체크리스트 적용 여부]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 체크리스트 입증 방법]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 적용 여부]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 판정]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "E",
+     "site": "[MDSR|SI-06]",
+     "detail": "SiteNotFound: 연결 칸이 있는 항목 MDSR|SI-06이(가) 없습니다."
+    },
+    {
+     "type": "E",
+     "site": "[MDSR|SI-06]",
+     "detail": "SiteNotFound: 연결 칸이 있는 항목 MDSR|SI-06이(가) 없습니다."
+    },
+    {
+     "type": "E",
+     "site": "[XXCS|SI-06]",
+     "detail": "SiteNotFound: 연결 칸이 있는 항목 XXCS|SI-06이(가) 없습니다."
+    },
+    {
+     "type": "E",
+     "site": "[XXCS|SI-06]",
+     "detail": "SiteNotFound: 연결 칸이 있는 항목 XXCS|SI-06이(가) 없습니다."
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "issues": 4,
+   "real_issues": 4,
+   "by_type": {
+    "V4": 4
+   },
+   "edits": 3,
+   "exec_errors": 0,
+   "tokens": 8772,
+   "sites": [
+    "[XXCS | SI-06 | 적용 여부]",
+    "[XXCS | SI-06 | 체크리스트 적용 여부]",
+    "[XXCS | SI-06 | 판정]"
+   ],
+   "issue_list": [
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 입증 방법]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 판정]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    }
+   ]
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T2_44/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T2_44/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T2_44/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T2_44/round0/MDSR.docx",
+  "work/cascade_full/T2_44/round0/XXCS.docx",
+  "work/cascade_full/T2_44/round1/MDSR.docx",
+  "work/cascade_full/T2_44/round1/XXCS.docx",
+  "work/cascade_full/T2_44/round2/MDSR.docx",
+  "work/cascade_full/T2_44/round2/XXCS.docx",
+  "work/cascade_full/T2_44/final/MDSR.docx",
+  "work/cascade_full/T2_44/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 245.076,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T2_44/final",
+  "final_issues": {
+   "V4": 4
+  },
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "rule_link",
+    "sec": "",
+    "sites": [
+     "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "SI-06 보안 항목의 적용 여부가 automation_link 속성 변경에 따라 바뀌므로 연결된 요구사항도 수정해야 한다."
+   },
+   {
+    "id": 1,
+    "kind": "rule_link",
+    "sec": "",
+    "sites": [
+     "[XXCS | SI-06 | 해당 요구사항]"
+    ],
+    "relevant": true,
+    "reason": "SI-06 보안 항목의 적용 여부가 변경되므로 해당 요구사항 연결 정보도 함께 수정해야 한다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {
+   "flips": [
+    {
+     "sec": "SI-06",
+     "before": "적용",
+     "after": "N/A",
+     "rule": "R07"
+    }
+   ],
+   "notes": [],
+   "attr": "automation_link"
+  }
+ },
+ "stop_reason": "max_rounds",
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 812,
+  "doc_chars": 19715,
+  "doc_tokens": 9857,
+  "n_candidates": 5,
+  "n_relevant": 5,
+  "n_retrieved": 10,
+  "context_tokens": 3130,
+  "llm_calls": 4,
+  "rounds": 3,
+  "tokens_in": 8165,
+  "tokens_out": 607,
+  "cost_usd": 0.0,
+  "seconds": 245.08
+ }
+}

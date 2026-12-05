@@ -1,0 +1,15 @@
+{
+ "case_id": "flask_004",
+ "repo": "flask",
+ "sha": "95db82f8f7df0acce7051a8dedf29b88e436f5ab",
+ "parent": "9e2807da76d756ca84b55213e799a124beb6a3fe",
+ "cover": 1.0,
+ "files_changed": [
+  "CONTRIBUTING.rst",
+  "docs/tutorial/testing.rst"
+ ],
+ "inputs": [
+  "CONTRIBUTING.rst",
+  "docs/tutorial/testing.rst"
+ ]
+}

@@ -1,0 +1,964 @@
+{
+ "case_id": "T3_55",
+ "config_hash": "31fb367887edac80",
+ "stages": {
+  "graph": {
+   "cells": 384,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 1,
+   "doc_chars": 10788
+  },
+  "retrieval": {
+   "calls": 2,
+   "chunks": 10
+  },
+  "locator": {
+   "context_chars": 13239,
+   "candidates": 38,
+   "units": 32,
+   "relevant": 10
+  },
+  "editor": {
+   "context_chars": 6067,
+   "exec_errors": 0,
+   "targets": 7,
+   "structural": 3,
+   "edits": 10
+  }
+ },
+ "llm_calls": 5,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 6710,
+   "tokens_out": 1327,
+   "seconds": 153.186,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 2724,
+   "tokens_out": 306,
+   "seconds": 31.073,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1327,
+   "tokens_out": 285,
+   "seconds": 28.176,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 1038,
+   "tokens_out": 236,
+   "seconds": 21.065,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 1614,
+   "tokens_out": 352,
+   "seconds": 31.179,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 13413,
+ "tokens_out": 2506,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 7,
+   "exec_errors": 0,
+   "tokens": 11067,
+   "sites": [
+    "[MDSR | Req. 109 | 기준#p1]",
+    "[MDSR | Req. 109 | 기준#p2]",
+    "[MDSR | Req. 109 | 목적]",
+    "[MDSR | Req. 109 | 번호]",
+    "[MDSR | Req. 109 | 설명]",
+    "[MDSR | Req. 109 | 제목]",
+    "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]"
+   ],
+   "issue_list": [],
+   "part": 0
+  },
+  {
+   "round": 0,
+   "issues": 2,
+   "real_issues": 2,
+   "by_type": {
+    "V6b": 2
+   },
+   "edits": 3,
+   "exec_errors": 0,
+   "tokens": 13953,
+   "sites": [
+    "[MDSR | Req. 10 | 기준#p1]",
+    "[MDSR | Req. 10 | 기준#p2]",
+    "[MDSR | Req. 10 | 설명]"
+   ],
+   "issue_list": [
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 8 | 설명]",
+     "detail": "옛 값 7:00과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 8 | 기준#p2]",
+     "detail": "옛 값 7:00과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    }
+   ],
+   "part": 1
+  },
+  {
+   "round": 1,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 5,
+   "exec_errors": 0,
+   "tokens": 15919,
+   "sites": [
+    "[MDSR | Req. 10 | 기준#p1]",
+    "[MDSR | Req. 10 | 기준#p2]",
+    "[MDSR | Req. 10 | 설명]",
+    "[MDSR | Req. 8 | 기준#p2]",
+    "[MDSR | Req. 8 | 설명]"
+   ],
+   "issue_list": [],
+   "part": 1
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T3_55/input/MDSR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T3_55/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T3_55/part0/round0/MDSR.docx",
+  "work/cascade_full/T3_55/part1/round0/MDSR.docx",
+  "work/cascade_full/T3_55/part1/round1/MDSR.docx",
+  "work/cascade_full/T3_55/final/MDSR.docx"
+ ],
+ "violations": [],
+ "seconds": 265.455,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T3_55/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "parts": [
+  {
+   "kind": "T3_add",
+   "stop_reason": "no_issues",
+   "stages": {
+    "retrieval": {
+     "calls": 1,
+     "chunks": 10,
+     "retriever": "hybrid",
+     "k": 10,
+     "query": "이완 전 준비 서버는 이완 훈련 전에 볼 준비 안내 콘텐츠를 앱에 배포할 수 있어야 하며, 배포 전에 콘텐츠의 무결성을 점검하여야 한다.",
+     "clause_ids": [
+      "첨부3-SI-09-세부요구사항",
+      "첨부3-SI-04-세부요구사항",
+      "첨부3-SI-09-시험기준",
+      "첨부3-SI-01-세부요구사항",
+      "첨부3-SI-04-시험기준",
+      "첨부3-SI-11-세부요구사항",
+      "첨부3-p72-c1",
+      "첨부3-SI-11-시험기준",
+      "첨부4-p11-c4",
+      "첨부3-SI-09-시험방법"
+     ]
+    },
+    "locator": {
+     "context_chars": 10987,
+     "candidates": 33,
+     "units": 27,
+     "relevant": 7,
+     "by_kind": {
+      "insert": 6,
+      "link": 1
+     }
+    },
+    "editor": {
+     "context_chars": 4303,
+     "exec_errors": 0,
+     "targets": 4,
+     "structural": 3,
+     "edits": 7
+    }
+   },
+   "judgments": [
+    {
+     "id": 0,
+     "kind": "link",
+     "sec": "IA-01",
+     "sites": [
+      "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 사용자 식별 및 인증과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 1,
+     "kind": "link",
+     "sec": "IA-02",
+     "sites": [
+      "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 계정 관리와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 2,
+     "kind": "link",
+     "sec": "IA-03",
+     "sites": [
+      "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 식별정보 관리와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 3,
+     "kind": "link",
+     "sec": "IA-04",
+     "sites": [
+      "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 인증정보 관리와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 4,
+     "kind": "link",
+     "sec": "IA-05",
+     "sites": [
+      "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 비밀번호 강도 설정과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 5,
+     "kind": "link",
+     "sec": "IA-06",
+     "sites": [
+      "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 인증정보에 대한 피드백과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 6,
+     "kind": "link",
+     "sec": "IA-07",
+     "sites": [
+      "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 로그인 시도 실패 시 제한과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 7,
+     "kind": "link",
+     "sec": "IA-08",
+     "sites": [
+      "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 시스템 사용 알림 메시지와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 8,
+     "kind": "link",
+     "sec": "UC-01",
+     "sites": [
+      "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 권한 부여와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 9,
+     "kind": "link",
+     "sec": "UC-03",
+     "sites": [
+      "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 세션 잠금과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 10,
+     "kind": "link",
+     "sec": "UC-04",
+     "sites": [
+      "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 감사기록 생성과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 11,
+     "kind": "link",
+     "sec": "UC-05",
+     "sites": [
+      "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 감사 처리 실패 대응과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 12,
+     "kind": "link",
+     "sec": "UC-06",
+     "sites": [
+      "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 타임스탬프와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 13,
+     "kind": "link",
+     "sec": "SI-01",
+     "sites": [
+      "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 통신 무결성 보장과는 직접적인 연관성이 없으며, 콘텐츠 무결성 점검은 다른 보안 항목과 관련된다."
+    },
+    {
+     "id": 14,
+     "kind": "link",
+     "sec": "SI-02",
+     "sites": [
+      "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 악성코드 보호와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 15,
+     "kind": "link",
+     "sec": "SI-03",
+     "sites": [
+      "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 보안 기능 검증과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 16,
+     "kind": "link",
+     "sec": "SI-04",
+     "sites": [
+      "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": true,
+     "reason": "새로운 요구사항은 콘텐츠 무결성 점검을 포함하며, 이는 보안 항목 SI-04 '소프트웨어 및 정보에 대한 무결성 점검'과 직접적으로 관련된다."
+    },
+    {
+     "id": 17,
+     "kind": "link",
+     "sec": "SI-05",
+     "sites": [
+      "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 입력값 검증과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 18,
+     "kind": "link",
+     "sec": "SI-06",
+     "sites": [
+      "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 오류 시 출력 상태와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 19,
+     "kind": "link",
+     "sec": "SI-07",
+     "sites": [
+      "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 오류 처리와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 20,
+     "kind": "link",
+     "sec": "DC-01",
+     "sites": [
+      "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 정보 기밀성 보장과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 21,
+     "kind": "link",
+     "sec": "DC-03",
+     "sites": [
+      "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 암호화 사용과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 22,
+     "kind": "link",
+     "sec": "TRE-01",
+     "sites": [
+      "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 감사로그 보호와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 23,
+     "kind": "link",
+     "sec": "RA-01",
+     "sites": [
+      "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 서비스 거부 방지와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 24,
+     "kind": "link",
+     "sec": "RA-02",
+     "sites": [
+      "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 백업과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 25,
+     "kind": "link",
+     "sec": "RA-03",
+     "sites": [
+      "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 복구 및 재구성과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    },
+    {
+     "id": 26,
+     "kind": "link",
+     "sec": "RA-04",
+     "sites": [
+      "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 네트워크 및 보안 구성 설정과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다."
+    }
+   ],
+   "anchors": {
+    "MDSR": "Req. 108"
+   },
+   "rule_info": {}
+  },
+  {
+   "kind": "T1",
+   "stop_reason": "no_issues",
+   "stages": {
+    "retrieval": {
+     "calls": 1,
+     "chunks": 0,
+     "retriever": "hybrid",
+     "k": 10,
+     "query": "",
+     "clause_ids": []
+    },
+    "locator": {
+     "context_chars": 2252,
+     "candidates": 5,
+     "units": 5,
+     "relevant": 3,
+     "by_kind": {
+      "origin": 3
+     }
+    },
+    "editor": {
+     "context_chars": 1764,
+     "exec_errors": 0,
+     "targets": 3,
+     "structural": 0,
+     "edits": 3
+    }
+   },
+   "judgments": [
+    {
+     "id": 0,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 8 | 설명]"
+     ],
+     "relevant": false,
+     "reason": "칸 내용은 수면일기의 기본값을 언급하지만, 수면 제한 요법의 기상 시간과는 다른 사실이다."
+    },
+    {
+     "id": 1,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 8 | 기준#p2]"
+     ],
+     "relevant": false,
+     "reason": "수면일기 기록 화면의 기본값을 언급하지만, 수면 제한 요법의 기상 시간과는 다른 사실이다."
+    },
+    {
+     "id": 2,
+     "kind": "origin",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 10 | 설명]"
+     ],
+     "relevant": true,
+     "reason": "수면 제한 요법 기본 기상 시간 7:00이 명시되어 있으며, 변경 대상과 동일한 사실이다."
+    },
+    {
+     "id": 3,
+     "kind": "origin",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 10 | 기준#p1]"
+     ],
+     "relevant": true,
+     "reason": "수면 제한 요법의 기본 기상 시간 7:00이 명시되어 있으며, 변경 대상과 동일한 사실이다."
+    },
+    {
+     "id": 4,
+     "kind": "origin",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 10 | 기준#p2]"
+     ],
+     "relevant": true,
+     "reason": "수면 제한 요법의 기본 기상 시간 7:00이 적용되는 내용이 포함되어 있으며, 변경 대상과 동일한 사실이다."
+    }
+   ],
+   "anchors": {},
+   "rule_info": {}
+  }
+ ],
+ "merge": {
+  "conflicts": []
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "link",
+    "sec": "IA-01",
+    "sites": [
+     "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 사용자 식별 및 인증과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 1,
+    "kind": "link",
+    "sec": "IA-02",
+    "sites": [
+     "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 계정 관리와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 2,
+    "kind": "link",
+    "sec": "IA-03",
+    "sites": [
+     "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 식별정보 관리와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 3,
+    "kind": "link",
+    "sec": "IA-04",
+    "sites": [
+     "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 인증정보 관리와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 4,
+    "kind": "link",
+    "sec": "IA-05",
+    "sites": [
+     "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 비밀번호 강도 설정과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 5,
+    "kind": "link",
+    "sec": "IA-06",
+    "sites": [
+     "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 인증정보에 대한 피드백과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 6,
+    "kind": "link",
+    "sec": "IA-07",
+    "sites": [
+     "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 로그인 시도 실패 시 제한과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 7,
+    "kind": "link",
+    "sec": "IA-08",
+    "sites": [
+     "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 시스템 사용 알림 메시지와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 8,
+    "kind": "link",
+    "sec": "UC-01",
+    "sites": [
+     "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 권한 부여와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 9,
+    "kind": "link",
+    "sec": "UC-03",
+    "sites": [
+     "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 세션 잠금과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 10,
+    "kind": "link",
+    "sec": "UC-04",
+    "sites": [
+     "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 감사기록 생성과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 11,
+    "kind": "link",
+    "sec": "UC-05",
+    "sites": [
+     "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 감사 처리 실패 대응과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 12,
+    "kind": "link",
+    "sec": "UC-06",
+    "sites": [
+     "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 타임스탬프와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 13,
+    "kind": "link",
+    "sec": "SI-01",
+    "sites": [
+     "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 통신 무결성 보장과는 직접적인 연관성이 없으며, 콘텐츠 무결성 점검은 다른 보안 항목과 관련된다.",
+    "part": 0
+   },
+   {
+    "id": 14,
+    "kind": "link",
+    "sec": "SI-02",
+    "sites": [
+     "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 악성코드 보호와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 15,
+    "kind": "link",
+    "sec": "SI-03",
+    "sites": [
+     "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 보안 기능 검증과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 16,
+    "kind": "link",
+    "sec": "SI-04",
+    "sites": [
+     "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "새로운 요구사항은 콘텐츠 무결성 점검을 포함하며, 이는 보안 항목 SI-04 '소프트웨어 및 정보에 대한 무결성 점검'과 직접적으로 관련된다.",
+    "part": 0
+   },
+   {
+    "id": 17,
+    "kind": "link",
+    "sec": "SI-05",
+    "sites": [
+     "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 입력값 검증과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 18,
+    "kind": "link",
+    "sec": "SI-06",
+    "sites": [
+     "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 오류 시 출력 상태와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 19,
+    "kind": "link",
+    "sec": "SI-07",
+    "sites": [
+     "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 오류 처리와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 20,
+    "kind": "link",
+    "sec": "DC-01",
+    "sites": [
+     "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 정보 기밀성 보장과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 21,
+    "kind": "link",
+    "sec": "DC-03",
+    "sites": [
+     "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 암호화 사용과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 22,
+    "kind": "link",
+    "sec": "TRE-01",
+    "sites": [
+     "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 감사로그 보호와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 23,
+    "kind": "link",
+    "sec": "RA-01",
+    "sites": [
+     "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 서비스 거부 방지와 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 24,
+    "kind": "link",
+    "sec": "RA-02",
+    "sites": [
+     "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 백업과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 25,
+    "kind": "link",
+    "sec": "RA-03",
+    "sites": [
+     "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 복구 및 재구성과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 26,
+    "kind": "link",
+    "sec": "RA-04",
+    "sites": [
+     "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 네트워크 및 보안 구성 설정과 관련이 없으며, 해당 보안 항목과 직접적인 연관성이 없다.",
+    "part": 0
+   },
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 8 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "칸 내용은 수면일기의 기본값을 언급하지만, 수면 제한 요법의 기상 시간과는 다른 사실이다.",
+    "part": 1
+   },
+   {
+    "id": 1,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 8 | 기준#p2]"
+    ],
+    "relevant": false,
+    "reason": "수면일기 기록 화면의 기본값을 언급하지만, 수면 제한 요법의 기상 시간과는 다른 사실이다.",
+    "part": 1
+   },
+   {
+    "id": 2,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 10 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "수면 제한 요법 기본 기상 시간 7:00이 명시되어 있으며, 변경 대상과 동일한 사실이다.",
+    "part": 1
+   },
+   {
+    "id": 3,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 10 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "수면 제한 요법의 기본 기상 시간 7:00이 명시되어 있으며, 변경 대상과 동일한 사실이다.",
+    "part": 1
+   },
+   {
+    "id": 4,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 10 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "수면 제한 요법의 기본 기상 시간 7:00이 적용되는 내용이 포함되어 있으며, 변경 대상과 동일한 사실이다.",
+    "part": 1
+   }
+  ],
+  "anchors": {
+   "MDSR": "Req. 108"
+  },
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 1,
+  "n_cells": 384,
+  "doc_chars": 10788,
+  "doc_tokens": 5394,
+  "n_candidates": 38,
+  "n_relevant": 10,
+  "n_retrieved": 10,
+  "context_tokens": 11799,
+  "llm_calls": 5,
+  "rounds": 3,
+  "tokens_in": 13413,
+  "tokens_out": 2506,
+  "cost_usd": 0.0,
+  "seconds": 265.45
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "case_id": "T1_53",
+ "config_hash": "31fb367887edac80",
+ "stages": {
+  "graph": {
+   "cells": 384,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 1,
+   "doc_chars": 10788
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 2221,
+   "candidates": 5,
+   "units": 5,
+   "relevant": 5,
+   "by_kind": {
+    "origin": 2,
+    "value": 3
+   }
+  },
+  "editor": {
+   "context_chars": 2103,
+   "exec_errors": 0,
+   "targets": 5,
+   "structural": 0,
+   "edits": 5
+  }
+ },
+ "llm_calls": 2,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1318,
+   "tokens_out": 207,
+   "seconds": 18.17,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 1257,
+   "tokens_out": 401,
+   "seconds": 35.383,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 2575,
+ "tokens_out": 608,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 5,
+   "exec_errors": 0,
+   "tokens": 3183,
+   "sites": [
+    "[MDSR | Req. 10 | 기준#p1]",
+    "[MDSR | Req. 10 | 기준#p2]",
+    "[MDSR | Req. 10 | 설명]",
+    "[MDSR | Req. 8 | 기준#p2]",
+    "[MDSR | Req. 8 | 설명]"
+   ],
+   "issue_list": []
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_53/input/MDSR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_53/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_53/round0/MDSR.docx",
+  "work/cascade_full/T1_53/final/MDSR.docx"
+ ],
+ "violations": [],
+ "seconds": 54.011,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_53/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 8 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "칸 내용에 '7:00'이라는 바뀌는 사실의 값이 포함되어 있다."
+   },
+   {
+    "id": 1,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 8 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "칸 내용에 '아침 7시'라는 바뀌는 사실의 값이 포함되어 있다."
+   },
+   {
+    "id": 2,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 10 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "칸 내용에 '7시에 기상을 하도록 설정'이라는 바뀌는 사실의 값이 포함되어 있다."
+   },
+   {
+    "id": 3,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 10 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "칸 내용에 '7:00을 기상 시간으로 기본 설정'이라는 바뀌는 사실의 값이 포함되어 있다."
+   },
+   {
+    "id": 4,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 10 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "칸 내용에 '아침 7시가 적용됨'이라는 바뀌는 사실의 값이 포함되어 있다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 1,
+  "n_cells": 384,
+  "doc_chars": 10788,
+  "doc_tokens": 5394,
+  "n_candidates": 5,
+  "n_relevant": 5,
+  "n_retrieved": 0,
+  "context_tokens": 2575,
+  "llm_calls": 2,
+  "rounds": 1,
+  "tokens_in": 2575,
+  "tokens_out": 608,
+  "cost_usd": 0.0,
+  "seconds": 54.01
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "case_id": "flask_007",
+ "old": "Jinja2",
+ "new": "Jinja",
+ "origin": {
+  "file": "docs/design.rst",
+  "line": 101
+ },
+ "changed": [
+  {
+   "file": "docs/design.rst",
+   "line": 101
+  },
+  {
+   "file": "docs/design.rst",
+   "line": 102
+  },
+  {
+   "file": "docs/design.rst",
+   "line": 110
+  },
+  {
+   "file": "docs/design.rst",
+   "line": 121
+  },
+  {
+   "file": "docs/design.rst",
+   "line": 122
+  },
+  {
+   "file": "docs/design.rst",
+   "line": 153
+  },
+  {
+   "file": "docs/design.rst",
+   "line": 211
+  },
+  {
+   "file": "docs/patterns/streaming.rst",
+   "line": 32
+  },
+  {
+   "file": "docs/patterns/wtforms.rst",
+   "line": 102
+  },
+  {
+   "file": "docs/quickstart.rst",
+   "line": 355
+  },
+  {
+   "file": "docs/quickstart.rst",
+   "line": 395
+  },
+  {
+   "file": "docs/quickstart.rst",
+   "line": 396
+  },
+  {
+   "file": "docs/templating.rst",
+   "line": 4
+  },
+  {
+   "file": "docs/templating.rst",
+   "line": 5
+  },
+  {
+   "file": "docs/templating.rst",
+   "line": 7
+  },
+  {
+   "file": "docs/templating.rst",
+   "line": 9
+  },
+  {
+   "file": "docs/templating.rst",
+   "line": 11
+  },
+  {
+   "file": "docs/templating.rst",
+   "line": 18
+  },
+  {
+   "file": "docs/templating.rst",
+   "line": 28
+  },
+  {
+   "file": "docs/templating.rst",
+   "line": 34
+  },
+  {
+   "file": "docs/templating.rst",
+   "line": 143
+  },
+  {
+   "file": "docs/templating.rst",
+   "line": 160
+  },
+  {
+   "file": "docs/templating.rst",
+   "line": 214
+  },
+  {
+   "file": "docs/web-security.rst",
+   "line": 54
+  },
+  {
+   "file": "docs/web-security.rst",
+   "line": 59
+  },
+  {
+   "file": "docs/web-security.rst",
+   "line": 68
+  }
+ ],
+ "traps": [
+  {
+   "file": "docs/design.rst",
+   "line": 99
+  },
+  {
+   "file": "docs/tutorial/install.rst",
+   "line": 79
+  }
+ ]
+}

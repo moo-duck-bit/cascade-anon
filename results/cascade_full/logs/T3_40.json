@@ -1,0 +1,416 @@
+{
+ "case_id": "T3_40",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 384,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 1,
+   "doc_chars": 10788
+  },
+  "retrieval": {
+   "calls": 1,
+   "chunks": 10,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "웨어러블 연동 서버는 사용자가 연동한 웨어러블 기기의 수면 측정값을 받아 저장할 수 있어야 하며, 저장 전에 받은 데이터의 형식과 값의 범위를 검증하여야 한다.",
+   "clause_ids": [
+    "첨부3-SI-05-세부요구사항",
+    "첨부3-SI-11-세부요구사항",
+    "첨부4-p6-c1",
+    "첨부3-SI-05-시험방법",
+    "첨부3-p11-c1",
+    "첨부3-p69-c1",
+    "첨부3-RA-04-세부요구사항",
+    "첨부5-p25-c4",
+    "첨부3-p68-c2",
+    "첨부3-p70-c1"
+   ]
+  },
+  "locator": {
+   "context_chars": 12068,
+   "candidates": 33,
+   "units": 27,
+   "relevant": 9,
+   "by_kind": {
+    "insert": 6,
+    "link": 3
+   }
+  },
+  "editor": {
+   "context_chars": 5593,
+   "exec_errors": 0,
+   "targets": 4,
+   "structural": 5,
+   "edits": 9
+  }
+ },
+ "llm_calls": 2,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 7423,
+   "tokens_out": 1185,
+   "seconds": 127.759,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 3579,
+   "tokens_out": 326,
+   "seconds": 31.444,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 11002,
+ "tokens_out": 1511,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 9,
+   "exec_errors": 0,
+   "tokens": 12513,
+   "sites": [
+    "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | Req. 109 | 기준#p1]",
+    "[MDSR | Req. 109 | 기준#p2]",
+    "[MDSR | Req. 109 | 목적]",
+    "[MDSR | Req. 109 | 번호]",
+    "[MDSR | Req. 109 | 설명]",
+    "[MDSR | Req. 109 | 제목]",
+    "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+   ],
+   "issue_list": []
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T3_40/input/MDSR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T3_40/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T3_40/round0/MDSR.docx",
+  "work/cascade_full/T3_40/final/MDSR.docx"
+ ],
+ "violations": [],
+ "seconds": 159.888,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T3_40/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "link",
+    "sec": "IA-01",
+    "sites": [
+     "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "사용자 식별 및 인증은 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 1,
+    "kind": "link",
+    "sec": "IA-02",
+    "sites": [
+     "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "계정 관리는 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 2,
+    "kind": "link",
+    "sec": "IA-03",
+    "sites": [
+     "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "식별정보 관리는 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 3,
+    "kind": "link",
+    "sec": "IA-04",
+    "sites": [
+     "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "인증정보 관리는 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 4,
+    "kind": "link",
+    "sec": "IA-05",
+    "sites": [
+     "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "비밀번호 강도 설정은 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 5,
+    "kind": "link",
+    "sec": "IA-06",
+    "sites": [
+     "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "인증정보 피드백은 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 6,
+    "kind": "link",
+    "sec": "IA-07",
+    "sites": [
+     "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "연속 로그인 실패 제한은 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 7,
+    "kind": "link",
+    "sec": "IA-08",
+    "sites": [
+     "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "시스템 사용 알림 메시지는 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 8,
+    "kind": "link",
+    "sec": "UC-01",
+    "sites": [
+     "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "권한 부여는 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 9,
+    "kind": "link",
+    "sec": "UC-03",
+    "sites": [
+     "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "세션 잠금은 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 10,
+    "kind": "link",
+    "sec": "UC-04",
+    "sites": [
+     "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "감사기록 생성은 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 11,
+    "kind": "link",
+    "sec": "UC-05",
+    "sites": [
+     "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "감사 처리 실패 대응은 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 12,
+    "kind": "link",
+    "sec": "UC-06",
+    "sites": [
+     "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "타임스탬프는 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 13,
+    "kind": "link",
+    "sec": "SI-01",
+    "sites": [
+     "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "데이터 무결성 보장은 웨어러블 데이터 수신 및 검증 기능과 직접 관련됨"
+   },
+   {
+    "id": 14,
+    "kind": "link",
+    "sec": "SI-02",
+    "sites": [
+     "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "악성코드 보호는 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 15,
+    "kind": "link",
+    "sec": "SI-03",
+    "sites": [
+     "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "보안 기능 검증은 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 16,
+    "kind": "link",
+    "sec": "SI-04",
+    "sites": [
+     "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "소프트웨어 무결성 점검은 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 17,
+    "kind": "link",
+    "sec": "SI-05",
+    "sites": [
+     "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "입력값 검증은 웨어러블 데이터 수신 및 검증 기능과 직접 관련됨"
+   },
+   {
+    "id": 18,
+    "kind": "link",
+    "sec": "SI-06",
+    "sites": [
+     "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "오류 시 상태 유지 기능은 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 19,
+    "kind": "link",
+    "sec": "SI-07",
+    "sites": [
+     "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "오류 처리는 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 20,
+    "kind": "link",
+    "sec": "DC-01",
+    "sites": [
+     "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "기밀성 보장은 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 21,
+    "kind": "link",
+    "sec": "DC-03",
+    "sites": [
+     "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "암호화 사용은 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 22,
+    "kind": "link",
+    "sec": "TRE-01",
+    "sites": [
+     "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "감사로그 접근 제한은 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 23,
+    "kind": "link",
+    "sec": "RA-01",
+    "sites": [
+     "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "서비스 거부 방지는 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 24,
+    "kind": "link",
+    "sec": "RA-02",
+    "sites": [
+     "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "의료기기 백업은 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 25,
+    "kind": "link",
+    "sec": "RA-03",
+    "sites": [
+     "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "의료기기 복구 및 재구성은 웨어러블 데이터 수신 및 검증 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 26,
+    "kind": "link",
+    "sec": "RA-04",
+    "sites": [
+     "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "네트워크 및 보안 구성 설정은 웨어러블 데이터 수신 및 검증 기능과 직접 관련됨"
+   }
+  ],
+  "anchors": {
+   "MDSR": "Req. 108"
+  },
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 1,
+  "n_cells": 384,
+  "doc_chars": 10788,
+  "doc_tokens": 5394,
+  "n_candidates": 33,
+  "n_relevant": 9,
+  "n_retrieved": 10,
+  "context_tokens": 11002,
+  "llm_calls": 2,
+  "rounds": 1,
+  "tokens_in": 11002,
+  "tokens_out": 1511,
+  "cost_usd": 0.0,
+  "seconds": 159.89
+ }
+}

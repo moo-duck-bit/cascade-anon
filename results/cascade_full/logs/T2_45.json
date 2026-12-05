@@ -1,0 +1,434 @@
+{
+ "case_id": "T2_45",
+ "config_hash": "cf2f33ed5676d2ba",
+ "stages": {
+  "graph": {
+   "cells": 812,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 2,
+   "doc_chars": 19715
+  },
+  "retrieval": {
+   "calls": 2,
+   "chunks": 17,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "독립형 소프트웨어 의료기기(SaMD) samd 적용 예외사항 적용하지 않는다 | 모바일 코드(외부 스크립트 콘텐츠) 실행 mobile_code 적용 예외사항 적용하지 않는다",
+   "clause_ids": [
+    "첨부3-SI-10-예외",
+    "첨부3-SI-11-예외",
+    "첨부3-p9-c2",
+    "첨부3-SI-02-세부요구사항",
+    "첨부5-p6-c2",
+    "첨부3-SI-06-예외",
+    "첨부4-p3-c14",
+    "첨부5-p7-c3",
+    "첨부3-DC-02-예외",
+    "첨부4-p4-c1",
+    "첨부3-UC-02-예외",
+    "첨부3-UC-02-시험기준",
+    "첨부5-p7-c4",
+    "첨부3-UC-02-세부요구사항",
+    "첨부3-UC-02-시험방법",
+    "첨부3-IA-07-예외",
+    "첨부3-IA-08-예외"
+   ]
+  },
+  "locator": {
+   "context_chars": 4589,
+   "candidates": 18,
+   "units": 6,
+   "relevant": 18,
+   "by_kind": {
+    "rule": 12,
+    "rule_link": 6
+   }
+  },
+  "editor": {
+   "context_chars": 5946,
+   "exec_errors": 6,
+   "targets": 12,
+   "structural": 6,
+   "edits": 12
+  }
+ },
+ "llm_calls": 4,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 2928,
+   "tokens_out": 262,
+   "seconds": 59.119,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 3777,
+   "tokens_out": 594,
+   "seconds": 125.078,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 4971,
+   "tokens_out": 544,
+   "seconds": 199.907,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r2",
+   "calls": 1,
+   "tokens_in": 4484,
+   "tokens_out": 370,
+   "seconds": 142.099,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 16160,
+ "tokens_out": 1770,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 10,
+   "real_issues": 10,
+   "by_type": {
+    "V4": 4,
+    "E": 6
+   },
+   "edits": 12,
+   "exec_errors": 6,
+   "tokens": 7561,
+   "sites": [
+    "[XXCS | SI-10 | 적용 여부]",
+    "[XXCS | SI-10 | 체크리스트 입증 방법]",
+    "[XXCS | SI-10 | 체크리스트 적용 여부]",
+    "[XXCS | SI-10 | 판정]",
+    "[XXCS | SI-11 | 적용 여부]",
+    "[XXCS | SI-11 | 체크리스트 입증 방법]",
+    "[XXCS | SI-11 | 체크리스트 적용 여부]",
+    "[XXCS | SI-11 | 판정]",
+    "[XXCS | UC-02 | 적용 여부]",
+    "[XXCS | UC-02 | 체크리스트 입증 방법]",
+    "[XXCS | UC-02 | 체크리스트 적용 여부]",
+    "[XXCS | UC-02 | 판정]"
+   ],
+   "issue_list": [
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 입증 방법]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 판정]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "E",
+     "site": "[MDSR | SI-10 | 소프트웨어 기능 요구사항 번호]",
+     "detail": "TargetError: 연결 칸은 set_cell로 바꿀 수 없습니다. add_link 또는 remove_link를 쓰세요."
+    },
+    {
+     "type": "E",
+     "site": "[XXCS | SI-10 | 해당 요구사항]",
+     "detail": "TargetError: 연결 칸은 set_cell로 바꿀 수 없습니다. add_link 또는 remove_link를 쓰세요."
+    },
+    {
+     "type": "E",
+     "site": "[MDSR | SI-11 | 소프트웨어 기능 요구사항 번호]",
+     "detail": "TargetError: 연결 칸은 set_cell로 바꿀 수 없습니다. add_link 또는 remove_link를 쓰세요."
+    },
+    {
+     "type": "E",
+     "site": "[XXCS | SI-11 | 해당 요구사항]",
+     "detail": "TargetError: 연결 칸은 set_cell로 바꿀 수 없습니다. add_link 또는 remove_link를 쓰세요."
+    },
+    {
+     "type": "E",
+     "site": "[MDSR | UC-02 | 소프트웨어 기능 요구사항 번호]",
+     "detail": "TargetError: 연결 칸은 set_cell로 바꿀 수 없습니다. add_link 또는 remove_link를 쓰세요."
+    },
+    {
+     "type": "E",
+     "site": "[XXCS | UC-02 | 해당 요구사항]",
+     "detail": "TargetError: 연결 칸은 set_cell로 바꿀 수 없습니다. add_link 또는 remove_link를 쓰세요."
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "issues": 4,
+   "real_issues": 4,
+   "by_type": {
+    "V5": 4
+   },
+   "edits": 22,
+   "exec_errors": 0,
+   "tokens": 13076,
+   "sites": [
+    "[MDSR | SI-10 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | SI-11 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | UC-02 | 소프트웨어 기능 요구사항 번호]",
+    "[XXCS | SI-10 | 적용 여부]",
+    "[XXCS | SI-10 | 체크리스트 입증 방법]",
+    "[XXCS | SI-10 | 체크리스트 적용 여부]",
+    "[XXCS | SI-10 | 판정]",
+    "[XXCS | SI-10 | 해당 요구사항]",
+    "[XXCS | SI-11 | 적용 여부]",
+    "[XXCS | SI-11 | 체크리스트 입증 방법]",
+    "[XXCS | SI-11 | 체크리스트 적용 여부]",
+    "[XXCS | SI-11 | 판정]",
+    "[XXCS | SI-11 | 해당 요구사항]",
+    "[XXCS | UC-02 | 적용 여부]",
+    "[XXCS | UC-02 | 체크리스트 입증 방법]",
+    "[XXCS | UC-02 | 체크리스트 적용 여부]",
+    "[XXCS | UC-02 | 판정]",
+    "[XXCS | UC-02 | 해당 요구사항]",
+    "[XXCS | UC-07 | 적용 여부]",
+    "[XXCS | UC-07 | 체크리스트 입증 방법]",
+    "[XXCS | UC-07 | 체크리스트 적용 여부]",
+    "[XXCS | UC-07 | 판정]"
+   ],
+   "issue_list": [
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 체크리스트 적용 여부]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 적용 여부]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 체크리스트 입증 방법]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 판정]",
+     "detail": "후보 밖의 칸을 고침"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "issues": 4,
+   "real_issues": 4,
+   "by_type": {
+    "V4": 4
+   },
+   "edits": 18,
+   "exec_errors": 0,
+   "tokens": 17930,
+   "sites": [
+    "[MDSR | SI-10 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | SI-11 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | UC-02 | 소프트웨어 기능 요구사항 번호]",
+    "[XXCS | SI-10 | 적용 여부]",
+    "[XXCS | SI-10 | 체크리스트 입증 방법]",
+    "[XXCS | SI-10 | 체크리스트 적용 여부]",
+    "[XXCS | SI-10 | 판정]",
+    "[XXCS | SI-10 | 해당 요구사항]",
+    "[XXCS | SI-11 | 적용 여부]",
+    "[XXCS | SI-11 | 체크리스트 입증 방법]",
+    "[XXCS | SI-11 | 체크리스트 적용 여부]",
+    "[XXCS | SI-11 | 판정]",
+    "[XXCS | SI-11 | 해당 요구사항]",
+    "[XXCS | UC-02 | 적용 여부]",
+    "[XXCS | UC-02 | 체크리스트 입증 방법]",
+    "[XXCS | UC-02 | 체크리스트 적용 여부]",
+    "[XXCS | UC-02 | 판정]",
+    "[XXCS | UC-02 | 해당 요구사항]"
+   ],
+   "issue_list": [
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 입증 방법]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 판정]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    }
+   ]
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T2_45/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T2_45/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T2_45/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T2_45/round0/MDSR.docx",
+  "work/cascade_full/T2_45/round0/XXCS.docx",
+  "work/cascade_full/T2_45/round1/MDSR.docx",
+  "work/cascade_full/T2_45/round1/XXCS.docx",
+  "work/cascade_full/T2_45/round2/MDSR.docx",
+  "work/cascade_full/T2_45/round2/XXCS.docx",
+  "work/cascade_full/T2_45/final/MDSR.docx",
+  "work/cascade_full/T2_45/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 528.935,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T2_45/final",
+  "final_issues": {
+   "V4": 4
+  },
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "rule_link",
+    "sec": "",
+    "sites": [
+     "[MDSR | SI-10 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "samd 속성이 false로 변경되어 SI-10이 적용되지 않도록 연결 관계가 변경되어야 한다."
+   },
+   {
+    "id": 1,
+    "kind": "rule_link",
+    "sec": "",
+    "sites": [
+     "[XXCS | SI-10 | 해당 요구사항]"
+    ],
+    "relevant": true,
+    "reason": "samd 속성이 false로 변경되어 SI-10이 적용되지 않도록 연결 관계가 변경되어야 한다."
+   },
+   {
+    "id": 2,
+    "kind": "rule_link",
+    "sec": "",
+    "sites": [
+     "[MDSR | SI-11 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "samd 속성이 false로 변경되어 SI-11이 적용되지 않도록 연결 관계가 변경되어야 한다."
+   },
+   {
+    "id": 3,
+    "kind": "rule_link",
+    "sec": "",
+    "sites": [
+     "[XXCS | SI-11 | 해당 요구사항]"
+    ],
+    "relevant": true,
+    "reason": "samd 속성이 false로 변경되어 SI-11이 적용되지 않도록 연결 관계가 변경되어야 한다."
+   },
+   {
+    "id": 4,
+    "kind": "rule_link",
+    "sec": "",
+    "sites": [
+     "[MDSR | UC-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "mobile_code 속성이 true로 변경되어 UC-02가 적용되도록 연결 관계가 변경되어야 한다."
+   },
+   {
+    "id": 5,
+    "kind": "rule_link",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-02 | 해당 요구사항]"
+    ],
+    "relevant": true,
+    "reason": "mobile_code 속성이 true로 변경되어 UC-02가 적용되도록 연결 관계가 변경되어야 한다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {
+   "flips": [
+    {
+     "sec": "SI-10",
+     "before": "N/A",
+     "after": "적용",
+     "rule": "R08"
+    },
+    {
+     "sec": "SI-11",
+     "before": "N/A",
+     "after": "적용",
+     "rule": "R08"
+    },
+    {
+     "sec": "UC-02",
+     "before": "N/A",
+     "after": "적용",
+     "rule": "R06"
+    }
+   ],
+   "notes": [],
+   "attr": "samd",
+   "attrs": [
+    "samd",
+    "mobile_code"
+   ]
+  }
+ },
+ "stop_reason": "max_rounds",
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 812,
+  "doc_chars": 19715,
+  "doc_tokens": 9857,
+  "n_candidates": 18,
+  "n_relevant": 18,
+  "n_retrieved": 17,
+  "context_tokens": 6705,
+  "llm_calls": 4,
+  "rounds": 3,
+  "tokens_in": 16160,
+  "tokens_out": 1770,
+  "cost_usd": 0.0,
+  "seconds": 528.93
+ }
+}

@@ -1,0 +1,884 @@
+{
+ "case_id": "T3_58",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 384,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 1,
+   "doc_chars": 10788
+  },
+  "retrieval": {
+   "calls": 2,
+   "chunks": 10
+  },
+  "locator": {
+   "context_chars": 12739,
+   "candidates": 36,
+   "units": 30,
+   "relevant": 13
+  },
+  "editor": {
+   "context_chars": 6503,
+   "exec_errors": 0,
+   "targets": 7,
+   "structural": 6,
+   "edits": 13
+  }
+ },
+ "llm_calls": 4,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 6723,
+   "tokens_out": 1119,
+   "seconds": 111.752,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 2759,
+   "tokens_out": 267,
+   "seconds": 23.217,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1045,
+   "tokens_out": 192,
+   "seconds": 16.707,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 1263,
+   "tokens_out": 238,
+   "seconds": 20.488,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 11790,
+ "tokens_out": 1816,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 10,
+   "exec_errors": 0,
+   "tokens": 10868,
+   "sites": [
+    "[MDSR | Req. 19 | 기준#p1]",
+    "[MDSR | Req. 19 | 기준#p2]",
+    "[MDSR | Req. 19 | 목적]",
+    "[MDSR | Req. 19 | 번호]",
+    "[MDSR | Req. 19 | 설명]",
+    "[MDSR | Req. 19 | 제목]",
+    "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]"
+   ],
+   "issue_list": [],
+   "part": 0
+  },
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 3,
+   "exec_errors": 0,
+   "tokens": 13606,
+   "sites": [
+    "[MDSR | Req. 10 | 기준#p1]",
+    "[MDSR | Req. 10 | 설명]",
+    "[MDSR | Req. 8 | 설명]"
+   ],
+   "issue_list": [],
+   "part": 1
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T3_58/input/MDSR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T3_58/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T3_58/part0/round0/MDSR.docx",
+  "work/cascade_full/T3_58/part1/round0/MDSR.docx",
+  "work/cascade_full/T3_58/final/MDSR.docx"
+ ],
+ "violations": [],
+ "seconds": 172.84,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T3_58/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "parts": [
+  {
+   "kind": "T3_add",
+   "stop_reason": "no_issues",
+   "stages": {
+    "retrieval": {
+     "calls": 1,
+     "chunks": 10,
+     "retriever": "hybrid",
+     "k": 10,
+     "query": "의료진 메모 확인 사용자는 의료진이 남긴 메모를 앱에서 확인할 수 있어야 하며, 메모를 열람할 때마다 열람자와 열람 시각을 감사기록으로 생성하여야 한다.",
+     "clause_ids": [
+      "첨부3-UC-04-시험방법",
+      "첨부3-UC-07-시험방법",
+      "첨부3-UC-04-세부요구사항",
+      "첨부3-UC-06-세부요구사항",
+      "첨부3-UC-04-시험기준",
+      "첨부3-UC-06-시험방법",
+      "첨부3-UC-05-시험방법",
+      "첨부3-SI-03-시험방법",
+      "첨부3-UC-07-시험기준",
+      "첨부3-TRE-01-시험방법"
+     ]
+    },
+    "locator": {
+     "context_chars": 10982,
+     "candidates": 33,
+     "units": 27,
+     "relevant": 10,
+     "by_kind": {
+      "insert": 6,
+      "link": 4
+     }
+    },
+    "editor": {
+     "context_chars": 4394,
+     "exec_errors": 0,
+     "targets": 4,
+     "structural": 6,
+     "edits": 10
+    }
+   },
+   "judgments": [
+    {
+     "id": 0,
+     "kind": "link",
+     "sec": "IA-01",
+     "sites": [
+      "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "사용자 식별 및 인증은 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 1,
+     "kind": "link",
+     "sec": "IA-02",
+     "sites": [
+      "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "계정 관리는 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 2,
+     "kind": "link",
+     "sec": "IA-03",
+     "sites": [
+      "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "식별정보 관리는 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 3,
+     "kind": "link",
+     "sec": "IA-04",
+     "sites": [
+      "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "인증정보 관리는 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 4,
+     "kind": "link",
+     "sec": "IA-05",
+     "sites": [
+      "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "비밀번호 강도 설정은 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 5,
+     "kind": "link",
+     "sec": "IA-06",
+     "sites": [
+      "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "인증정보에 대한 피드백은 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 6,
+     "kind": "link",
+     "sec": "IA-07",
+     "sites": [
+      "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "연속적인 로그인 시도 실패 시 로그인 제한은 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 7,
+     "kind": "link",
+     "sec": "IA-08",
+     "sites": [
+      "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "시스템 사용 알림 메시지는 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 8,
+     "kind": "link",
+     "sec": "UC-01",
+     "sites": [
+      "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "권한 부여는 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 9,
+     "kind": "link",
+     "sec": "UC-03",
+     "sites": [
+      "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "세션 잠금은 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 10,
+     "kind": "link",
+     "sec": "UC-04",
+     "sites": [
+      "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": true,
+     "reason": "감사기록 생성은 메모 열람 시 열람자와 열람 시각을 기록하는 감사 이벤트에 해당함"
+    },
+    {
+     "id": 11,
+     "kind": "link",
+     "sec": "UC-05",
+     "sites": [
+      "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "감사 처리 실패 대응은 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 12,
+     "kind": "link",
+     "sec": "UC-06",
+     "sites": [
+      "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": true,
+     "reason": "타임스탬프는 감사기록에 포함되어야 하며, 열람 시각을 기록하는 데 사용됨"
+    },
+    {
+     "id": 13,
+     "kind": "link",
+     "sec": "SI-01",
+     "sites": [
+      "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "통신 무결성 보장은 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 14,
+     "kind": "link",
+     "sec": "SI-02",
+     "sites": [
+      "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "악성코드로부터 보호는 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 15,
+     "kind": "link",
+     "sec": "SI-03",
+     "sites": [
+      "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": true,
+     "reason": "보안 기능 검증은 감사기록 생성 기능이 정상 동작하는지 확인하는 데 해당함"
+    },
+    {
+     "id": 16,
+     "kind": "link",
+     "sec": "SI-04",
+     "sites": [
+      "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "소프트웨어 및 정보 무결성 점검은 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 17,
+     "kind": "link",
+     "sec": "SI-05",
+     "sites": [
+      "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "입력값 검증은 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 18,
+     "kind": "link",
+     "sec": "SI-06",
+     "sites": [
+      "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "오류 시 사전 결정된 상태로 출력은 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 19,
+     "kind": "link",
+     "sec": "SI-07",
+     "sites": [
+      "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "오류 처리는 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 20,
+     "kind": "link",
+     "sec": "DC-01",
+     "sites": [
+      "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "정보 기밀성 보장은 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 21,
+     "kind": "link",
+     "sec": "DC-03",
+     "sites": [
+      "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "안전한 암호화 사용은 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 22,
+     "kind": "link",
+     "sec": "TRE-01",
+     "sites": [
+      "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": true,
+     "reason": "감사로그에 대한 비인가 접근 제한은 감사기록 생성과 관련된 보안 항목임"
+    },
+    {
+     "id": 23,
+     "kind": "link",
+     "sec": "RA-01",
+     "sites": [
+      "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "서비스 거부 방지는 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 24,
+     "kind": "link",
+     "sec": "RA-02",
+     "sites": [
+      "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "의료기기 백업은 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 25,
+     "kind": "link",
+     "sec": "RA-03",
+     "sites": [
+      "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "의료기기 복구 및 재구성은 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 26,
+     "kind": "link",
+     "sec": "RA-04",
+     "sites": [
+      "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "네트워크 및 보안 구성 설정은 메모 열람 시 감사기록 생성과 직접 관련되지 않음"
+    }
+   ],
+   "anchors": {
+    "MDSR": "Req. 18"
+   },
+   "rule_info": {}
+  },
+  {
+   "kind": "T1",
+   "stop_reason": "no_issues",
+   "stages": {
+    "retrieval": {
+     "calls": 1,
+     "chunks": 0,
+     "retriever": "hybrid",
+     "k": 10,
+     "query": "",
+     "clause_ids": []
+    },
+    "locator": {
+     "context_chars": 1757,
+     "candidates": 3,
+     "units": 3,
+     "relevant": 3,
+     "by_kind": {
+      "origin": 1,
+      "value": 2
+     }
+    },
+    "editor": {
+     "context_chars": 2109,
+     "exec_errors": 0,
+     "targets": 3,
+     "structural": 0,
+     "edits": 3
+    }
+   },
+   "judgments": [
+    {
+     "id": 0,
+     "kind": "origin",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 8 | 설명]"
+     ],
+     "relevant": true,
+     "reason": "칸 내용에 '22:00과 7:00을 기본값으로 포함하여야 한다'고 명시되어 있어, 바뀌는 사실인 '수면 제한 요법 기본 취침 시간'이 포함되어 있다."
+    },
+    {
+     "id": 1,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 10 | 설명]"
+     ],
+     "relevant": true,
+     "reason": "칸 내용에 '22시에 취침'이라는 바뀌는 사실이 포함되어 있어, 변경 요청과 직접적으로 관련된다."
+    },
+    {
+     "id": 2,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 10 | 기준#p1]"
+     ],
+     "relevant": true,
+     "reason": "칸 내용에 '22:00을 취침 시간으로 기본 설정'이라는 바뀌는 사실이 포함되어 있어, 변경 요청과 직접적으로 관련된다."
+    }
+   ],
+   "anchors": {},
+   "rule_info": {}
+  }
+ ],
+ "merge": {
+  "conflicts": []
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "link",
+    "sec": "IA-01",
+    "sites": [
+     "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "사용자 식별 및 인증은 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 1,
+    "kind": "link",
+    "sec": "IA-02",
+    "sites": [
+     "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "계정 관리는 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 2,
+    "kind": "link",
+    "sec": "IA-03",
+    "sites": [
+     "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "식별정보 관리는 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 3,
+    "kind": "link",
+    "sec": "IA-04",
+    "sites": [
+     "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "인증정보 관리는 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 4,
+    "kind": "link",
+    "sec": "IA-05",
+    "sites": [
+     "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "비밀번호 강도 설정은 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 5,
+    "kind": "link",
+    "sec": "IA-06",
+    "sites": [
+     "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "인증정보에 대한 피드백은 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 6,
+    "kind": "link",
+    "sec": "IA-07",
+    "sites": [
+     "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "연속적인 로그인 시도 실패 시 로그인 제한은 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 7,
+    "kind": "link",
+    "sec": "IA-08",
+    "sites": [
+     "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "시스템 사용 알림 메시지는 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 8,
+    "kind": "link",
+    "sec": "UC-01",
+    "sites": [
+     "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "권한 부여는 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 9,
+    "kind": "link",
+    "sec": "UC-03",
+    "sites": [
+     "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "세션 잠금은 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 10,
+    "kind": "link",
+    "sec": "UC-04",
+    "sites": [
+     "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "감사기록 생성은 메모 열람 시 열람자와 열람 시각을 기록하는 감사 이벤트에 해당함",
+    "part": 0
+   },
+   {
+    "id": 11,
+    "kind": "link",
+    "sec": "UC-05",
+    "sites": [
+     "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "감사 처리 실패 대응은 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 12,
+    "kind": "link",
+    "sec": "UC-06",
+    "sites": [
+     "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "타임스탬프는 감사기록에 포함되어야 하며, 열람 시각을 기록하는 데 사용됨",
+    "part": 0
+   },
+   {
+    "id": 13,
+    "kind": "link",
+    "sec": "SI-01",
+    "sites": [
+     "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "통신 무결성 보장은 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 14,
+    "kind": "link",
+    "sec": "SI-02",
+    "sites": [
+     "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "악성코드로부터 보호는 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 15,
+    "kind": "link",
+    "sec": "SI-03",
+    "sites": [
+     "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "보안 기능 검증은 감사기록 생성 기능이 정상 동작하는지 확인하는 데 해당함",
+    "part": 0
+   },
+   {
+    "id": 16,
+    "kind": "link",
+    "sec": "SI-04",
+    "sites": [
+     "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "소프트웨어 및 정보 무결성 점검은 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 17,
+    "kind": "link",
+    "sec": "SI-05",
+    "sites": [
+     "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "입력값 검증은 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 18,
+    "kind": "link",
+    "sec": "SI-06",
+    "sites": [
+     "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "오류 시 사전 결정된 상태로 출력은 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 19,
+    "kind": "link",
+    "sec": "SI-07",
+    "sites": [
+     "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "오류 처리는 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 20,
+    "kind": "link",
+    "sec": "DC-01",
+    "sites": [
+     "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "정보 기밀성 보장은 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 21,
+    "kind": "link",
+    "sec": "DC-03",
+    "sites": [
+     "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "안전한 암호화 사용은 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 22,
+    "kind": "link",
+    "sec": "TRE-01",
+    "sites": [
+     "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "감사로그에 대한 비인가 접근 제한은 감사기록 생성과 관련된 보안 항목임",
+    "part": 0
+   },
+   {
+    "id": 23,
+    "kind": "link",
+    "sec": "RA-01",
+    "sites": [
+     "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "서비스 거부 방지는 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 24,
+    "kind": "link",
+    "sec": "RA-02",
+    "sites": [
+     "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "의료기기 백업은 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 25,
+    "kind": "link",
+    "sec": "RA-03",
+    "sites": [
+     "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "의료기기 복구 및 재구성은 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 26,
+    "kind": "link",
+    "sec": "RA-04",
+    "sites": [
+     "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "네트워크 및 보안 구성 설정은 메모 열람 시 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 0,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 8 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "칸 내용에 '22:00과 7:00을 기본값으로 포함하여야 한다'고 명시되어 있어, 바뀌는 사실인 '수면 제한 요법 기본 취침 시간'이 포함되어 있다.",
+    "part": 1
+   },
+   {
+    "id": 1,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 10 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "칸 내용에 '22시에 취침'이라는 바뀌는 사실이 포함되어 있어, 변경 요청과 직접적으로 관련된다.",
+    "part": 1
+   },
+   {
+    "id": 2,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 10 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "칸 내용에 '22:00을 취침 시간으로 기본 설정'이라는 바뀌는 사실이 포함되어 있어, 변경 요청과 직접적으로 관련된다.",
+    "part": 1
+   }
+  ],
+  "anchors": {
+   "MDSR": "Req. 18"
+  },
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 1,
+  "n_cells": 384,
+  "doc_chars": 10788,
+  "doc_tokens": 5394,
+  "n_candidates": 36,
+  "n_relevant": 13,
+  "n_retrieved": 10,
+  "context_tokens": 11790,
+  "llm_calls": 4,
+  "rounds": 2,
+  "tokens_in": 11790,
+  "tokens_out": 1816,
+  "cost_usd": 0.0,
+  "seconds": 172.84
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "case_id": "T1_48",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 547,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 2,
+   "doc_chars": 15802
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 3221,
+   "candidates": 9,
+   "units": 9,
+   "relevant": 9,
+   "by_kind": {
+    "value": 3,
+    "origin": 3,
+    "same_id": 3
+   }
+  },
+  "editor": {
+   "context_chars": 2666,
+   "exec_errors": 0,
+   "targets": 9,
+   "structural": 0,
+   "edits": 9
+  }
+ },
+ "llm_calls": 2,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1898,
+   "tokens_out": 461,
+   "seconds": 38.558,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 1602,
+   "tokens_out": 729,
+   "seconds": 59.64,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 3500,
+ "tokens_out": 1190,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 9,
+   "exec_errors": 0,
+   "tokens": 4690,
+   "sites": [
+    "[MDDR | Req. 10 | 설계#p1]",
+    "[MDDR | Req. 10 | 설계#p2]",
+    "[MDDR | Req. 10 | 설계#p3]",
+    "[MDDR | Req. 8 | 설계#p3]",
+    "[MDSR | Req. 10 | 기준#p1]",
+    "[MDSR | Req. 10 | 기준#p2]",
+    "[MDSR | Req. 10 | 설명]",
+    "[MDSR | Req. 8 | 기준#p2]",
+    "[MDSR | Req. 8 | 설명]"
+   ],
+   "issue_list": []
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_48/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T1_48/input/MDDR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_48/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_48/round0/MDSR.docx",
+  "work/cascade_full/T1_48/round0/MDDR.docx",
+  "work/cascade_full/T1_48/final/MDSR.docx",
+  "work/cascade_full/T1_48/final/MDDR.docx"
+ ],
+ "violations": [],
+ "seconds": 98.801,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_48/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 8 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "수면일기의 기본값으로 7:00이 포함되어 있으므로 변경에 영향을 받는다."
+   },
+   {
+    "id": 1,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 8 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "기록 화면의 기본값으로 7:00이 포함되어 있으므로 변경에 영향을 받는다."
+   },
+   {
+    "id": 2,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 10 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "수면 제한 요법 기본 기상 시간의 값인 7:00이 명시되어 있으므로 변경에 영향을 받는다."
+   },
+   {
+    "id": 3,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 10 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "기상 시간의 기본값 7:00이 명시되어 있으므로 변경에 영향을 받는다."
+   },
+   {
+    "id": 4,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 10 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "기상 시간의 기본값 7:00이 적용됨을 확인하는 내용이므로 변경에 영향을 받는다."
+   },
+   {
+    "id": 5,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 8 | 설계#p3]"
+    ],
+    "relevant": true,
+    "reason": "수면 제한 요법의 기본 기상 시간 7:00이 명시되어 있으므로 변경에 영향을 받는다."
+   },
+   {
+    "id": 6,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 10 | 설계#p1]"
+    ],
+    "relevant": true,
+    "reason": "기상 시간의 기본값 7:00이 명시되어 있으므로 변경에 영향을 받는다."
+   },
+   {
+    "id": 7,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 10 | 설계#p2]"
+    ],
+    "relevant": true,
+    "reason": "기상 시간의 기본값 7:00이 명시되어 있으므로 변경에 영향을 받는다."
+   },
+   {
+    "id": 8,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 10 | 설계#p3]"
+    ],
+    "relevant": true,
+    "reason": "기상 시간의 기본값 7:00이 명시되어 있으므로 변경에 영향을 받는다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 547,
+  "doc_chars": 15802,
+  "doc_tokens": 7901,
+  "n_candidates": 9,
+  "n_relevant": 9,
+  "n_retrieved": 0,
+  "context_tokens": 3500,
+  "llm_calls": 2,
+  "rounds": 1,
+  "tokens_in": 3500,
+  "tokens_out": 1190,
+  "cost_usd": 0.0,
+  "seconds": 98.8
+ }
+}

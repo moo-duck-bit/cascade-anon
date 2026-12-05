@@ -1,0 +1,655 @@
+{
+ "case_id": "T1_32",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 812,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 2,
+   "doc_chars": 19715
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 6428,
+   "candidates": 23,
+   "units": 23,
+   "relevant": 14,
+   "by_kind": {
+    "value": 1,
+    "origin": 3,
+    "trace": 10
+   }
+  },
+  "editor": {
+   "context_chars": 4091,
+   "exec_errors": 0,
+   "targets": 14,
+   "structural": 0,
+   "edits": 8
+  }
+ },
+ "llm_calls": 4,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 3961,
+   "tokens_out": 1137,
+   "seconds": 99.641,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 2583,
+   "tokens_out": 639,
+   "seconds": 55.505,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 5512,
+   "tokens_out": 557,
+   "seconds": 53.949,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r2",
+   "calls": 1,
+   "tokens_in": 4886,
+   "tokens_out": 191,
+   "seconds": 16.764,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 16942,
+ "tokens_out": 2524,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 24,
+   "real_issues": 24,
+   "by_type": {
+    "V2": 9,
+    "V6": 6,
+    "V2b": 3,
+    "V6b": 6
+   },
+   "edits": 8,
+   "exec_errors": 0,
+   "tokens": 8320,
+   "sites": [
+    "[MDSR | 3.4 일반적 제한 | 본문#p2]",
+    "[MDSR | Req. 3 | 기준#p1]",
+    "[MDSR | Req. 3 | 기준#p2]",
+    "[MDSR | Req. 3 | 설명]",
+    "[XXCS | UC-03 | 시험방법#p2]",
+    "[XXCS | UC-03 | 확인결과#p2]",
+    "[XXCS | UC-06 | 시험방법#p3]",
+    "[XXCS | UC-06 | 확인결과#p3]"
+   ],
+   "issue_list": [
+    {
+     "type": "V2",
+     "site": "[MDSR | 3.4 일반적 제한 | 본문#p2]",
+     "detail": "관련 칸에 옛 값 15분이(가) 남아 있음"
+    },
+    {
+     "type": "V2",
+     "site": "[MDSR | Req. 3 | 설명]",
+     "detail": "관련 칸에 옛 값 15분이(가) 남아 있음"
+    },
+    {
+     "type": "V2",
+     "site": "[MDSR | Req. 3 | 기준#p1]",
+     "detail": "관련 칸에 옛 값 15분이(가) 남아 있음"
+    },
+    {
+     "type": "V2",
+     "site": "[XXCS | UC-03 | 시험방법#p1]",
+     "detail": "관련 칸에 옛 값 15분이(가) 남아 있음"
+    },
+    {
+     "type": "V6",
+     "site": "[XXCS | UC-03 | 시험방법#p1]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 5분이(가) 없음"
+    },
+    {
+     "type": "V2",
+     "site": "[XXCS | UC-03 | 확인결과#p1]",
+     "detail": "관련 칸에 옛 값 15분이(가) 남아 있음"
+    },
+    {
+     "type": "V6",
+     "site": "[XXCS | UC-03 | 확인결과#p1]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 5분이(가) 없음"
+    },
+    {
+     "type": "V2",
+     "site": "[XXCS | UC-06 | 시험방법#p1]",
+     "detail": "관련 칸에 옛 값 15분이(가) 남아 있음"
+    },
+    {
+     "type": "V6",
+     "site": "[XXCS | UC-06 | 시험방법#p1]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 5분이(가) 없음"
+    },
+    {
+     "type": "V2",
+     "site": "[XXCS | UC-06 | 시험방법#p2]",
+     "detail": "관련 칸에 옛 값 15분이(가) 남아 있음"
+    },
+    {
+     "type": "V6",
+     "site": "[XXCS | UC-06 | 시험방법#p2]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 5분이(가) 없음"
+    },
+    {
+     "type": "V2",
+     "site": "[XXCS | UC-06 | 확인결과#p1]",
+     "detail": "관련 칸에 옛 값 15분이(가) 남아 있음"
+    },
+    {
+     "type": "V6",
+     "site": "[XXCS | UC-06 | 확인결과#p1]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 5분이(가) 없음"
+    },
+    {
+     "type": "V2",
+     "site": "[XXCS | UC-06 | 확인결과#p2]",
+     "detail": "관련 칸에 옛 값 15분이(가) 남아 있음"
+    },
+    {
+     "type": "V6",
+     "site": "[XXCS | UC-06 | 확인결과#p2]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 5분이(가) 없음"
+    },
+    {
+     "type": "V2b",
+     "site": "[XXCS | IA-06 | 시험방법#p2]",
+     "detail": "출발 요구사항·같은 번호·연결 행 범위에 옛 값 15분이(가) 남아 있음(확인 필요)"
+    },
+    {
+     "type": "V2b",
+     "site": "[XXCS | IA-06 | 확인결과#p2]",
+     "detail": "출발 요구사항·같은 번호·연결 행 범위에 옛 값 15분이(가) 남아 있음(확인 필요)"
+    },
+    {
+     "type": "V2b",
+     "site": "[XXCS | IA-06 | 확인결과#p3]",
+     "detail": "출발 요구사항·같은 번호·연결 행 범위에 옛 값 15분이(가) 남아 있음(확인 필요)"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | 3.4 일반적 제한 | 본문#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 2 | 설명]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 2 | 기준#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 14 | 기준#p2]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | IA-02 | 시험방법#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | IA-02 | 확인결과#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "issues": 9,
+   "real_issues": 9,
+   "by_type": {
+    "V2b": 3,
+    "V6b": 6
+   },
+   "edits": 14,
+   "exec_errors": 0,
+   "tokens": 14389,
+   "sites": [
+    "[MDSR | 3.4 일반적 제한 | 본문#p2]",
+    "[MDSR | Req. 3 | 기준#p1]",
+    "[MDSR | Req. 3 | 기준#p2]",
+    "[MDSR | Req. 3 | 설명]",
+    "[XXCS | UC-03 | 시험방법#p1]",
+    "[XXCS | UC-03 | 시험방법#p2]",
+    "[XXCS | UC-03 | 확인결과#p1]",
+    "[XXCS | UC-03 | 확인결과#p2]",
+    "[XXCS | UC-06 | 시험방법#p1]",
+    "[XXCS | UC-06 | 시험방법#p2]",
+    "[XXCS | UC-06 | 시험방법#p3]",
+    "[XXCS | UC-06 | 확인결과#p1]",
+    "[XXCS | UC-06 | 확인결과#p2]",
+    "[XXCS | UC-06 | 확인결과#p3]"
+   ],
+   "issue_list": [
+    {
+     "type": "V2b",
+     "site": "[XXCS | IA-06 | 시험방법#p2]",
+     "detail": "출발 요구사항·같은 번호·연결 행 범위에 옛 값 15분이(가) 남아 있음(확인 필요)"
+    },
+    {
+     "type": "V2b",
+     "site": "[XXCS | IA-06 | 확인결과#p2]",
+     "detail": "출발 요구사항·같은 번호·연결 행 범위에 옛 값 15분이(가) 남아 있음(확인 필요)"
+    },
+    {
+     "type": "V2b",
+     "site": "[XXCS | IA-06 | 확인결과#p3]",
+     "detail": "출발 요구사항·같은 번호·연결 행 범위에 옛 값 15분이(가) 남아 있음(확인 필요)"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | 3.4 일반적 제한 | 본문#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 2 | 설명]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 2 | 기준#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 14 | 기준#p2]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | IA-02 | 시험방법#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | IA-02 | 확인결과#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "issues": 6,
+   "real_issues": 6,
+   "by_type": {
+    "V6b": 6
+   },
+   "edits": 17,
+   "exec_errors": 0,
+   "tokens": 19466,
+   "sites": [
+    "[MDSR | 3.4 일반적 제한 | 본문#p2]",
+    "[MDSR | Req. 3 | 기준#p1]",
+    "[MDSR | Req. 3 | 기준#p2]",
+    "[MDSR | Req. 3 | 설명]",
+    "[XXCS | IA-06 | 시험방법#p2]",
+    "[XXCS | IA-06 | 확인결과#p2]",
+    "[XXCS | IA-06 | 확인결과#p3]",
+    "[XXCS | UC-03 | 시험방법#p1]",
+    "[XXCS | UC-03 | 시험방법#p2]",
+    "[XXCS | UC-03 | 확인결과#p1]",
+    "[XXCS | UC-03 | 확인결과#p2]",
+    "[XXCS | UC-06 | 시험방법#p1]",
+    "[XXCS | UC-06 | 시험방법#p2]",
+    "[XXCS | UC-06 | 시험방법#p3]",
+    "[XXCS | UC-06 | 확인결과#p1]",
+    "[XXCS | UC-06 | 확인결과#p2]",
+    "[XXCS | UC-06 | 확인결과#p3]"
+   ],
+   "issue_list": [
+    {
+     "type": "V6b",
+     "site": "[MDSR | 3.4 일반적 제한 | 본문#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 2 | 설명]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 2 | 기준#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 14 | 기준#p2]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | IA-02 | 시험방법#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | IA-02 | 확인결과#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    }
+   ]
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_32/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T1_32/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_32/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_32/round0/MDSR.docx",
+  "work/cascade_full/T1_32/round0/XXCS.docx",
+  "work/cascade_full/T1_32/round1/MDSR.docx",
+  "work/cascade_full/T1_32/round1/XXCS.docx",
+  "work/cascade_full/T1_32/round2/MDSR.docx",
+  "work/cascade_full/T1_32/round2/XXCS.docx",
+  "work/cascade_full/T1_32/final/MDSR.docx",
+  "work/cascade_full/T1_32/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 228.203,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_32/final",
+  "final_issues": {
+   "V6b": 6
+  },
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | 3.4 일반적 제한 | 본문#p1]"
+    ],
+    "relevant": false,
+    "reason": "이 칸은 계정 잠금과 관련된 시간을 다루고 있으며, 의료진 대시보드 세션 종료 시간과는 다른 사실이다."
+   },
+   {
+    "id": 1,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | 3.4 일반적 제한 | 본문#p2]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드의 세션 종료 시간이 15분으로 명시되어 있으며, 변경 요청과 직접적으로 관련된다."
+   },
+   {
+    "id": 2,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 2 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "이 칸은 로그인 실패 시 잠금 시간과 계정 자동 잠금 기간을 다루고 있으며, 의료진 대시보드 세션 종료 시간과는 무관하다."
+   },
+   {
+    "id": 3,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 2 | 기준#p1]"
+    ],
+    "relevant": false,
+    "reason": "이 칸은 로그인 실패 시 잠금 시간을 다루고 있으며, 의료진 대시보드 세션 종료 시간과는 다른 사실이다."
+   },
+   {
+    "id": 4,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 3 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드의 세션 종료 시간이 15분으로 명시되어 있으며, 변경 요청과 직접적으로 관련된다."
+   },
+   {
+    "id": 5,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 3 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드의 세션 종료 시간이 15분으로 명시되어 있으며, 변경 요청과 직접적으로 관련된다."
+   },
+   {
+    "id": 6,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 3 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "세션 종료 15분 전에 사용자에게 안내를 제공하는 내용이 포함되어 있으며, 변경 요청과 관련된다."
+   },
+   {
+    "id": 7,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 14 | 기준#p2]"
+    ],
+    "relevant": false,
+    "reason": "알림 반복 간격이 15분으로 설정되어 있지만, 의료진 대시보드 세션 종료 시간과는 다른 사실이다."
+   },
+   {
+    "id": 8,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-02 | 시험방법#p1]"
+    ],
+    "relevant": false,
+    "reason": "이 칸은 계정 잠금 시간을 다루고 있으며, 의료진 대시보드 세션 종료 시간과는 다른 사실이다."
+   },
+   {
+    "id": 9,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-02 | 확인결과#p1]"
+    ],
+    "relevant": false,
+    "reason": "이 칸은 계정 잠금 시간을 다루고 있으며, 의료진 대시보드 세션 종료 시간과는 다른 사실이다."
+   },
+   {
+    "id": 10,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-06 | 시험방법#p2]"
+    ],
+    "relevant": false,
+    "reason": "이 칸은 계정 잠금 해제 시간을 다루고 있으며, 의료진 대시보드 세션 종료 시간과는 다른 사실이다."
+   },
+   {
+    "id": 11,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-06 | 확인결과#p2]"
+    ],
+    "relevant": false,
+    "reason": "이 칸은 계정 잠금 시간을 다루고 있으며, 의료진 대시보드 세션 종료 시간과는 다른 사실이다."
+   },
+   {
+    "id": 12,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-06 | 확인결과#p3]"
+    ],
+    "relevant": false,
+    "reason": "이 칸은 계정 잠금 해제 시간을 다루고 있으며, 의료진 대시보드 세션 종료 시간과는 다른 사실이다."
+   },
+   {
+    "id": 13,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-03 | 시험방법#p1]"
+    ],
+    "relevant": true,
+    "reason": "일반 사용자 세션 종료 시간을 시험하고 있으며, 변경 요청과 관련된 동일한 값(15분)을 사용한다."
+   },
+   {
+    "id": 14,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-03 | 시험방법#p2]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드 세션 종료 시간을 직접적으로 시험하고 있으며, 변경 요청과 관련된다."
+   },
+   {
+    "id": 15,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-03 | 확인결과#p1]"
+    ],
+    "relevant": true,
+    "reason": "일반 사용자 세션 종료 시간을 확인하고 있으며, 변경 요청과 관련된 동일한 값(15분)을 사용한다."
+   },
+   {
+    "id": 16,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-03 | 확인결과#p2]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드 세션 종료 시간을 직접적으로 확인하고 있으며, 변경 요청과 관련된다."
+   },
+   {
+    "id": 17,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-06 | 시험방법#p1]"
+    ],
+    "relevant": true,
+    "reason": "세션 종료 시점을 15분을 기준으로 확인하고 있으며, 변경 요청과 관련된다."
+   },
+   {
+    "id": 18,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-06 | 시험방법#p2]"
+    ],
+    "relevant": true,
+    "reason": "세션 종료 15분 전에 안내를 전달하는 것을 확인하고 있으며, 변경 요청과 관련된다."
+   },
+   {
+    "id": 19,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-06 | 시험방법#p3]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드의 세션 종료 시간이 15분을 기준으로 확인되고 있으며, 변경 요청과 직접적으로 관련된다."
+   },
+   {
+    "id": 20,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-06 | 확인결과#p1]"
+    ],
+    "relevant": true,
+    "reason": "세션 종료 시점을 15분을 기준으로 확인하고 있으며, 변경 요청과 관련된다."
+   },
+   {
+    "id": 21,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-06 | 확인결과#p2]"
+    ],
+    "relevant": true,
+    "reason": "세션 종료 15분 전에 안내를 전달하는 것을 확인하고 있으며, 변경 요청과 관련된다."
+   },
+   {
+    "id": 22,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-06 | 확인결과#p3]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드의 세션 종료 시간이 15분을 기준으로 확인되고 있으며, 변경 요청과 직접적으로 관련된다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "max_rounds",
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 812,
+  "doc_chars": 19715,
+  "doc_tokens": 9857,
+  "n_candidates": 23,
+  "n_relevant": 14,
+  "n_retrieved": 0,
+  "context_tokens": 6544,
+  "llm_calls": 4,
+  "rounds": 3,
+  "tokens_in": 16942,
+  "tokens_out": 2524,
+  "cost_usd": 0.0,
+  "seconds": 228.2
+ }
+}

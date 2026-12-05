@@ -1,0 +1,377 @@
+{
+ "case_id": "T2_43",
+ "config_hash": "cf2f33ed5676d2ba",
+ "stages": {
+  "graph": {
+   "cells": 428,
+   "trace_edges": 94,
+   "value_keys": 17,
+   "n_docs": 1,
+   "doc_chars": 8927
+  },
+  "retrieval": {
+   "calls": 3,
+   "chunks": 16,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "개인식별정보 저장 stores_pii 적용 예외사항 적용하지 않는다 | 모바일 코드(외부 스크립트 콘텐츠) 실행 mobile_code 적용 예외사항 적용하지 않는다 | 자동화 프로세스 연결 automation_link 적용 예외사항 적용하지 않는다",
+   "clause_ids": [
+    "첨부3-DC-02-예외",
+    "첨부3-IA-01-예외",
+    "첨부3-IA-07-예외",
+    "첨부3-SI-06-예외",
+    "첨부3-IA-06-예외",
+    "첨부3-IA-08-예외",
+    "첨부3-SI-10-예외",
+    "첨부3-UC-07-예외",
+    "첨부3-IA-02-예외",
+    "첨부3-IA-05-예외",
+    "첨부3-UC-02-예외",
+    "첨부3-UC-02-시험기준",
+    "첨부5-p7-c4",
+    "첨부3-UC-02-세부요구사항",
+    "첨부3-UC-02-시험방법",
+    "첨부3-SI-11-예외"
+   ]
+  },
+  "locator": {
+   "context_chars": 3496,
+   "candidates": 14,
+   "units": 3,
+   "relevant": 13,
+   "by_kind": {
+    "rule": 11,
+    "rule_link": 2
+   }
+  },
+  "editor": {
+   "context_chars": 5080,
+   "exec_errors": 2,
+   "targets": 6,
+   "structural": 7,
+   "edits": 11
+  }
+ },
+ "llm_calls": 4,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 2141,
+   "tokens_out": 172,
+   "seconds": 51.336,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 3119,
+   "tokens_out": 324,
+   "seconds": 70.646,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 3831,
+   "tokens_out": 484,
+   "seconds": 114.256,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r2",
+   "calls": 1,
+   "tokens_in": 3877,
+   "tokens_out": 258,
+   "seconds": 147.347,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 12968,
+ "tokens_out": 1238,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 6,
+   "real_issues": 6,
+   "by_type": {
+    "V4": 4,
+    "E": 2
+   },
+   "edits": 11,
+   "exec_errors": 2,
+   "tokens": 5756,
+   "sites": [
+    "[XXCS | DC-02 | 적용 여부]",
+    "[XXCS | DC-02 | 체크리스트 입증 방법]",
+    "[XXCS | DC-02 | 체크리스트 적용 여부]",
+    "[XXCS | DC-02 | 판정]",
+    "[XXCS | SI-06 | 적용 여부]",
+    "[XXCS | SI-06 | 체크리스트 적용 여부]",
+    "[XXCS | SI-06 | 판정]",
+    "[XXCS | UC-02 | 적용 여부]",
+    "[XXCS | UC-02 | 체크리스트 입증 방법]",
+    "[XXCS | UC-02 | 체크리스트 적용 여부]",
+    "[XXCS | UC-02 | 판정]"
+   ],
+   "issue_list": [
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 입증 방법]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 판정]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "E",
+     "site": "[XXCS | UC-02 | 해당 요구사항]",
+     "detail": "TargetError: 연결 칸은 set_cell로 바꿀 수 없습니다. add_link 또는 remove_link를 쓰세요."
+    },
+    {
+     "type": "E",
+     "site": "[XXCS | SI-06 | 해당 요구사항]",
+     "detail": "TargetError: 연결 칸은 set_cell로 바꿀 수 없습니다. add_link 또는 remove_link를 쓰세요."
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "issues": 6,
+   "real_issues": 6,
+   "by_type": {
+    "V5": 4,
+    "E": 2
+   },
+   "edits": 16,
+   "exec_errors": 2,
+   "tokens": 10071,
+   "sites": [
+    "[XXCS | DC-02 | 적용 여부]",
+    "[XXCS | DC-02 | 체크리스트 입증 방법]",
+    "[XXCS | DC-02 | 체크리스트 적용 여부]",
+    "[XXCS | DC-02 | 판정]",
+    "[XXCS | SI-06 | 적용 여부]",
+    "[XXCS | SI-06 | 체크리스트 적용 여부]",
+    "[XXCS | SI-06 | 판정]",
+    "[XXCS | SI-06 | 해당 요구사항]",
+    "[XXCS | UC-02 | 적용 여부]",
+    "[XXCS | UC-02 | 체크리스트 입증 방법]",
+    "[XXCS | UC-02 | 체크리스트 적용 여부]",
+    "[XXCS | UC-02 | 판정]",
+    "[XXCS | UC-07 | 적용 여부]",
+    "[XXCS | UC-07 | 체크리스트 입증 방법]",
+    "[XXCS | UC-07 | 체크리스트 적용 여부]",
+    "[XXCS | UC-07 | 판정]"
+   ],
+   "issue_list": [
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 체크리스트 적용 여부]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 체크리스트 입증 방법]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 적용 여부]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 판정]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "E",
+     "site": "[XXCS | UC-02 | 해당 요구사항]",
+     "detail": "TargetError: Req. 15은(는) 문서에 없고 이번에 추가하는 항목도 아닙니다."
+    },
+    {
+     "type": "E",
+     "site": "[XXCS | UC-02 | 해당 요구사항]",
+     "detail": "TargetError: Req. 108은(는) 문서에 없고 이번에 추가하는 항목도 아닙니다."
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "issues": 4,
+   "real_issues": 4,
+   "by_type": {
+    "V4": 4
+   },
+   "edits": 12,
+   "exec_errors": 0,
+   "tokens": 14206,
+   "sites": [
+    "[XXCS | DC-02 | 적용 여부]",
+    "[XXCS | DC-02 | 체크리스트 입증 방법]",
+    "[XXCS | DC-02 | 체크리스트 적용 여부]",
+    "[XXCS | DC-02 | 판정]",
+    "[XXCS | SI-06 | 적용 여부]",
+    "[XXCS | SI-06 | 체크리스트 적용 여부]",
+    "[XXCS | SI-06 | 판정]",
+    "[XXCS | SI-06 | 해당 요구사항]",
+    "[XXCS | UC-02 | 적용 여부]",
+    "[XXCS | UC-02 | 체크리스트 입증 방법]",
+    "[XXCS | UC-02 | 체크리스트 적용 여부]",
+    "[XXCS | UC-02 | 판정]"
+   ],
+   "issue_list": [
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 입증 방법]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 판정]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    }
+   ]
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T2_43/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T2_43/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T2_43/round0/XXCS.docx",
+  "work/cascade_full/T2_43/round1/XXCS.docx",
+  "work/cascade_full/T2_43/round2/XXCS.docx",
+  "work/cascade_full/T2_43/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 386.375,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T2_43/final",
+  "final_issues": {
+   "V4": 4
+  },
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "rule_link",
+    "sec": "",
+    "sites": [
+     "[XXCS | DC-02 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "변경 요청은 DC-02의 적용 여부에 영향을 주지 않으며, 해당 요구사항 칸은 여전히 '해당 없음'으로 유지된다."
+   },
+   {
+    "id": 1,
+    "kind": "rule_link",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-02 | 해당 요구사항]"
+    ],
+    "relevant": true,
+    "reason": "mobile_code 속성이 true로 변경되어 UC-02가 적용되므로, 해당 요구사항 칸도 '해당 없음'에서 적절한 요구사항으로 변경해야 한다."
+   },
+   {
+    "id": 2,
+    "kind": "rule_link",
+    "sec": "",
+    "sites": [
+     "[XXCS | SI-06 | 해당 요구사항]"
+    ],
+    "relevant": true,
+    "reason": "automation_link 속성이 false로 변경되어 SI-06이 적용되지 않으므로, 해당 요구사항 칸도 '해당 없음'으로 변경해야 한다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {
+   "flips": [
+    {
+     "sec": "DC-02",
+     "before": "N/A",
+     "after": "적용",
+     "rule": "R09"
+    },
+    {
+     "sec": "UC-02",
+     "before": "N/A",
+     "after": "적용",
+     "rule": "R06"
+    },
+    {
+     "sec": "SI-06",
+     "before": "적용",
+     "after": "N/A",
+     "rule": "R07"
+    }
+   ],
+   "notes": [],
+   "attr": "stores_pii",
+   "attrs": [
+    "stores_pii",
+    "mobile_code",
+    "automation_link"
+   ]
+  }
+ },
+ "stop_reason": "max_rounds",
+ "complexity": {
+  "n_docs": 1,
+  "n_cells": 428,
+  "doc_chars": 8927,
+  "doc_tokens": 4463,
+  "n_candidates": 14,
+  "n_relevant": 13,
+  "n_retrieved": 16,
+  "context_tokens": 5260,
+  "llm_calls": 4,
+  "rounds": 3,
+  "tokens_in": 12968,
+  "tokens_out": 1238,
+  "cost_usd": 0.0,
+  "seconds": 386.37
+ }
+}

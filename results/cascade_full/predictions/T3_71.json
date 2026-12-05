@@ -1,0 +1,252 @@
+{
+ "case_id": "T3_71",
+ "case_type": "T3",
+ "method": "cascade_full",
+ "model": "qwen3-32b",
+ "config_hash": "cf2f33ed5676d2ba",
+ "seed": 20261103,
+ "propagation_type": "structural_add+constraint",
+ "edits": [
+  {
+   "site": "[MDSR | Req. 19 | 번호]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "번호",
+   "new_text": "Req. 19",
+   "op": "insert",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 제목]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "제목",
+   "new_text": "동거인 방해 기록",
+   "op": "insert",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]",
+   "doc": "MDSR",
+   "item": "UC-04",
+   "field": "소프트웨어 기능 요구사항 번호",
+   "new_text": "Req. 2, Req. 6, Req. 18, Req. 19, Req. 101, Req. 102, Req. 103",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | UC-04 | 해당 요구사항]",
+   "doc": "XXCS",
+   "item": "UC-04",
+   "field": "해당 요구사항",
+   "new_text": "Req. 2, Req. 6, Req. 18, Req. 19, Req. 101, Req. 102, Req. 103",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]",
+   "doc": "MDSR",
+   "item": "DC-01",
+   "field": "소프트웨어 기능 요구사항 번호",
+   "new_text": "Req. 5, Req. 7, Req. 8, Req. 19, Req. 106",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | DC-01 | 해당 요구사항]",
+   "doc": "XXCS",
+   "item": "DC-01",
+   "field": "해당 요구사항",
+   "new_text": "Req. 5, Req. 7, Req. 8, Req. 19, Req. 106",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]",
+   "doc": "MDSR",
+   "item": "DC-03",
+   "field": "소프트웨어 기능 요구사항 번호",
+   "new_text": "Req. 4, Req. 10, Req. 19, Req. 102, Req. 103",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | DC-03 | 해당 요구사항]",
+   "doc": "XXCS",
+   "item": "DC-03",
+   "field": "해당 요구사항",
+   "new_text": "Req. 4, Req. 10, Req. 19, Req. 102, Req. 103",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 설명]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "설명",
+   "new_text": "사용자는 동거인의 방해로 인해 잠을 깨는 경우를 기록할 수 있어야 하며, 해당 기록은 기기 내부에 암호화된 형태로 저장되어야 한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 목적]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "목적",
+   "new_text": "사용자의 수면 방해 이력을 추적하여 의료적 관리와 치료 일관성을 보장한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 기준#p1]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "기준#p1",
+   "new_text": "동거인 방해 기록이 기기 내부에 암호화되어 저장되었음을 확인함",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 기준#p2]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "기준#p2",
+   "new_text": "동거인 방해 기록에 수면 방해 일시, 사유, 사용자 정보가 정확히 기록되었음을 확인함",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDDR | Req. 19 | 설계#p1]",
+   "doc": "MDDR",
+   "item": "Req. 19",
+   "field": "설계#p1",
+   "new_text": "• 사용자가 동거인의 방해로 인해 잠을 깨는 이력을 365일 동안 보관하도록 구현한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDDR | Req. 19 | 설계#p2]",
+   "doc": "MDDR",
+   "item": "Req. 19",
+   "field": "설계#p2",
+   "new_text": "• 방해 이력은 수면 방해 일시, 사유, 사용자 정보를 포함하여 기록한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDDR | Req. 19 | 설계#p3]",
+   "doc": "MDDR",
+   "item": "Req. 19",
+   "field": "설계#p3",
+   "new_text": "• 이력 조회 시 사용자는 최근 방해 이력을 확인할 수 있도록 한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | SI-10 | 체크리스트 적용 여부]",
+   "doc": "XXCS",
+   "item": "SI-10",
+   "field": "체크리스트 적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-10 | 적용 여부]",
+   "doc": "XXCS",
+   "item": "SI-10",
+   "field": "적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-11 | 체크리스트 적용 여부]",
+   "doc": "XXCS",
+   "item": "SI-11",
+   "field": "체크리스트 적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-11 | 적용 여부]",
+   "doc": "XXCS",
+   "item": "SI-11",
+   "field": "적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-10 | 체크리스트 입증 방법]",
+   "doc": "XXCS",
+   "item": "SI-10",
+   "field": "체크리스트 입증 방법",
+   "new_text": "의료기기가 하드웨어에 종속되지 않는 소프트웨어 기반임을 확인하고, 물리적 변조 방지 요구사항이 적용되지 않음을 확인한다.",
+   "op": "modify",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | SI-10 | 판정]",
+   "doc": "XXCS",
+   "item": "SI-10",
+   "field": "판정",
+   "new_text": "시험 예정",
+   "op": "modify",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | SI-11 | 체크리스트 입증 방법]",
+   "doc": "XXCS",
+   "item": "SI-11",
+   "field": "체크리스트 입증 방법",
+   "new_text": "의료기기가 부트 프로세스를 갖지 않는 소프트웨어 기반임을 확인하고, 부트 프로세스 무결성 검증 요구사항이 적용되지 않음을 확인한다.",
+   "op": "modify",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | SI-11 | 판정]",
+   "doc": "XXCS",
+   "item": "SI-11",
+   "field": "판정",
+   "new_text": "시험 예정",
+   "op": "modify",
+   "source": "llm"
+  }
+ ],
+ "parse_ok": true,
+ "truncated": false,
+ "error": null,
+ "stop_reason": "no_issues+max_rounds",
+ "changes": [
+  "T3_add",
+  "T2"
+ ],
+ "complexity": {
+  "n_docs": 3,
+  "n_cells": 975,
+  "doc_chars": 24729,
+  "doc_tokens": 12364,
+  "n_candidates": 76,
+  "n_relevant": 28,
+  "n_retrieved": 20,
+  "context_tokens": 15128,
+  "llm_calls": 6,
+  "rounds": 4,
+  "tokens_in": 22112,
+  "tokens_out": 2790,
+  "cost_usd": 0.0,
+  "seconds": 435.21
+ },
+ "n_pred": 23,
+ "input_tokens": 22112,
+ "output_tokens": 2790,
+ "n_calls": 6,
+ "exec_errors": 8,
+ "cost_usd": 0.0,
+ "seconds": 435.21,
+ "log_path": "logs/T3_71.json",
+ "rounds": 4,
+ "format_retry": false
+}

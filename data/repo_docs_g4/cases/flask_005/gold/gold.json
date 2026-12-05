@@ -1,0 +1,24 @@
+{
+ "case_id": "flask_005",
+ "old": "https://discord.gg/t6rrQZH",
+ "new": "https://discord.gg/pallets",
+ "origin": {
+  "file": "CONTRIBUTING.rst",
+  "line": 16
+ },
+ "changed": [
+  {
+   "file": "CONTRIBUTING.rst",
+   "line": 16
+  },
+  {
+   "file": "README.rst",
+   "line": 75
+  },
+  {
+   "file": "docs/extensiondev.rst",
+   "line": 335
+  }
+ ],
+ "traps": []
+}

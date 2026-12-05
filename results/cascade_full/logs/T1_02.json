@@ -1,0 +1,332 @@
+{
+ "case_id": "T1_02",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 975,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 3,
+   "doc_chars": 24729
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 4150,
+   "candidates": 14,
+   "units": 14,
+   "relevant": 14,
+   "by_kind": {
+    "origin": 2,
+    "value": 6,
+    "same_id": 2,
+    "trace": 4
+   }
+  },
+  "editor": {
+   "context_chars": 3890,
+   "exec_errors": 0,
+   "targets": 14,
+   "structural": 0,
+   "edits": 14
+  }
+ },
+ "llm_calls": 3,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 2485,
+   "tokens_out": 788,
+   "seconds": 75.365,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 2380,
+   "tokens_out": 1032,
+   "seconds": 92.622,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 3546,
+   "tokens_out": 942,
+   "seconds": 84.795,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 8411,
+ "tokens_out": 2762,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 4,
+   "real_issues": 4,
+   "by_type": {
+    "V6": 4
+   },
+   "edits": 14,
+   "exec_errors": 0,
+   "tokens": 6685,
+   "sites": [
+    "[MDDR | Req. 100 | 설계#p1]",
+    "[MDDR | Req. 100 | 설계#p3]",
+    "[MDDR | Req. 101 | 설계#p1]",
+    "[MDDR | Req. 101 | 설계#p2]",
+    "[MDDR | Req. 101 | 설계#p3]",
+    "[MDSR | Req. 100 | 기준#p1]",
+    "[MDSR | Req. 100 | 설명]",
+    "[MDSR | Req. 101 | 기준#p1]",
+    "[MDSR | Req. 101 | 기준#p2]",
+    "[MDSR | Req. 101 | 설명]",
+    "[XXCS | RA-02 | 시험방법#p2]",
+    "[XXCS | RA-02 | 확인결과#p2]",
+    "[XXCS | SI-01 | 시험방법#p2]",
+    "[XXCS | SI-01 | 확인결과#p3]"
+   ],
+   "issue_list": [
+    {
+     "type": "V6",
+     "site": "[MDSR | Req. 101 | 설명]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 120분이(가) 없음"
+    },
+    {
+     "type": "V6",
+     "site": "[MDDR | Req. 100 | 설계#p1]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 120분이(가) 없음"
+    },
+    {
+     "type": "V6",
+     "site": "[MDDR | Req. 101 | 설계#p2]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 120분이(가) 없음"
+    },
+    {
+     "type": "V6",
+     "site": "[XXCS | SI-01 | 확인결과#p3]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 120분이(가) 없음"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "issues": 4,
+   "real_issues": 4,
+   "by_type": {
+    "V6": 4
+   },
+   "edits": 14,
+   "tokens": 11173,
+   "unchanged": true
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_02/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T1_02/input/MDDR.docx",
+  "data/sleepcoach_v0.3.1/cases/T1_02/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_02/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_02/round0/MDSR.docx",
+  "work/cascade_full/T1_02/round0/MDDR.docx",
+  "work/cascade_full/T1_02/round0/XXCS.docx",
+  "work/cascade_full/T1_02/final/MDSR.docx",
+  "work/cascade_full/T1_02/final/MDDR.docx",
+  "work/cascade_full/T1_02/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 256.672,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_02/final",
+  "final_issues": {
+   "V6": 4
+  },
+  "structural_deficit": 0,
+  "consistency_regression": 4
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 100 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "바뀌는 사실인 '동기화 주기'의 값인 60분이 칸에 명시되어 있으며, 요구사항 설명에 포함되어 있다."
+   },
+   {
+    "id": 1,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 100 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "동기화 주기 60분이 기준 조건으로 명시되어 있으며, 변경 사항과 직접적으로 관련된다."
+   },
+   {
+    "id": 2,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 101 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드의 자동 업데이트 주기가 60분으로 명시되어 있으며, 동기화 주기와 동일한 사실을 다룬다."
+   },
+   {
+    "id": 3,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 101 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "의료진이 조회 시 60분 이내의 데이터를 기준으로 하며, 동기화 주기와 관련된 값이다."
+   },
+   {
+    "id": 4,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 100 | 설계#p3]"
+    ],
+    "relevant": true,
+    "reason": "동기화 실패 시 60분 이후 재시도가 명시되어 있으며, 동기화 주기와 관련된 값이다."
+   },
+   {
+    "id": 5,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 101 | 설계#p1]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드의 데이터 동기화 주기가 60분으로 명시되어 있으며, 변경 사항과 직접적으로 관련된다."
+   },
+   {
+    "id": 6,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 101 | 설계#p3]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드의 자동 새로 고침 주기가 60분으로 명시되어 있으며, 동기화 주기와 관련된 값이다."
+   },
+   {
+    "id": 7,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | SI-01 | 시험방법#p2]"
+    ],
+    "relevant": true,
+    "reason": "동기화 주기 60분이 시험 조건으로 명시되어 있으며, 변경 사항과 직접적으로 관련된다."
+   },
+   {
+    "id": 8,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | RA-02 | 시험방법#p2]"
+    ],
+    "relevant": true,
+    "reason": "동기화 주기 60분이 시험 조건으로 명시되어 있으며, 변경 사항과 직접적으로 관련된다."
+   },
+   {
+    "id": 9,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | RA-02 | 확인결과#p2]"
+    ],
+    "relevant": true,
+    "reason": "동기화 주기 60분이 확인 결과로 명시되어 있으며, 변경 사항과 직접적으로 관련된다."
+   },
+   {
+    "id": 10,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 101 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드의 데이터 조회 주기가 1시간(60분)으로 명시되어 있으며, 동기화 주기와 관련된 값이다."
+   },
+   {
+    "id": 11,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 100 | 설계#p1]"
+    ],
+    "relevant": true,
+    "reason": "서버와 클라이언트 간의 동기화 주기가 1시간(60분)으로 명시되어 있으며, 변경 사항과 직접적으로 관련된다."
+   },
+   {
+    "id": 12,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 101 | 설계#p2]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드의 데이터 필터링 기준이 1시간(60분)으로 명시되어 있으며, 동기화 주기와 관련된 값이다."
+   },
+   {
+    "id": 13,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | SI-01 | 확인결과#p3]"
+    ],
+    "relevant": true,
+    "reason": "1시간 주기의 동기화가 시험 결과로 명시되어 있으며, 변경 사항과 직접적으로 관련된다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_change",
+ "complexity": {
+  "n_docs": 3,
+  "n_cells": 975,
+  "doc_chars": 24729,
+  "doc_tokens": 12364,
+  "n_candidates": 14,
+  "n_relevant": 14,
+  "n_retrieved": 0,
+  "context_tokens": 4865,
+  "llm_calls": 3,
+  "rounds": 2,
+  "tokens_in": 8411,
+  "tokens_out": 2762,
+  "cost_usd": 0.0,
+  "seconds": 256.65
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "case_id": "requests_003",
+ "repo": "requests",
+ "sha": "35a1874912fff2a1f098d3e5d45984b97968f5fd",
+ "parent": "d98f881118993483e4e9e2be384286ac2f90bb0a",
+ "cover": 1.0,
+ "files_changed": [
+  "docs/user/advanced.rst",
+  "docs/user/quickstart.rst"
+ ],
+ "inputs": [
+  "docs/user/advanced.rst",
+  "docs/user/quickstart.rst"
+ ]
+}

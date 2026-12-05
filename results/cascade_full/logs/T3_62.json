@@ -1,0 +1,1172 @@
+{
+ "case_id": "T3_62",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 975,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 3,
+   "doc_chars": 24729
+  },
+  "retrieval": {
+   "calls": 2,
+   "chunks": 10
+  },
+  "locator": {
+   "context_chars": 15394,
+   "candidates": 77,
+   "units": 40,
+   "relevant": 25
+  },
+  "editor": {
+   "context_chars": 9848,
+   "exec_errors": 0,
+   "targets": 20,
+   "structural": 5,
+   "edits": 25
+  }
+ },
+ "llm_calls": 4,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 6926,
+   "tokens_out": 1506,
+   "seconds": 130.786,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 3109,
+   "tokens_out": 464,
+   "seconds": 35.158,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 2492,
+   "tokens_out": 790,
+   "seconds": 60.5,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 3034,
+   "tokens_out": 998,
+   "seconds": 77.468,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 15561,
+ "tokens_out": 3758,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 12,
+   "exec_errors": 0,
+   "tokens": 12005,
+   "sites": [
+    "[MDDR | Req. 19 | 번호]",
+    "[MDDR | Req. 19 | 설계#p1]",
+    "[MDDR | Req. 19 | 설계#p2]",
+    "[MDDR | Req. 19 | 설계#p3]",
+    "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | Req. 19 | 기준#p1]",
+    "[MDSR | Req. 19 | 기준#p2]",
+    "[MDSR | Req. 19 | 목적]",
+    "[MDSR | Req. 19 | 번호]",
+    "[MDSR | Req. 19 | 설명]",
+    "[MDSR | Req. 19 | 제목]",
+    "[XXCS | DC-01 | 해당 요구사항]"
+   ],
+   "issue_list": [],
+   "part": 0
+  },
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 13,
+   "exec_errors": 0,
+   "tokens": 19319,
+   "sites": [
+    "[MDDR | Req. 1 | 설계#p2]",
+    "[MDDR | Req. 2 | 설계#p1]",
+    "[MDDR | Req. 2 | 설계#p2]",
+    "[MDSR | 3.4 일반적 제한 | 본문#p1]",
+    "[MDSR | Req. 1 | 기준#p2]",
+    "[MDSR | Req. 1 | 설명]",
+    "[MDSR | Req. 2 | 기준#p1]",
+    "[MDSR | Req. 2 | 설명]",
+    "[XXCS | IA-06 | 시험방법#p1]",
+    "[XXCS | IA-06 | 확인결과#p1]",
+    "[XXCS | IA-07 | 시험방법#p1]",
+    "[XXCS | IA-07 | 시험방법#p2]",
+    "[XXCS | IA-07 | 확인결과#p1]"
+   ],
+   "issue_list": [],
+   "part": 1
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T3_62/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T3_62/input/MDDR.docx",
+  "data/sleepcoach_v0.3.1/cases/T3_62/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T3_62/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T3_62/part0/round0/MDSR.docx",
+  "work/cascade_full/T3_62/part0/round0/MDDR.docx",
+  "work/cascade_full/T3_62/part0/round0/XXCS.docx",
+  "work/cascade_full/T3_62/part1/round0/MDSR.docx",
+  "work/cascade_full/T3_62/part1/round0/MDDR.docx",
+  "work/cascade_full/T3_62/part1/round0/XXCS.docx",
+  "work/cascade_full/T3_62/final/MDSR.docx",
+  "work/cascade_full/T3_62/final/MDDR.docx",
+  "work/cascade_full/T3_62/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 306.101,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T3_62/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "parts": [
+  {
+   "kind": "T3_add",
+   "stop_reason": "no_issues",
+   "stages": {
+    "retrieval": {
+     "calls": 1,
+     "chunks": 10,
+     "retriever": "hybrid",
+     "k": 10,
+     "query": "위젯 표시 앱은 홈 화면 위젯으로 오늘의 수면 목표를 보여 줄 수 있어야 하며, 기기가 잠긴 상태에서는 위젯에 민감한 수면 기록을 표시하지 않아야 한다.",
+     "clause_ids": [
+      "첨부3-RA-02-세부요구사항",
+      "첨부3-UC-07-시험기준",
+      "첨부3-IA-06-시험기준",
+      "첨부4-p6-c2",
+      "첨부3-UC-03-시험기준",
+      "첨부3-IA-02-시험기준",
+      "첨부4-p11-c2",
+      "첨부3-IA-08-세부요구사항",
+      "첨부3-UC-07-시험방법",
+      "첨부3-IA-06-세부요구사항"
+     ]
+    },
+    "locator": {
+     "context_chars": 11341,
+     "candidates": 64,
+     "units": 27,
+     "relevant": 12,
+     "by_kind": {
+      "insert": 10,
+      "link": 2
+     }
+    },
+    "editor": {
+     "context_chars": 5031,
+     "exec_errors": 0,
+     "targets": 7,
+     "structural": 5,
+     "edits": 12
+    }
+   },
+   "judgments": [
+    {
+     "id": 0,
+     "kind": "link",
+     "sec": "IA-01",
+     "sites": [
+      "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-01 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 사용자 식별 및 인증과 직접 관련되지 않으며, 위젯 표시 기능은 IA-01의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 1,
+     "kind": "link",
+     "sec": "IA-02",
+     "sites": [
+      "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-02 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 계정 관리와 직접적인 관련이 없으며, 위젯 표시 기능은 IA-02의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 2,
+     "kind": "link",
+     "sec": "IA-03",
+     "sites": [
+      "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-03 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 식별정보 관리와 직접적인 관련이 없으며, 위젯 표시 기능은 IA-03의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 3,
+     "kind": "link",
+     "sec": "IA-04",
+     "sites": [
+      "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-04 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 인증정보 관리와 직접적인 관련이 없으며, 위젯 표시 기능은 IA-04의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 4,
+     "kind": "link",
+     "sec": "IA-05",
+     "sites": [
+      "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-05 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 비밀번호 강도 설정과 직접적인 관련이 없으며, 위젯 표시 기능은 IA-05의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 5,
+     "kind": "link",
+     "sec": "IA-06",
+     "sites": [
+      "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-06 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 인증정보 피드백과 직접적인 관련이 없으며, 위젯 표시 기능은 IA-06의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 6,
+     "kind": "link",
+     "sec": "IA-07",
+     "sites": [
+      "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-07 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 로그인 제한과 직접적인 관련이 없으며, 위젯 표시 기능은 IA-07의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 7,
+     "kind": "link",
+     "sec": "IA-08",
+     "sites": [
+      "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-08 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 시스템 사용 알림 메시지와 직접적인 관련이 없으며, 위젯 표시 기능은 IA-08의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 8,
+     "kind": "link",
+     "sec": "UC-01",
+     "sites": [
+      "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | UC-01 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 권한 부여와 직접적인 관련이 없으며, 위젯 표시 기능은 UC-01의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 9,
+     "kind": "link",
+     "sec": "UC-03",
+     "sites": [
+      "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | UC-03 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 세션 잠금과 직접적인 관련이 없으며, 위젯 표시 기능은 UC-03의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 10,
+     "kind": "link",
+     "sec": "UC-04",
+     "sites": [
+      "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | UC-04 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 감사기록 생성과 직접적인 관련이 없으며, 위젯 표시 기능은 UC-04의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 11,
+     "kind": "link",
+     "sec": "UC-05",
+     "sites": [
+      "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | UC-05 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 감사 처리 실패 대응과 직접적인 관련이 없으며, 위젯 표시 기능은 UC-05의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 12,
+     "kind": "link",
+     "sec": "UC-06",
+     "sites": [
+      "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | UC-06 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 타임스탬프와 직접적인 관련이 없으며, 위젯 표시 기능은 UC-06의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 13,
+     "kind": "link",
+     "sec": "SI-01",
+     "sites": [
+      "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-01 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 통신 무결성과 직접적인 관련이 없으며, 위젯 표시 기능은 SI-01의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 14,
+     "kind": "link",
+     "sec": "SI-02",
+     "sites": [
+      "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-02 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 악성코드 보호와 직접적인 관련이 없으며, 위젯 표시 기능은 SI-02의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 15,
+     "kind": "link",
+     "sec": "SI-03",
+     "sites": [
+      "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-03 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 보안 기능 검증과 직접적인 관련이 없으며, 위젯 표시 기능은 SI-03의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 16,
+     "kind": "link",
+     "sec": "SI-04",
+     "sites": [
+      "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-04 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 무결성 점검과 직접적인 관련이 없으며, 위젯 표시 기능은 SI-04의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 17,
+     "kind": "link",
+     "sec": "SI-05",
+     "sites": [
+      "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-05 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 입력값 검증과 직접적인 관련이 없으며, 위젯 표시 기능은 SI-05의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 18,
+     "kind": "link",
+     "sec": "SI-06",
+     "sites": [
+      "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-06 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 오류 시 출력 제어와 직접적인 관련이 없으며, 위젯 표시 기능은 SI-06의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 19,
+     "kind": "link",
+     "sec": "SI-07",
+     "sites": [
+      "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-07 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 오류 처리와 직접적인 관련이 없으며, 위젯 표시 기능은 SI-07의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 20,
+     "kind": "link",
+     "sec": "DC-01",
+     "sites": [
+      "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | DC-01 | 해당 요구사항]"
+     ],
+     "relevant": true,
+     "reason": "기기가 잠긴 상태에서는 민감한 수면 기록을 표시하지 않는다는 내용은 정보 기밀성 보장(IA-01)과 직접적으로 관련된다."
+    },
+    {
+     "id": 21,
+     "kind": "link",
+     "sec": "DC-03",
+     "sites": [
+      "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | DC-03 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 암호화 사용과 직접적인 관련이 없으며, 위젯 표시 기능은 DC-03의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 22,
+     "kind": "link",
+     "sec": "TRE-01",
+     "sites": [
+      "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | TRE-01 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 감사로그 보호와 직접적인 관련이 없으며, 위젯 표시 기능은 TRE-01의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 23,
+     "kind": "link",
+     "sec": "RA-01",
+     "sites": [
+      "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | RA-01 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 서비스 거부 방지와 직접적인 관련이 없으며, 위젯 표시 기능은 RA-01의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 24,
+     "kind": "link",
+     "sec": "RA-02",
+     "sites": [
+      "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | RA-02 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 백업 기능과 직접적인 관련이 없으며, 위젯 표시 기능은 RA-02의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 25,
+     "kind": "link",
+     "sec": "RA-03",
+     "sites": [
+      "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | RA-03 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 복구 및 재구성과 직접적인 관련이 없으며, 위젯 표시 기능은 RA-03의 적용 범위에 포함되지 않는다."
+    },
+    {
+     "id": 26,
+     "kind": "link",
+     "sec": "RA-04",
+     "sites": [
+      "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | RA-04 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 네트워크 구성 설정과 직접적인 관련이 없으며, 위젯 표시 기능은 RA-04의 적용 범위에 포함되지 않는다."
+    }
+   ],
+   "anchors": {
+    "MDSR": "Req. 18",
+    "MDDR": "Req. 18"
+   },
+   "rule_info": {}
+  },
+  {
+   "kind": "T1",
+   "stop_reason": "no_issues",
+   "stages": {
+    "retrieval": {
+     "calls": 1,
+     "chunks": 0,
+     "retriever": "hybrid",
+     "k": 10,
+     "query": "",
+     "clause_ids": []
+    },
+    "locator": {
+     "context_chars": 4053,
+     "candidates": 13,
+     "units": 13,
+     "relevant": 13,
+     "by_kind": {
+      "value": 7,
+      "origin": 2,
+      "same_id": 1,
+      "trace": 3
+     }
+    },
+    "editor": {
+     "context_chars": 4817,
+     "exec_errors": 0,
+     "targets": 13,
+     "structural": 0,
+     "edits": 13
+    }
+   },
+   "judgments": [
+    {
+     "id": 0,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDSR | 3.4 일반적 제한 | 본문#p1]"
+     ],
+     "relevant": true,
+     "reason": "5회 이상 로그인 실패 시 계정 잠금이라는 사실이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다."
+    },
+    {
+     "id": 1,
+     "kind": "origin",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 1 | 설명]"
+     ],
+     "relevant": true,
+     "reason": "5회 이상 로그인 시도 실패 시 추가 인증 절차를 수행해야 한다는 사실이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다."
+    },
+    {
+     "id": 2,
+     "kind": "origin",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 1 | 기준#p2]"
+     ],
+     "relevant": true,
+     "reason": "5회 이상 로그인 시도 실패 시 추가 인증 절차가 실행된다는 사실이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다."
+    },
+    {
+     "id": 3,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 2 | 설명]"
+     ],
+     "relevant": true,
+     "reason": "5번 동안 로그인 실패 시 계정이 잠금 상태가 된다는 사실이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다."
+    },
+    {
+     "id": 4,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 2 | 기준#p1]"
+     ],
+     "relevant": true,
+     "reason": "5회 이상 로그인 실패 시 계정이 자동으로 잠금 상태가 된다는 사실이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다."
+    },
+    {
+     "id": 5,
+     "kind": "same_id",
+     "sec": "",
+     "sites": [
+      "[MDDR | Req. 1 | 설계#p2]"
+     ],
+     "relevant": true,
+     "reason": "5번을 초과한 로그인 시도를 차단한다는 사실이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다."
+    },
+    {
+     "id": 6,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDDR | Req. 2 | 설계#p1]"
+     ],
+     "relevant": true,
+     "reason": "5회 이상 로그인 실패 시 계정이 잠금되도록 구현한다는 사실이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다."
+    },
+    {
+     "id": 7,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDDR | Req. 2 | 설계#p2]"
+     ],
+     "relevant": true,
+     "reason": "5회 이상 로그인 실패 시 잠금 시간이 적용된다는 사실이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다."
+    },
+    {
+     "id": 8,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[XXCS | IA-06 | 시험방법#p1]"
+     ],
+     "relevant": true,
+     "reason": "5번 동안 로그인 시도 실패 시 계정이 잠금된다는 사실이 시험 조건으로 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다."
+    },
+    {
+     "id": 9,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[XXCS | IA-06 | 확인결과#p1]"
+     ],
+     "relevant": true,
+     "reason": "5회를 초과한 로그인 실패 시 계정 잠금 기능이 동작함을 확인한다는 사실이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다."
+    },
+    {
+     "id": 10,
+     "kind": "trace",
+     "sec": "",
+     "sites": [
+      "[XXCS | IA-07 | 시험방법#p1]"
+     ],
+     "relevant": true,
+     "reason": "5회 동안 로그인 실패 시도를 수행하는 시험 조건이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다."
+    },
+    {
+     "id": 11,
+     "kind": "trace",
+     "sec": "",
+     "sites": [
+      "[XXCS | IA-07 | 시험방법#p2]"
+     ],
+     "relevant": true,
+     "reason": "5번 이후 로그인 시도 시 계정 잠금 기능이 동작하는지 확인하는 시험이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다."
+    },
+    {
+     "id": 12,
+     "kind": "trace",
+     "sec": "",
+     "sites": [
+      "[XXCS | IA-07 | 확인결과#p1]"
+     ],
+     "relevant": true,
+     "reason": "5회 로그인 실패 후 추가 로그인 시도 시 계정 잠금 상태를 확인하는 시험이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다."
+    }
+   ],
+   "anchors": {},
+   "rule_info": {}
+  }
+ ],
+ "merge": {
+  "conflicts": []
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "link",
+    "sec": "IA-01",
+    "sites": [
+     "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 사용자 식별 및 인증과 직접 관련되지 않으며, 위젯 표시 기능은 IA-01의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 1,
+    "kind": "link",
+    "sec": "IA-02",
+    "sites": [
+     "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-02 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 계정 관리와 직접적인 관련이 없으며, 위젯 표시 기능은 IA-02의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 2,
+    "kind": "link",
+    "sec": "IA-03",
+    "sites": [
+     "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 식별정보 관리와 직접적인 관련이 없으며, 위젯 표시 기능은 IA-03의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 3,
+    "kind": "link",
+    "sec": "IA-04",
+    "sites": [
+     "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-04 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 인증정보 관리와 직접적인 관련이 없으며, 위젯 표시 기능은 IA-04의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 4,
+    "kind": "link",
+    "sec": "IA-05",
+    "sites": [
+     "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-05 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 비밀번호 강도 설정과 직접적인 관련이 없으며, 위젯 표시 기능은 IA-05의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 5,
+    "kind": "link",
+    "sec": "IA-06",
+    "sites": [
+     "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-06 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 인증정보 피드백과 직접적인 관련이 없으며, 위젯 표시 기능은 IA-06의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 6,
+    "kind": "link",
+    "sec": "IA-07",
+    "sites": [
+     "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-07 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 로그인 제한과 직접적인 관련이 없으며, 위젯 표시 기능은 IA-07의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 7,
+    "kind": "link",
+    "sec": "IA-08",
+    "sites": [
+     "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-08 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 시스템 사용 알림 메시지와 직접적인 관련이 없으며, 위젯 표시 기능은 IA-08의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 8,
+    "kind": "link",
+    "sec": "UC-01",
+    "sites": [
+     "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 권한 부여와 직접적인 관련이 없으며, 위젯 표시 기능은 UC-01의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 9,
+    "kind": "link",
+    "sec": "UC-03",
+    "sites": [
+     "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 세션 잠금과 직접적인 관련이 없으며, 위젯 표시 기능은 UC-03의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 10,
+    "kind": "link",
+    "sec": "UC-04",
+    "sites": [
+     "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-04 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 감사기록 생성과 직접적인 관련이 없으며, 위젯 표시 기능은 UC-04의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 11,
+    "kind": "link",
+    "sec": "UC-05",
+    "sites": [
+     "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-05 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 감사 처리 실패 대응과 직접적인 관련이 없으며, 위젯 표시 기능은 UC-05의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 12,
+    "kind": "link",
+    "sec": "UC-06",
+    "sites": [
+     "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-06 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 타임스탬프와 직접적인 관련이 없으며, 위젯 표시 기능은 UC-06의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 13,
+    "kind": "link",
+    "sec": "SI-01",
+    "sites": [
+     "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 통신 무결성과 직접적인 관련이 없으며, 위젯 표시 기능은 SI-01의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 14,
+    "kind": "link",
+    "sec": "SI-02",
+    "sites": [
+     "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-02 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 악성코드 보호와 직접적인 관련이 없으며, 위젯 표시 기능은 SI-02의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 15,
+    "kind": "link",
+    "sec": "SI-03",
+    "sites": [
+     "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 보안 기능 검증과 직접적인 관련이 없으며, 위젯 표시 기능은 SI-03의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 16,
+    "kind": "link",
+    "sec": "SI-04",
+    "sites": [
+     "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-04 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 무결성 점검과 직접적인 관련이 없으며, 위젯 표시 기능은 SI-04의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 17,
+    "kind": "link",
+    "sec": "SI-05",
+    "sites": [
+     "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-05 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 입력값 검증과 직접적인 관련이 없으며, 위젯 표시 기능은 SI-05의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 18,
+    "kind": "link",
+    "sec": "SI-06",
+    "sites": [
+     "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-06 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 오류 시 출력 제어와 직접적인 관련이 없으며, 위젯 표시 기능은 SI-06의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 19,
+    "kind": "link",
+    "sec": "SI-07",
+    "sites": [
+     "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-07 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 오류 처리와 직접적인 관련이 없으며, 위젯 표시 기능은 SI-07의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 20,
+    "kind": "link",
+    "sec": "DC-01",
+    "sites": [
+     "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | DC-01 | 해당 요구사항]"
+    ],
+    "relevant": true,
+    "reason": "기기가 잠긴 상태에서는 민감한 수면 기록을 표시하지 않는다는 내용은 정보 기밀성 보장(IA-01)과 직접적으로 관련된다.",
+    "part": 0
+   },
+   {
+    "id": 21,
+    "kind": "link",
+    "sec": "DC-03",
+    "sites": [
+     "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | DC-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 암호화 사용과 직접적인 관련이 없으며, 위젯 표시 기능은 DC-03의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 22,
+    "kind": "link",
+    "sec": "TRE-01",
+    "sites": [
+     "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | TRE-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 감사로그 보호와 직접적인 관련이 없으며, 위젯 표시 기능은 TRE-01의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 23,
+    "kind": "link",
+    "sec": "RA-01",
+    "sites": [
+     "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 서비스 거부 방지와 직접적인 관련이 없으며, 위젯 표시 기능은 RA-01의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 24,
+    "kind": "link",
+    "sec": "RA-02",
+    "sites": [
+     "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-02 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 백업 기능과 직접적인 관련이 없으며, 위젯 표시 기능은 RA-02의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 25,
+    "kind": "link",
+    "sec": "RA-03",
+    "sites": [
+     "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 복구 및 재구성과 직접적인 관련이 없으며, 위젯 표시 기능은 RA-03의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 26,
+    "kind": "link",
+    "sec": "RA-04",
+    "sites": [
+     "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-04 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 네트워크 구성 설정과 직접적인 관련이 없으며, 위젯 표시 기능은 RA-04의 적용 범위에 포함되지 않는다.",
+    "part": 0
+   },
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | 3.4 일반적 제한 | 본문#p1]"
+    ],
+    "relevant": true,
+    "reason": "5회 이상 로그인 실패 시 계정 잠금이라는 사실이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다.",
+    "part": 1
+   },
+   {
+    "id": 1,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 1 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "5회 이상 로그인 시도 실패 시 추가 인증 절차를 수행해야 한다는 사실이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다.",
+    "part": 1
+   },
+   {
+    "id": 2,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 1 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "5회 이상 로그인 시도 실패 시 추가 인증 절차가 실행된다는 사실이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다.",
+    "part": 1
+   },
+   {
+    "id": 3,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 2 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "5번 동안 로그인 실패 시 계정이 잠금 상태가 된다는 사실이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다.",
+    "part": 1
+   },
+   {
+    "id": 4,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 2 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "5회 이상 로그인 실패 시 계정이 자동으로 잠금 상태가 된다는 사실이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다.",
+    "part": 1
+   },
+   {
+    "id": 5,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 1 | 설계#p2]"
+    ],
+    "relevant": true,
+    "reason": "5번을 초과한 로그인 시도를 차단한다는 사실이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다.",
+    "part": 1
+   },
+   {
+    "id": 6,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 2 | 설계#p1]"
+    ],
+    "relevant": true,
+    "reason": "5회 이상 로그인 실패 시 계정이 잠금되도록 구현한다는 사실이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다.",
+    "part": 1
+   },
+   {
+    "id": 7,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 2 | 설계#p2]"
+    ],
+    "relevant": true,
+    "reason": "5회 이상 로그인 실패 시 잠금 시간이 적용된다는 사실이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다.",
+    "part": 1
+   },
+   {
+    "id": 8,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-06 | 시험방법#p1]"
+    ],
+    "relevant": true,
+    "reason": "5번 동안 로그인 시도 실패 시 계정이 잠금된다는 사실이 시험 조건으로 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다.",
+    "part": 1
+   },
+   {
+    "id": 9,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-06 | 확인결과#p1]"
+    ],
+    "relevant": true,
+    "reason": "5회를 초과한 로그인 실패 시 계정 잠금 기능이 동작함을 확인한다는 사실이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다.",
+    "part": 1
+   },
+   {
+    "id": 10,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-07 | 시험방법#p1]"
+    ],
+    "relevant": true,
+    "reason": "5회 동안 로그인 실패 시도를 수행하는 시험 조건이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다.",
+    "part": 1
+   },
+   {
+    "id": 11,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-07 | 시험방법#p2]"
+    ],
+    "relevant": true,
+    "reason": "5번 이후 로그인 시도 시 계정 잠금 기능이 동작하는지 확인하는 시험이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다.",
+    "part": 1
+   },
+   {
+    "id": 12,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-07 | 확인결과#p1]"
+    ],
+    "relevant": true,
+    "reason": "5회 로그인 실패 후 추가 로그인 시도 시 계정 잠금 상태를 확인하는 시험이 포함되어 있으며, 이는 바뀌는 사실과 직접 관련된다.",
+    "part": 1
+   }
+  ],
+  "anchors": {
+   "MDSR": "Req. 18",
+   "MDDR": "Req. 18"
+  },
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 3,
+  "n_cells": 975,
+  "doc_chars": 24729,
+  "doc_tokens": 12364,
+  "n_candidates": 77,
+  "n_relevant": 25,
+  "n_retrieved": 10,
+  "context_tokens": 15561,
+  "llm_calls": 4,
+  "rounds": 2,
+  "tokens_in": 15561,
+  "tokens_out": 3758,
+  "cost_usd": 0.0,
+  "seconds": 306.1
+ }
+}

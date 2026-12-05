@@ -1,0 +1,398 @@
+{
+ "case_id": "T1_17",
+ "config_hash": "31fb367887edac80",
+ "stages": {
+  "graph": {
+   "cells": 975,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 3,
+   "doc_chars": 24729
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 5119,
+   "candidates": 18,
+   "units": 18,
+   "relevant": 7,
+   "by_kind": {
+    "origin": 2,
+    "same_id": 1,
+    "trace": 3,
+    "value": 1
+   }
+  },
+  "editor": {
+   "context_chars": 4325,
+   "exec_errors": 0,
+   "targets": 7,
+   "structural": 0,
+   "edits": 7
+  }
+ },
+ "llm_calls": 3,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 3049,
+   "tokens_out": 792,
+   "seconds": 74.929,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 2685,
+   "tokens_out": 533,
+   "seconds": 53.39,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 4906,
+   "tokens_out": 485,
+   "seconds": 47.545,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 10640,
+ "tokens_out": 1810,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 10,
+   "real_issues": 10,
+   "by_type": {
+    "V6": 2,
+    "V6b": 8
+   },
+   "edits": 7,
+   "exec_errors": 0,
+   "tokens": 7059,
+   "sites": [
+    "[MDDR | Req. 18 | 설계#p1]",
+    "[MDSR | 3.4 일반적 제한 | 본문#p6]",
+    "[MDSR | Req. 18 | 기준#p1]",
+    "[MDSR | Req. 18 | 설명]",
+    "[XXCS | TRE-01 | 확인결과#p3]",
+    "[XXCS | UC-04 | 시험방법#p2]",
+    "[XXCS | UC-04 | 확인결과#p2]"
+   ],
+   "issue_list": [
+    {
+     "type": "V6",
+     "site": "[MDSR | 3.4 일반적 제한 | 본문#p6]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 730일이(가) 없음"
+    },
+    {
+     "type": "V6",
+     "site": "[XXCS | UC-04 | 확인결과#p2]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 730일이(가) 없음"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | 3.4 일반적 제한 | 본문#p7]",
+     "detail": "옛 값 365일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 7 | 설명]",
+     "detail": "옛 값 365일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 7 | 기준#p2]",
+     "detail": "옛 값 365일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 107 | 기준#p2]",
+     "detail": "옛 값 365일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDDR | Req. 107 | 설계#p2]",
+     "detail": "옛 값 365일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | UC-05 | 시험방법#p2]",
+     "detail": "옛 값 365일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | DC-01 | 시험방법#p2]",
+     "detail": "옛 값 365일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | DC-01 | 확인결과#p2]",
+     "detail": "옛 값 365일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "issues": 10,
+   "real_issues": 10,
+   "by_type": {
+    "V6": 2,
+    "V6b": 8
+   },
+   "edits": 7,
+   "tokens": 12450,
+   "unchanged": true
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_17/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T1_17/input/MDDR.docx",
+  "data/sleepcoach_v0.3.1/cases/T1_17/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_17/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_17/round0/MDSR.docx",
+  "work/cascade_full/T1_17/round0/MDDR.docx",
+  "work/cascade_full/T1_17/round0/XXCS.docx",
+  "work/cascade_full/T1_17/final/MDSR.docx",
+  "work/cascade_full/T1_17/final/MDDR.docx",
+  "work/cascade_full/T1_17/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 177.335,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_17/final",
+  "final_issues": {
+   "V6": 2,
+   "V6b": 8
+  },
+  "structural_deficit": 0,
+  "consistency_regression": 2
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | 3.4 일반적 제한 | 본문#p7]"
+    ],
+    "relevant": false,
+    "reason": "365일은 개인정보 파기와 관련된 기간이지, 처방 변경 이력 보관 기간과는 무관하다."
+   },
+   {
+    "id": 1,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 7 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "백업 데이터 파기 기간이지, 처방 변경 이력 보관 기간과는 다른 사실이다."
+   },
+   {
+    "id": 2,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 7 | 기준#p2]"
+    ],
+    "relevant": false,
+    "reason": "백업 데이터 파기 기간이지, 처방 변경 이력 보관 기간과는 다른 사실이다."
+   },
+   {
+    "id": 3,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 18 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "처방 변경 이력 보관 기간이 365일로 명시되어 있어 변경 요청과 직접 관련된다."
+   },
+   {
+    "id": 4,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 18 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "처방 변경 이력 보관 기간이 365일로 명시되어 있어 변경 요청과 직접 관련된다."
+   },
+   {
+    "id": 5,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 107 | 기준#p2]"
+    ],
+    "relevant": false,
+    "reason": "개인정보 파기 기간이지, 처방 변경 이력 보관 기간과는 다른 사실이다."
+   },
+   {
+    "id": 6,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 18 | 설계#p1]"
+    ],
+    "relevant": true,
+    "reason": "처방 변경 이력 보관 기간이 365일로 명시되어 있어 변경 요청과 직접 관련된다."
+   },
+   {
+    "id": 7,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 107 | 설계#p2]"
+    ],
+    "relevant": false,
+    "reason": "개인정보 파기 기간이지, 처방 변경 이력 보관 기간과는 다른 사실이다."
+   },
+   {
+    "id": 8,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-04 | 시험방법#p2]"
+    ],
+    "relevant": true,
+    "reason": "처방 변경 이력 보관 기간이 365일로 명시되어 있어 변경 요청과 직접 관련된다."
+   },
+   {
+    "id": 9,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-05 | 시험방법#p2]"
+    ],
+    "relevant": false,
+    "reason": "개인정보 파기 기간이지, 처방 변경 이력 보관 기간과는 다른 사실이다."
+   },
+   {
+    "id": 10,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | DC-01 | 시험방법#p2]"
+    ],
+    "relevant": false,
+    "reason": "개인정보 보관 및 파기 기간이지, 처방 변경 이력 보관 기간과는 다른 사실이다."
+   },
+   {
+    "id": 11,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | DC-01 | 확인결과#p2]"
+    ],
+    "relevant": false,
+    "reason": "개인정보 보관 및 파기 기간이지, 처방 변경 이력 보관 기간과는 다른 사실이다."
+   },
+   {
+    "id": 12,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | TRE-01 | 확인결과#p3]"
+    ],
+    "relevant": true,
+    "reason": "처방 변경 이력 보관 기간이 365일로 명시되어 있어 변경 요청과 직접 관련된다."
+   },
+   {
+    "id": 13,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | 3.4 일반적 제한 | 본문#p6]"
+    ],
+    "relevant": true,
+    "reason": "처방 변경 이력 보관 기간이 1년(365일)으로 명시되어 있어 변경 요청과 직접 관련된다."
+   },
+   {
+    "id": 14,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 107 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "730일은 처방 변경 이력 보관 기간이 아닌 사용자 데이터 보존 기간이다."
+   },
+   {
+    "id": 15,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 7 | 설계#p2]"
+    ],
+    "relevant": false,
+    "reason": "백업 데이터 파기 기간이지, 처방 변경 이력 보관 기간과는 다른 사실이다."
+   },
+   {
+    "id": 16,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-04 | 확인결과#p2]"
+    ],
+    "relevant": true,
+    "reason": "처방 변경 이력 보관 기간이 1년(365일)로 명시되어 있어 변경 요청과 직접 관련된다."
+   },
+   {
+    "id": 17,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-05 | 확인결과#p2]"
+    ],
+    "relevant": false,
+    "reason": "개인정보 파기 기간이지, 처방 변경 이력 보관 기간과는 다른 사실이다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_change",
+ "complexity": {
+  "n_docs": 3,
+  "n_cells": 975,
+  "doc_chars": 24729,
+  "doc_tokens": 12364,
+  "n_candidates": 18,
+  "n_relevant": 7,
+  "n_retrieved": 0,
+  "context_tokens": 5734,
+  "llm_calls": 3,
+  "rounds": 2,
+  "tokens_in": 10640,
+  "tokens_out": 1810,
+  "cost_usd": 0.0,
+  "seconds": 177.33
+ }
+}

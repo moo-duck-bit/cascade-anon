@@ -1,0 +1,24 @@
+{
+ "case_id": "requests_005",
+ "old": "3.7",
+ "new": "3.8",
+ "origin": {
+  "file": "README.md",
+  "line": 36
+ },
+ "changed": [
+  {
+   "file": "README.md",
+   "line": 36
+  },
+  {
+   "file": "docs/community/faq.rst",
+   "line": 58
+  },
+  {
+   "file": "docs/index.rst",
+   "line": 75
+  }
+ ],
+ "traps": []
+}

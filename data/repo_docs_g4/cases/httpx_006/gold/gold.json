@@ -1,0 +1,20 @@
+{
+ "case_id": "httpx_006",
+ "old": "https://raw.githubusercontent.com/encode/httpx/master/docs/img/logo.jpg",
+ "new": "https://raw.githubusercontent.com/encode/httpx/master/docs/img/butterfly.png",
+ "origin": {
+  "file": "README.md",
+  "line": 2
+ },
+ "changed": [
+  {
+   "file": "README.md",
+   "line": 2
+  },
+  {
+   "file": "docs/index.md",
+   "line": 2
+  }
+ ],
+ "traps": []
+}

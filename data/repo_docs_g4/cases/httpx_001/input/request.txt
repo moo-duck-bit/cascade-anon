@@ -1,0 +1,1 @@
+docs/advanced.md 'Usage'의 값을 httpx.Client에서 httpx.AsyncClient(으)로 변경한다.

@@ -1,0 +1,115 @@
+{
+ "case_id": "T3_16",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 812,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 2,
+   "doc_chars": 19715
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "candidates": 15,
+   "units": 0,
+   "relevant": 15,
+   "by_kind": {
+    "delete": 5,
+    "unlink": 10
+   }
+  },
+  "editor": {
+   "targets": 0,
+   "structural": 15,
+   "edits": 15
+  }
+ },
+ "llm_calls": 0,
+ "calls": [],
+ "tokens_in": 0,
+ "tokens_out": 0,
+ "cost_usd": 0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 15,
+   "exec_errors": 0,
+   "tokens": 0,
+   "sites": [
+    "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | Req. 106 | 기준#p1]",
+    "[MDSR | Req. 106 | 기준#p2]",
+    "[MDSR | Req. 106 | 목적]",
+    "[MDSR | Req. 106 | 설명]",
+    "[MDSR | Req. 106 | 제목]",
+    "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]",
+    "[XXCS | DC-01 | 해당 요구사항]",
+    "[XXCS | IA-06 | 해당 요구사항]",
+    "[XXCS | SI-05 | 해당 요구사항]",
+    "[XXCS | UC-05 | 해당 요구사항]",
+    "[XXCS | UC-06 | 해당 요구사항]"
+   ],
+   "issue_list": []
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T3_16/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T3_16/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T3_16/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "work/cascade_full/T3_16/round0/MDSR.docx",
+  "work/cascade_full/T3_16/round0/XXCS.docx",
+  "work/cascade_full/T3_16/final/MDSR.docx",
+  "work/cascade_full/T3_16/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 1.871,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T3_16/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 812,
+  "doc_chars": 19715,
+  "doc_tokens": 9857,
+  "n_candidates": 15,
+  "n_relevant": 15,
+  "n_retrieved": 0,
+  "context_tokens": 0,
+  "llm_calls": 0,
+  "rounds": 1,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost_usd": 0,
+  "seconds": 1.87
+ }
+}

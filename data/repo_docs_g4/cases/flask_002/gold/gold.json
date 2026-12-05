@@ -1,0 +1,44 @@
+{
+ "case_id": "flask_002",
+ "old": "0.5",
+ "new": "0.3",
+ "origin": {
+  "file": "docs/config.rst",
+  "line": 6
+ },
+ "changed": [
+  {
+   "file": "docs/config.rst",
+   "line": 6
+  },
+  {
+   "file": "docs/errorhandling.rst",
+   "line": 6
+  },
+  {
+   "file": "docs/patterns/flashing.rst",
+   "line": 89
+  },
+  {
+   "file": "docs/quickstart.rst",
+   "line": 694
+  },
+  {
+   "file": "docs/quickstart.rst",
+   "line": 705
+  },
+  {
+   "file": "docs/shell.rst",
+   "line": 4
+  },
+  {
+   "file": "docs/upgrading.rst",
+   "line": 17
+  },
+  {
+   "file": "docs/upgrading.rst",
+   "line": 20
+  }
+ ],
+ "traps": []
+}

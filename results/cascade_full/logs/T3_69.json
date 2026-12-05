@@ -1,0 +1,1097 @@
+{
+ "case_id": "T3_69",
+ "config_hash": "cf2f33ed5676d2ba",
+ "stages": {
+  "graph": {
+   "cells": 975,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 3,
+   "doc_chars": 24729
+  },
+  "retrieval": {
+   "calls": 3,
+   "chunks": 20
+  },
+  "locator": {
+   "context_chars": 13679,
+   "candidates": 70,
+   "units": 29,
+   "relevant": 16
+  },
+  "editor": {
+   "context_chars": 8054,
+   "exec_errors": 0,
+   "targets": 9,
+   "structural": 7,
+   "edits": 16
+  }
+ },
+ "llm_calls": 6,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 7234,
+   "tokens_out": 1419,
+   "seconds": 334.299,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 3435,
+   "tokens_out": 485,
+   "seconds": 204.61,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1237,
+   "tokens_out": 94,
+   "seconds": 90.791,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 1623,
+   "tokens_out": 101,
+   "seconds": 40.266,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 2010,
+   "tokens_out": 162,
+   "seconds": 18.761,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r2",
+   "calls": 1,
+   "tokens_in": 1958,
+   "tokens_out": 6,
+   "seconds": 1.313,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 17497,
+ "tokens_out": 2267,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 12,
+   "exec_errors": 0,
+   "tokens": 12573,
+   "sites": [
+    "[MDDR | Req. 19 | 번호]",
+    "[MDDR | Req. 19 | 설계#p1]",
+    "[MDDR | Req. 19 | 설계#p2]",
+    "[MDDR | Req. 19 | 설계#p3]",
+    "[MDSR | Req. 19 | 기준#p1]",
+    "[MDSR | Req. 19 | 기준#p2]",
+    "[MDSR | Req. 19 | 목적]",
+    "[MDSR | Req. 19 | 번호]",
+    "[MDSR | Req. 19 | 설명]",
+    "[MDSR | Req. 19 | 제목]",
+    "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]",
+    "[XXCS | SI-05 | 해당 요구사항]"
+   ],
+   "issue_list": [],
+   "part": 0
+  },
+  {
+   "round": 0,
+   "issues": 4,
+   "real_issues": 4,
+   "by_type": {
+    "V4": 4
+   },
+   "edits": 4,
+   "exec_errors": 0,
+   "tokens": 15628,
+   "sites": [
+    "[XXCS | DC-02 | 적용 여부]",
+    "[XXCS | DC-02 | 체크리스트 입증 방법]",
+    "[XXCS | DC-02 | 체크리스트 적용 여부]",
+    "[XXCS | DC-02 | 판정]"
+   ],
+   "issue_list": [
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 입증 방법]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 판정]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    }
+   ],
+   "part": 1
+  },
+  {
+   "round": 1,
+   "issues": 4,
+   "real_issues": 4,
+   "by_type": {
+    "V5": 4
+   },
+   "edits": 8,
+   "exec_errors": 0,
+   "tokens": 17800,
+   "sites": [
+    "[XXCS | DC-02 | 적용 여부]",
+    "[XXCS | DC-02 | 체크리스트 입증 방법]",
+    "[XXCS | DC-02 | 체크리스트 적용 여부]",
+    "[XXCS | DC-02 | 판정]",
+    "[XXCS | UC-07 | 적용 여부]",
+    "[XXCS | UC-07 | 체크리스트 입증 방법]",
+    "[XXCS | UC-07 | 체크리스트 적용 여부]",
+    "[XXCS | UC-07 | 판정]"
+   ],
+   "issue_list": [
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 체크리스트 적용 여부]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 체크리스트 입증 방법]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 적용 여부]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 판정]",
+     "detail": "후보 밖의 칸을 고침"
+    }
+   ],
+   "part": 1
+  },
+  {
+   "round": 2,
+   "issues": 4,
+   "real_issues": 4,
+   "by_type": {
+    "V4": 4
+   },
+   "edits": 4,
+   "exec_errors": 0,
+   "tokens": 19764,
+   "sites": [
+    "[XXCS | DC-02 | 적용 여부]",
+    "[XXCS | DC-02 | 체크리스트 입증 방법]",
+    "[XXCS | DC-02 | 체크리스트 적용 여부]",
+    "[XXCS | DC-02 | 판정]"
+   ],
+   "issue_list": [
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 입증 방법]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 판정]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    }
+   ],
+   "part": 1
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T3_69/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T3_69/input/MDDR.docx",
+  "data/sleepcoach_v0.3.1/cases/T3_69/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T3_69/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T3_69/part0/round0/MDSR.docx",
+  "work/cascade_full/T3_69/part0/round0/MDDR.docx",
+  "work/cascade_full/T3_69/part0/round0/XXCS.docx",
+  "work/cascade_full/T3_69/part1/round0/MDSR.docx",
+  "work/cascade_full/T3_69/part1/round0/MDDR.docx",
+  "work/cascade_full/T3_69/part1/round0/XXCS.docx",
+  "work/cascade_full/T3_69/part1/round1/MDSR.docx",
+  "work/cascade_full/T3_69/part1/round1/MDDR.docx",
+  "work/cascade_full/T3_69/part1/round1/XXCS.docx",
+  "work/cascade_full/T3_69/part1/round2/MDSR.docx",
+  "work/cascade_full/T3_69/part1/round2/MDDR.docx",
+  "work/cascade_full/T3_69/part1/round2/XXCS.docx",
+  "work/cascade_full/T3_69/final/MDSR.docx",
+  "work/cascade_full/T3_69/final/MDDR.docx",
+  "work/cascade_full/T3_69/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 693.382,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T3_69/final",
+  "final_issues": {
+   "V4": 4
+  },
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "parts": [
+  {
+   "kind": "T3_add",
+   "stop_reason": "no_issues",
+   "stages": {
+    "retrieval": {
+     "calls": 1,
+     "chunks": 10,
+     "retriever": "hybrid",
+     "k": 10,
+     "query": "휴일 일정 안내 사용자는 휴일 일정을 입력할 수 있어야 하며, 앱은 입력값의 형식과 범위를 검증한 뒤 해당 날짜의 취침·기상 안내를 조정하여야 한다.",
+     "clause_ids": [
+      "첨부3-SI-05-세부요구사항",
+      "첨부3-SI-05-시험방법",
+      "첨부5-p25-c4",
+      "첨부3-p58-c1",
+      "첨부3-IA-08-시험기준",
+      "첨부3-RA-04-세부요구사항",
+      "첨부3-IA-08-세부요구사항",
+      "첨부3-UC-01-시험기준",
+      "첨부3-UC-06-시험기준",
+      "첨부3-p68-c2"
+     ]
+    },
+    "locator": {
+     "context_chars": 11673,
+     "candidates": 64,
+     "units": 27,
+     "relevant": 12,
+     "by_kind": {
+      "insert": 10,
+      "link": 2
+     }
+    },
+    "editor": {
+     "context_chars": 5391,
+     "exec_errors": 0,
+     "targets": 7,
+     "structural": 5,
+     "edits": 12
+    }
+   },
+   "judgments": [
+    {
+     "id": 0,
+     "kind": "link",
+     "sec": "IA-01",
+     "sites": [
+      "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-01 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "사용자 식별 및 인증은 로그인과 관련된 기능이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 1,
+     "kind": "link",
+     "sec": "IA-02",
+     "sites": [
+      "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-02 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "계정 관리는 사용자 계정 생성 및 관리와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 2,
+     "kind": "link",
+     "sec": "IA-03",
+     "sites": [
+      "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-03 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "식별정보 관리는 사용자 식별 정보와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 3,
+     "kind": "link",
+     "sec": "IA-04",
+     "sites": [
+      "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-04 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "인증정보 관리는 인증 관련 정보와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 4,
+     "kind": "link",
+     "sec": "IA-05",
+     "sites": [
+      "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-05 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "비밀번호 강도 설정은 로그인 시 비밀번호 정책과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 5,
+     "kind": "link",
+     "sec": "IA-06",
+     "sites": [
+      "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-06 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "인증정보 피드백은 인증 실패 시 피드백 제공과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 6,
+     "kind": "link",
+     "sec": "IA-07",
+     "sites": [
+      "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-07 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "연속 로그인 실패 제한은 로그인 보안과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 7,
+     "kind": "link",
+     "sec": "IA-08",
+     "sites": [
+      "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | IA-08 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "시스템 사용 알림 메시지는 사용자 인증 시 표시되는 메시지와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 8,
+     "kind": "link",
+     "sec": "UC-01",
+     "sites": [
+      "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | UC-01 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "권한 부여는 사용자 권한 설정과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 9,
+     "kind": "link",
+     "sec": "UC-03",
+     "sites": [
+      "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | UC-03 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "세션 잠금은 세션 관리와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 10,
+     "kind": "link",
+     "sec": "UC-04",
+     "sites": [
+      "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | UC-04 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "감사기록 생성은 시스템 내 변경 사항 기록과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 11,
+     "kind": "link",
+     "sec": "UC-05",
+     "sites": [
+      "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | UC-05 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "감사 처리 실패 대응은 감사 시스템 오류 대응과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 12,
+     "kind": "link",
+     "sec": "UC-06",
+     "sites": [
+      "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | UC-06 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "타임스탬프는 감사기록 등에 사용되는 시간 정보와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 13,
+     "kind": "link",
+     "sec": "SI-01",
+     "sites": [
+      "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-01 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "통신 무결성 보장은 데이터 전송 보안과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 14,
+     "kind": "link",
+     "sec": "SI-02",
+     "sites": [
+      "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-02 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "악성코드 보호는 시스템 보안과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 15,
+     "kind": "link",
+     "sec": "SI-03",
+     "sites": [
+      "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-03 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "보안 기능 검증은 보안 기능 자체의 검증과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 16,
+     "kind": "link",
+     "sec": "SI-04",
+     "sites": [
+      "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-04 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "소프트웨어 무결성 점검은 시스템 소프트웨어 보안과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 17,
+     "kind": "link",
+     "sec": "SI-05",
+     "sites": [
+      "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-05 | 해당 요구사항]"
+     ],
+     "relevant": true,
+     "reason": "입력값 검증은 사용자 입력 데이터의 형식과 범위를 검증하는 항목이며, 휴일 일정 입력과 직접적인 관련이 있음"
+    },
+    {
+     "id": 18,
+     "kind": "link",
+     "sec": "SI-06",
+     "sites": [
+      "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-06 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "오류 시 상태 출력은 시스템 오류 시 대응과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 19,
+     "kind": "link",
+     "sec": "SI-07",
+     "sites": [
+      "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | SI-07 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "오류 처리는 시스템 오류 시 처리와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 20,
+     "kind": "link",
+     "sec": "DC-01",
+     "sites": [
+      "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | DC-01 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "정보 기밀성 보장은 데이터 보호와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 21,
+     "kind": "link",
+     "sec": "DC-03",
+     "sites": [
+      "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | DC-03 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "암호화 사용은 데이터 보호와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 22,
+     "kind": "link",
+     "sec": "TRE-01",
+     "sites": [
+      "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | TRE-01 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "감사로그 접근 제한은 감사기록 보호와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 23,
+     "kind": "link",
+     "sec": "RA-01",
+     "sites": [
+      "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | RA-01 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "서비스 거부 방지는 시스템 공격 방어와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 24,
+     "kind": "link",
+     "sec": "RA-02",
+     "sites": [
+      "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | RA-02 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "의료기기 백업은 데이터 백업과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 25,
+     "kind": "link",
+     "sec": "RA-03",
+     "sites": [
+      "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | RA-03 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "의료기기 복구는 시스템 복구와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    },
+    {
+     "id": 26,
+     "kind": "link",
+     "sec": "RA-04",
+     "sites": [
+      "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]",
+      "[XXCS | RA-04 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "네트워크 구성 설정은 네트워크 보안과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음"
+    }
+   ],
+   "anchors": {
+    "MDSR": "Req. 18",
+    "MDDR": "Req. 18"
+   },
+   "rule_info": {}
+  },
+  {
+   "kind": "T2",
+   "stop_reason": "max_rounds",
+   "stages": {
+    "retrieval": {
+     "calls": 2,
+     "chunks": 10,
+     "retriever": "hybrid",
+     "k": 10,
+     "query": "개인식별정보 저장 stores_pii 적용 예외사항 적용하지 않는다",
+     "clause_ids": [
+      "첨부3-DC-02-예외",
+      "첨부3-IA-01-예외",
+      "첨부3-IA-07-예외",
+      "첨부3-SI-06-예외",
+      "첨부3-IA-06-예외",
+      "첨부3-IA-08-예외",
+      "첨부3-SI-10-예외",
+      "첨부3-UC-07-예외",
+      "첨부3-IA-02-예외",
+      "첨부3-IA-05-예외"
+     ]
+    },
+    "locator": {
+     "context_chars": 2006,
+     "candidates": 6,
+     "units": 2,
+     "relevant": 4,
+     "by_kind": {
+      "rule": 4
+     }
+    },
+    "editor": {
+     "context_chars": 2663,
+     "exec_errors": 0,
+     "targets": 2,
+     "structural": 2,
+     "edits": 4
+    }
+   },
+   "judgments": [
+    {
+     "id": 0,
+     "kind": "rule_link",
+     "sec": "",
+     "sites": [
+      "[MDSR | DC-02 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "칸 내용이 '해당 없음'으로 명시되어 있으며, 변경 요청과 관련된 내용이 포함되어 있지 않다."
+    },
+    {
+     "id": 1,
+     "kind": "rule_link",
+     "sec": "",
+     "sites": [
+      "[XXCS | DC-02 | 해당 요구사항]"
+     ],
+     "relevant": false,
+     "reason": "칸 내용이 '해당 없음'으로 명시되어 있으며, 변경 요청과 관련된 내용이 포함되어 있지 않다."
+    }
+   ],
+   "anchors": {},
+   "rule_info": {
+    "flips": [
+     {
+      "sec": "DC-02",
+      "before": "N/A",
+      "after": "적용",
+      "rule": "R09"
+     }
+    ],
+    "notes": [],
+    "attr": "stores_pii"
+   }
+  }
+ ],
+ "merge": {
+  "conflicts": []
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "link",
+    "sec": "IA-01",
+    "sites": [
+     "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "사용자 식별 및 인증은 로그인과 관련된 기능이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 1,
+    "kind": "link",
+    "sec": "IA-02",
+    "sites": [
+     "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-02 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "계정 관리는 사용자 계정 생성 및 관리와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 2,
+    "kind": "link",
+    "sec": "IA-03",
+    "sites": [
+     "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "식별정보 관리는 사용자 식별 정보와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 3,
+    "kind": "link",
+    "sec": "IA-04",
+    "sites": [
+     "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-04 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "인증정보 관리는 인증 관련 정보와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 4,
+    "kind": "link",
+    "sec": "IA-05",
+    "sites": [
+     "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-05 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "비밀번호 강도 설정은 로그인 시 비밀번호 정책과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 5,
+    "kind": "link",
+    "sec": "IA-06",
+    "sites": [
+     "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-06 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "인증정보 피드백은 인증 실패 시 피드백 제공과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 6,
+    "kind": "link",
+    "sec": "IA-07",
+    "sites": [
+     "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-07 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "연속 로그인 실패 제한은 로그인 보안과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 7,
+    "kind": "link",
+    "sec": "IA-08",
+    "sites": [
+     "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-08 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "시스템 사용 알림 메시지는 사용자 인증 시 표시되는 메시지와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 8,
+    "kind": "link",
+    "sec": "UC-01",
+    "sites": [
+     "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "권한 부여는 사용자 권한 설정과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 9,
+    "kind": "link",
+    "sec": "UC-03",
+    "sites": [
+     "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "세션 잠금은 세션 관리와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 10,
+    "kind": "link",
+    "sec": "UC-04",
+    "sites": [
+     "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-04 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "감사기록 생성은 시스템 내 변경 사항 기록과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 11,
+    "kind": "link",
+    "sec": "UC-05",
+    "sites": [
+     "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-05 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "감사 처리 실패 대응은 감사 시스템 오류 대응과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 12,
+    "kind": "link",
+    "sec": "UC-06",
+    "sites": [
+     "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-06 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "타임스탬프는 감사기록 등에 사용되는 시간 정보와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 13,
+    "kind": "link",
+    "sec": "SI-01",
+    "sites": [
+     "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "통신 무결성 보장은 데이터 전송 보안과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 14,
+    "kind": "link",
+    "sec": "SI-02",
+    "sites": [
+     "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-02 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "악성코드 보호는 시스템 보안과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 15,
+    "kind": "link",
+    "sec": "SI-03",
+    "sites": [
+     "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "보안 기능 검증은 보안 기능 자체의 검증과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 16,
+    "kind": "link",
+    "sec": "SI-04",
+    "sites": [
+     "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-04 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "소프트웨어 무결성 점검은 시스템 소프트웨어 보안과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 17,
+    "kind": "link",
+    "sec": "SI-05",
+    "sites": [
+     "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-05 | 해당 요구사항]"
+    ],
+    "relevant": true,
+    "reason": "입력값 검증은 사용자 입력 데이터의 형식과 범위를 검증하는 항목이며, 휴일 일정 입력과 직접적인 관련이 있음",
+    "part": 0
+   },
+   {
+    "id": 18,
+    "kind": "link",
+    "sec": "SI-06",
+    "sites": [
+     "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-06 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "오류 시 상태 출력은 시스템 오류 시 대응과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 19,
+    "kind": "link",
+    "sec": "SI-07",
+    "sites": [
+     "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-07 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "오류 처리는 시스템 오류 시 처리와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 20,
+    "kind": "link",
+    "sec": "DC-01",
+    "sites": [
+     "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | DC-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "정보 기밀성 보장은 데이터 보호와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 21,
+    "kind": "link",
+    "sec": "DC-03",
+    "sites": [
+     "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | DC-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "암호화 사용은 데이터 보호와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 22,
+    "kind": "link",
+    "sec": "TRE-01",
+    "sites": [
+     "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | TRE-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "감사로그 접근 제한은 감사기록 보호와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 23,
+    "kind": "link",
+    "sec": "RA-01",
+    "sites": [
+     "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "서비스 거부 방지는 시스템 공격 방어와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 24,
+    "kind": "link",
+    "sec": "RA-02",
+    "sites": [
+     "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-02 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "의료기기 백업은 데이터 백업과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 25,
+    "kind": "link",
+    "sec": "RA-03",
+    "sites": [
+     "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "의료기기 복구는 시스템 복구와 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 26,
+    "kind": "link",
+    "sec": "RA-04",
+    "sites": [
+     "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-04 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "네트워크 구성 설정은 네트워크 보안과 관련된 항목이며, 휴일 일정 입력과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 0,
+    "kind": "rule_link",
+    "sec": "",
+    "sites": [
+     "[MDSR | DC-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "칸 내용이 '해당 없음'으로 명시되어 있으며, 변경 요청과 관련된 내용이 포함되어 있지 않다.",
+    "part": 1
+   },
+   {
+    "id": 1,
+    "kind": "rule_link",
+    "sec": "",
+    "sites": [
+     "[XXCS | DC-02 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "칸 내용이 '해당 없음'으로 명시되어 있으며, 변경 요청과 관련된 내용이 포함되어 있지 않다.",
+    "part": 1
+   }
+  ],
+  "anchors": {
+   "MDSR": "Req. 18",
+   "MDDR": "Req. 18"
+  },
+  "rule_info": {
+   "flips": [
+    {
+     "sec": "DC-02",
+     "before": "N/A",
+     "after": "적용",
+     "rule": "R09"
+    }
+   ],
+   "notes": [],
+   "attr": "stores_pii"
+  }
+ },
+ "stop_reason": "no_issues+max_rounds",
+ "complexity": {
+  "n_docs": 3,
+  "n_cells": 975,
+  "doc_chars": 24729,
+  "doc_tokens": 12364,
+  "n_candidates": 70,
+  "n_relevant": 16,
+  "n_retrieved": 20,
+  "context_tokens": 13529,
+  "llm_calls": 6,
+  "rounds": 4,
+  "tokens_in": 17497,
+  "tokens_out": 2267,
+  "cost_usd": 0.0,
+  "seconds": 693.38
+ }
+}

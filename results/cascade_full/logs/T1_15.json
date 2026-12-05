@@ -1,0 +1,433 @@
+{
+ "case_id": "T1_15",
+ "config_hash": "31fb367887edac80",
+ "stages": {
+  "graph": {
+   "cells": 975,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 3,
+   "doc_chars": 24729
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 4245,
+   "candidates": 14,
+   "units": 14,
+   "relevant": 14,
+   "by_kind": {
+    "value": 4,
+    "origin": 2,
+    "same_id": 2,
+    "trace": 6
+   }
+  },
+  "editor": {
+   "context_chars": 5519,
+   "exec_errors": 0,
+   "targets": 14,
+   "structural": 0,
+   "edits": 12
+  }
+ },
+ "llm_calls": 4,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 2598,
+   "tokens_out": 796,
+   "seconds": 79.586,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 3491,
+   "tokens_out": 921,
+   "seconds": 93.964,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 4840,
+   "tokens_out": 747,
+   "seconds": 72.458,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r2",
+   "calls": 1,
+   "tokens_in": 4495,
+   "tokens_out": 426,
+   "seconds": 42.737,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 15424,
+ "tokens_out": 2890,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 11,
+   "real_issues": 11,
+   "by_type": {
+    "V2": 6,
+    "V6": 5
+   },
+   "edits": 12,
+   "exec_errors": 0,
+   "tokens": 7806,
+   "sites": [
+    "[MDDR | Req. 104 | 설계#p1]",
+    "[MDDR | Req. 6 | 설계#p1]",
+    "[MDSR | 3.4 일반적 제한 | 본문#p5]",
+    "[MDSR | Req. 104 | 설명]",
+    "[MDSR | Req. 6 | 기준#p1]",
+    "[MDSR | Req. 6 | 설명]",
+    "[XXCS | TRE-01 | 확인결과#p2]",
+    "[XXCS | TRE-01 | 확인결과#p3]",
+    "[XXCS | UC-04 | 시험방법#p2]",
+    "[XXCS | UC-04 | 확인결과#p2]",
+    "[XXCS | UC-05 | 시험방법#p1]",
+    "[XXCS | UC-05 | 확인결과#p1]"
+   ],
+   "issue_list": [
+    {
+     "type": "V2",
+     "site": "[MDSR | 3.4 일반적 제한 | 본문#p5]",
+     "detail": "관련 칸에 옛 값 180일이(가) 남아 있음"
+    },
+    {
+     "type": "V2",
+     "site": "[MDSR | Req. 6 | 설명]",
+     "detail": "관련 칸에 옛 값 180일이(가) 남아 있음"
+    },
+    {
+     "type": "V2",
+     "site": "[MDSR | Req. 6 | 기준#p1]",
+     "detail": "관련 칸에 옛 값 180일이(가) 남아 있음"
+    },
+    {
+     "type": "V2",
+     "site": "[MDDR | Req. 6 | 설계#p2]",
+     "detail": "관련 칸에 옛 값 180일이(가) 남아 있음"
+    },
+    {
+     "type": "V6",
+     "site": "[MDDR | Req. 6 | 설계#p2]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 365일이(가) 없음"
+    },
+    {
+     "type": "V2",
+     "site": "[XXCS | UC-04 | 시험방법#p2]",
+     "detail": "관련 칸에 옛 값 180일이(가) 남아 있음"
+    },
+    {
+     "type": "V2",
+     "site": "[XXCS | UC-04 | 확인결과#p2]",
+     "detail": "관련 칸에 옛 값 180일이(가) 남아 있음"
+    },
+    {
+     "type": "V6",
+     "site": "[MDSR | Req. 104 | 설명]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 365일이(가) 없음"
+    },
+    {
+     "type": "V6",
+     "site": "[MDDR | Req. 104 | 설계#p1]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 365일이(가) 없음"
+    },
+    {
+     "type": "V6",
+     "site": "[MDDR | Req. 104 | 설계#p2]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 365일이(가) 없음"
+    },
+    {
+     "type": "V6",
+     "site": "[XXCS | UC-05 | 시험방법#p1]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 365일이(가) 없음"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "issues": 5,
+   "real_issues": 5,
+   "by_type": {
+    "V2": 5
+   },
+   "edits": 14,
+   "exec_errors": 0,
+   "tokens": 13393,
+   "sites": [
+    "[MDDR | Req. 104 | 설계#p1]",
+    "[MDDR | Req. 104 | 설계#p2]",
+    "[MDDR | Req. 6 | 설계#p1]",
+    "[MDDR | Req. 6 | 설계#p2]",
+    "[MDSR | 3.4 일반적 제한 | 본문#p5]",
+    "[MDSR | Req. 104 | 설명]",
+    "[MDSR | Req. 6 | 기준#p1]",
+    "[MDSR | Req. 6 | 설명]",
+    "[XXCS | TRE-01 | 확인결과#p2]",
+    "[XXCS | TRE-01 | 확인결과#p3]",
+    "[XXCS | UC-04 | 시험방법#p2]",
+    "[XXCS | UC-04 | 확인결과#p2]",
+    "[XXCS | UC-05 | 시험방법#p1]",
+    "[XXCS | UC-05 | 확인결과#p1]"
+   ],
+   "issue_list": [
+    {
+     "type": "V2",
+     "site": "[MDSR | 3.4 일반적 제한 | 본문#p5]",
+     "detail": "관련 칸에 옛 값 180일이(가) 남아 있음"
+    },
+    {
+     "type": "V2",
+     "site": "[MDSR | Req. 6 | 설명]",
+     "detail": "관련 칸에 옛 값 180일이(가) 남아 있음"
+    },
+    {
+     "type": "V2",
+     "site": "[MDSR | Req. 6 | 기준#p1]",
+     "detail": "관련 칸에 옛 값 180일이(가) 남아 있음"
+    },
+    {
+     "type": "V2",
+     "site": "[XXCS | UC-04 | 시험방법#p2]",
+     "detail": "관련 칸에 옛 값 180일이(가) 남아 있음"
+    },
+    {
+     "type": "V2",
+     "site": "[XXCS | UC-04 | 확인결과#p2]",
+     "detail": "관련 칸에 옛 값 180일이(가) 남아 있음"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "issues": 5,
+   "real_issues": 5,
+   "by_type": {
+    "V2": 5
+   },
+   "edits": 14,
+   "tokens": 18314,
+   "unchanged": true
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_15/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T1_15/input/MDDR.docx",
+  "data/sleepcoach_v0.3.1/cases/T1_15/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_15/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_15/round0/MDSR.docx",
+  "work/cascade_full/T1_15/round0/MDDR.docx",
+  "work/cascade_full/T1_15/round0/XXCS.docx",
+  "work/cascade_full/T1_15/round1/MDSR.docx",
+  "work/cascade_full/T1_15/round1/MDDR.docx",
+  "work/cascade_full/T1_15/round1/XXCS.docx",
+  "work/cascade_full/T1_15/final/MDSR.docx",
+  "work/cascade_full/T1_15/final/MDDR.docx",
+  "work/cascade_full/T1_15/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 290.951,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_15/final",
+  "final_issues": {
+   "V2": 5
+  },
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | 3.4 일반적 제한 | 본문#p5]"
+    ],
+    "relevant": true,
+    "reason": "감사로그 보관 기간 180일이 명시되어 있으며, 변경 요청과 동일한 사실을 포함한다."
+   },
+   {
+    "id": 1,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 6 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "바뀌는 사실인 감사로그 보관 기간 180일이 명시되어 있다."
+   },
+   {
+    "id": 2,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 6 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "감사로그 보관 기간 180일이 명시되어 있으며, 변경 요청과 동일한 사실을 포함한다."
+   },
+   {
+    "id": 3,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 6 | 설계#p1]"
+    ],
+    "relevant": true,
+    "reason": "감사로그 보관 기간 180일이 명시되어 있으며, 변경 요청과 동일한 사실을 포함한다."
+   },
+   {
+    "id": 4,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 6 | 설계#p2]"
+    ],
+    "relevant": true,
+    "reason": "의료진 접속 기록 보관 기간 180일이 명시되어 있으며, 감사로그와 동일한 기간을 사용하므로 변경 요청과 관련이 있다."
+   },
+   {
+    "id": 5,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-04 | 시험방법#p2]"
+    ],
+    "relevant": true,
+    "reason": "감사로그 보관 기간 180일이 시험 조건으로 명시되어 있으며, 변경 요청과 동일한 사실을 포함한다."
+   },
+   {
+    "id": 6,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-04 | 확인결과#p2]"
+    ],
+    "relevant": true,
+    "reason": "감사로그 보관 기간 180일이 확인 결과로 명시되어 있으며, 변경 요청과 동일한 사실을 포함한다."
+   },
+   {
+    "id": 7,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-05 | 확인결과#p1]"
+    ],
+    "relevant": true,
+    "reason": "감사 처리 실패 시 감사로그 보관 기간 180일이 확인 결과로 명시되어 있으며, 변경 요청과 동일한 사실을 포함한다."
+   },
+   {
+    "id": 8,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | TRE-01 | 확인결과#p2]"
+    ],
+    "relevant": true,
+    "reason": "180일 동안 보관된 감사로그가 언급되어 있으며, 변경 요청과 동일한 사실을 포함한다."
+   },
+   {
+    "id": 9,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 104 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "6개월(180일) 동안 보관되는 감사로그가 명시되어 있으며, 변경 요청과 동일한 사실을 포함한다."
+   },
+   {
+    "id": 10,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 104 | 설계#p1]"
+    ],
+    "relevant": true,
+    "reason": "6개월(180일) 동안 보관되는 감사로그가 명시되어 있으며, 변경 요청과 동일한 사실을 포함한다."
+   },
+   {
+    "id": 11,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 104 | 설계#p2]"
+    ],
+    "relevant": true,
+    "reason": "의료진 접속 기록이 6개월(180일) 동안 보관되며, 감사로그와 동일한 기간을 사용하므로 변경 요청과 관련이 있다."
+   },
+   {
+    "id": 12,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-05 | 시험방법#p1]"
+    ],
+    "relevant": true,
+    "reason": "6개월(180일) 동안 보관되는 감사로그가 시험 조건으로 명시되어 있으며, 변경 요청과 동일한 사실을 포함한다."
+   },
+   {
+    "id": 13,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | TRE-01 | 확인결과#p3]"
+    ],
+    "relevant": true,
+    "reason": "의료진 접속 기록이 6개월(180일) 동안 보관되며, 변경 요청과 동일한 사실을 포함한다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_change",
+ "complexity": {
+  "n_docs": 3,
+  "n_cells": 975,
+  "doc_chars": 24729,
+  "doc_tokens": 12364,
+  "n_candidates": 14,
+  "n_relevant": 14,
+  "n_retrieved": 0,
+  "context_tokens": 6089,
+  "llm_calls": 4,
+  "rounds": 3,
+  "tokens_in": 15424,
+  "tokens_out": 2890,
+  "cost_usd": 0.0,
+  "seconds": 290.95
+ }
+}

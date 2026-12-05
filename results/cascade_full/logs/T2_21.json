@@ -1,0 +1,293 @@
+{
+ "case_id": "T2_21",
+ "config_hash": "cf2f33ed5676d2ba",
+ "stages": {
+  "graph": {
+   "cells": 591,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 2,
+   "doc_chars": 13941
+  },
+  "retrieval": {
+   "calls": 1,
+   "chunks": 10,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "개인식별정보 저장 stores_pii 적용 예외사항 적용하지 않는다",
+   "clause_ids": [
+    "첨부3-DC-02-예외",
+    "첨부3-IA-01-예외",
+    "첨부3-IA-07-예외",
+    "첨부3-SI-06-예외",
+    "첨부3-IA-06-예외",
+    "첨부3-IA-08-예외",
+    "첨부3-SI-10-예외",
+    "첨부3-UC-07-예외",
+    "첨부3-IA-02-예외",
+    "첨부3-IA-05-예외"
+   ]
+  },
+  "locator": {
+   "context_chars": 1901,
+   "candidates": 5,
+   "units": 1,
+   "relevant": 4,
+   "by_kind": {
+    "rule": 4
+   }
+  },
+  "editor": {
+   "context_chars": 2663,
+   "exec_errors": 0,
+   "targets": 2,
+   "structural": 2,
+   "edits": 4
+  }
+ },
+ "llm_calls": 4,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1175,
+   "tokens_out": 50,
+   "seconds": 5.888,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 1623,
+   "tokens_out": 101,
+   "seconds": 12.664,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 2010,
+   "tokens_out": 152,
+   "seconds": 15.775,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r2",
+   "calls": 1,
+   "tokens_in": 1948,
+   "tokens_out": 6,
+   "seconds": 5.351,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 6756,
+ "tokens_out": 309,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 4,
+   "real_issues": 4,
+   "by_type": {
+    "V4": 4
+   },
+   "edits": 4,
+   "exec_errors": 0,
+   "tokens": 2949,
+   "sites": [
+    "[XXCS | DC-02 | 적용 여부]",
+    "[XXCS | DC-02 | 체크리스트 입증 방법]",
+    "[XXCS | DC-02 | 체크리스트 적용 여부]",
+    "[XXCS | DC-02 | 판정]"
+   ],
+   "issue_list": [
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 입증 방법]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 판정]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "issues": 4,
+   "real_issues": 4,
+   "by_type": {
+    "V5": 4
+   },
+   "edits": 8,
+   "exec_errors": 0,
+   "tokens": 5111,
+   "sites": [
+    "[XXCS | DC-02 | 적용 여부]",
+    "[XXCS | DC-02 | 체크리스트 입증 방법]",
+    "[XXCS | DC-02 | 체크리스트 적용 여부]",
+    "[XXCS | DC-02 | 판정]",
+    "[XXCS | UC-07 | 적용 여부]",
+    "[XXCS | UC-07 | 체크리스트 입증 방법]",
+    "[XXCS | UC-07 | 체크리스트 적용 여부]",
+    "[XXCS | UC-07 | 판정]"
+   ],
+   "issue_list": [
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 체크리스트 적용 여부]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 체크리스트 입증 방법]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 적용 여부]",
+     "detail": "후보 밖의 칸을 고침"
+    },
+    {
+     "type": "V5",
+     "site": "[XXCS | UC-07 | 판정]",
+     "detail": "후보 밖의 칸을 고침"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "issues": 4,
+   "real_issues": 4,
+   "by_type": {
+    "V4": 4
+   },
+   "edits": 4,
+   "exec_errors": 0,
+   "tokens": 7065,
+   "sites": [
+    "[XXCS | DC-02 | 적용 여부]",
+    "[XXCS | DC-02 | 체크리스트 입증 방법]",
+    "[XXCS | DC-02 | 체크리스트 적용 여부]",
+    "[XXCS | DC-02 | 판정]"
+   ],
+   "issue_list": [
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 체크리스트 입증 방법]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 적용 여부]",
+     "detail": "규칙 재계산 결과 적용인데 'N/A' (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    },
+    {
+     "type": "V4",
+     "site": "[XXCS | UC-07 | 판정]",
+     "detail": "적용 항목인데 '해당 없음'로 남아 있음 (근거: 첨부3-IA-01-예외, 첨부3-UC-07-예외)"
+    }
+   ]
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T2_21/input/MDDR.docx",
+  "data/sleepcoach_v0.3.1/cases/T2_21/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T2_21/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T2_21/round0/MDDR.docx",
+  "work/cascade_full/T2_21/round0/XXCS.docx",
+  "work/cascade_full/T2_21/round1/MDDR.docx",
+  "work/cascade_full/T2_21/round1/XXCS.docx",
+  "work/cascade_full/T2_21/round2/MDDR.docx",
+  "work/cascade_full/T2_21/round2/XXCS.docx",
+  "work/cascade_full/T2_21/final/MDDR.docx",
+  "work/cascade_full/T2_21/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 43.436,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T2_21/final",
+  "final_issues": {
+   "V4": 4
+  },
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "rule_link",
+    "sec": "",
+    "sites": [
+     "[XXCS | DC-02 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "칸 내용이 '해당 없음'으로 명시되어 있으며, 변경 요청과 관련된 내용이 포함되어 있지 않다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {
+   "flips": [
+    {
+     "sec": "DC-02",
+     "before": "N/A",
+     "after": "적용",
+     "rule": "R09"
+    }
+   ],
+   "notes": [],
+   "attr": "stores_pii"
+  }
+ },
+ "stop_reason": "max_rounds",
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 591,
+  "doc_chars": 13941,
+  "doc_tokens": 6970,
+  "n_candidates": 5,
+  "n_relevant": 4,
+  "n_retrieved": 10,
+  "context_tokens": 2798,
+  "llm_calls": 4,
+  "rounds": 3,
+  "tokens_in": 6756,
+  "tokens_out": 309,
+  "cost_usd": 0.0,
+  "seconds": 43.43
+ }
+}

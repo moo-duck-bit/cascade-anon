@@ -1,0 +1,881 @@
+{
+ "case_id": "T3_56",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 384,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 1,
+   "doc_chars": 10788
+  },
+  "retrieval": {
+   "calls": 2,
+   "chunks": 10
+  },
+  "locator": {
+   "context_chars": 13202,
+   "candidates": 36,
+   "units": 30,
+   "relevant": 10
+  },
+  "editor": {
+   "context_chars": 6832,
+   "exec_errors": 0,
+   "targets": 7,
+   "structural": 3,
+   "edits": 10
+  }
+ },
+ "llm_calls": 4,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 7008,
+   "tokens_out": 946,
+   "seconds": 95.969,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 2985,
+   "tokens_out": 268,
+   "seconds": 27.442,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1006,
+   "tokens_out": 198,
+   "seconds": 18.747,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 1213,
+   "tokens_out": 211,
+   "seconds": 19.039,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 12212,
+ "tokens_out": 1623,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 7,
+   "exec_errors": 0,
+   "tokens": 11207,
+   "sites": [
+    "[MDSR | Req. 19 | 기준#p1]",
+    "[MDSR | Req. 19 | 기준#p2]",
+    "[MDSR | Req. 19 | 목적]",
+    "[MDSR | Req. 19 | 번호]",
+    "[MDSR | Req. 19 | 설명]",
+    "[MDSR | Req. 19 | 제목]",
+    "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+   ],
+   "issue_list": [],
+   "part": 0
+  },
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 3,
+   "exec_errors": 0,
+   "tokens": 13835,
+   "sites": [
+    "[MDSR | Req. 14 | 기준#p1]",
+    "[MDSR | Req. 9 | 기준#p2]",
+    "[MDSR | Req. 9 | 설명]"
+   ],
+   "issue_list": [],
+   "part": 1
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T3_56/input/MDSR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T3_56/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T3_56/part0/round0/MDSR.docx",
+  "work/cascade_full/T3_56/part1/round0/MDSR.docx",
+  "work/cascade_full/T3_56/final/MDSR.docx"
+ ],
+ "violations": [],
+ "seconds": 161.959,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T3_56/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "parts": [
+  {
+   "kind": "T3_add",
+   "stop_reason": "no_issues",
+   "stages": {
+    "retrieval": {
+     "calls": 1,
+     "chunks": 10,
+     "retriever": "hybrid",
+     "k": 10,
+     "query": "회기 전 설문 앱은 CBT 회기 시작 전에 짧은 설문에 응답하도록 하여야 하며, 응답 값이 정해진 선택지와 형식에 맞는지 검증하여야 한다.",
+     "clause_ids": [
+      "첨부3-IA-07-세부요구사항",
+      "첨부3-SI-11-시험기준",
+      "첨부3-UC-02-시험기준",
+      "첨부3-p72-c1",
+      "첨부3-SI-09-세부요구사항",
+      "첨부3-SI-09-시험방법",
+      "첨부3-UC-02-시험방법",
+      "첨부3-p70-c1",
+      "첨부3-IA-08-시험기준",
+      "첨부3-IA-04-시험기준"
+     ]
+    },
+    "locator": {
+     "context_chars": 11496,
+     "candidates": 33,
+     "units": 27,
+     "relevant": 7,
+     "by_kind": {
+      "insert": 6,
+      "link": 1
+     }
+    },
+    "editor": {
+     "context_chars": 4784,
+     "exec_errors": 0,
+     "targets": 4,
+     "structural": 3,
+     "edits": 7
+    }
+   },
+   "judgments": [
+    {
+     "id": 0,
+     "kind": "link",
+     "sec": "IA-01",
+     "sites": [
+      "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 설문 기능은 사용자 식별 및 인증과 직접적인 관련이 없음"
+    },
+    {
+     "id": 1,
+     "kind": "link",
+     "sec": "IA-02",
+     "sites": [
+      "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 계정 관리와 직접적인 관련이 없음"
+    },
+    {
+     "id": 2,
+     "kind": "link",
+     "sec": "IA-03",
+     "sites": [
+      "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 식별정보 관리와 직접적인 관련이 없음"
+    },
+    {
+     "id": 3,
+     "kind": "link",
+     "sec": "IA-04",
+     "sites": [
+      "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 인증정보 관리와 직접적인 관련이 없음"
+    },
+    {
+     "id": 4,
+     "kind": "link",
+     "sec": "IA-05",
+     "sites": [
+      "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 비밀번호 강도 설정과 직접적인 관련이 없음"
+    },
+    {
+     "id": 5,
+     "kind": "link",
+     "sec": "IA-06",
+     "sites": [
+      "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 인증정보 피드백과 직접적인 관련이 없음"
+    },
+    {
+     "id": 6,
+     "kind": "link",
+     "sec": "IA-07",
+     "sites": [
+      "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 로그인 시도 제한과 직접적인 관련이 없음"
+    },
+    {
+     "id": 7,
+     "kind": "link",
+     "sec": "IA-08",
+     "sites": [
+      "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 시스템 사용 알림 메시지와 직접적인 관련이 없음"
+    },
+    {
+     "id": 8,
+     "kind": "link",
+     "sec": "UC-01",
+     "sites": [
+      "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 권한 부여와 직접적인 관련이 없음"
+    },
+    {
+     "id": 9,
+     "kind": "link",
+     "sec": "UC-03",
+     "sites": [
+      "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 세션 잠금과 직접적인 관련이 없음"
+    },
+    {
+     "id": 10,
+     "kind": "link",
+     "sec": "UC-04",
+     "sites": [
+      "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 감사기록 생성과 직접적인 관련이 없음"
+    },
+    {
+     "id": 11,
+     "kind": "link",
+     "sec": "UC-05",
+     "sites": [
+      "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 감사 처리 실패 대응과 직접적인 관련이 없음"
+    },
+    {
+     "id": 12,
+     "kind": "link",
+     "sec": "UC-06",
+     "sites": [
+      "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 타임스탬프와 직접적인 관련이 없음"
+    },
+    {
+     "id": 13,
+     "kind": "link",
+     "sec": "SI-01",
+     "sites": [
+      "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 통신 무결성과 직접적인 관련이 없음"
+    },
+    {
+     "id": 14,
+     "kind": "link",
+     "sec": "SI-02",
+     "sites": [
+      "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 악성코드 보호와 직접적인 관련이 없음"
+    },
+    {
+     "id": 15,
+     "kind": "link",
+     "sec": "SI-03",
+     "sites": [
+      "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 보안 기능 검증과 직접적인 관련이 없음"
+    },
+    {
+     "id": 16,
+     "kind": "link",
+     "sec": "SI-04",
+     "sites": [
+      "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 소프트웨어 무결성 점검과 직접적인 관련이 없음"
+    },
+    {
+     "id": 17,
+     "kind": "link",
+     "sec": "SI-05",
+     "sites": [
+      "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": true,
+     "reason": "설문 응답 값 검증은 입력값 검증 보안 항목과 직접적인 관련이 있음"
+    },
+    {
+     "id": 18,
+     "kind": "link",
+     "sec": "SI-06",
+     "sites": [
+      "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 오류 시 출력 상태와 직접적인 관련이 없음"
+    },
+    {
+     "id": 19,
+     "kind": "link",
+     "sec": "SI-07",
+     "sites": [
+      "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 오류 처리와 직접적인 관련이 없음"
+    },
+    {
+     "id": 20,
+     "kind": "link",
+     "sec": "DC-01",
+     "sites": [
+      "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 정보 기밀성과 직접적인 관련이 없음"
+    },
+    {
+     "id": 21,
+     "kind": "link",
+     "sec": "DC-03",
+     "sites": [
+      "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 암호화 사용과 직접적인 관련이 없음"
+    },
+    {
+     "id": 22,
+     "kind": "link",
+     "sec": "TRE-01",
+     "sites": [
+      "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 감사로그 접근 제한과 직접적인 관련이 없음"
+    },
+    {
+     "id": 23,
+     "kind": "link",
+     "sec": "RA-01",
+     "sites": [
+      "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 서비스 거부 방지와 직접적인 관련이 없음"
+    },
+    {
+     "id": 24,
+     "kind": "link",
+     "sec": "RA-02",
+     "sites": [
+      "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 백업과 직접적인 관련이 없음"
+    },
+    {
+     "id": 25,
+     "kind": "link",
+     "sec": "RA-03",
+     "sites": [
+      "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 복구 및 재구성과 직접적인 관련이 없음"
+    },
+    {
+     "id": 26,
+     "kind": "link",
+     "sec": "RA-04",
+     "sites": [
+      "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "설문 기능은 네트워크 구성 설정과 직접적인 관련이 없음"
+    }
+   ],
+   "anchors": {
+    "MDSR": "Req. 18"
+   },
+   "rule_info": {}
+  },
+  {
+   "kind": "T1",
+   "stop_reason": "no_issues",
+   "stages": {
+    "retrieval": {
+     "calls": 1,
+     "chunks": 0,
+     "retriever": "hybrid",
+     "k": 10,
+     "query": "",
+     "clause_ids": []
+    },
+    "locator": {
+     "context_chars": 1706,
+     "candidates": 3,
+     "units": 3,
+     "relevant": 3,
+     "by_kind": {
+      "value": 2,
+      "origin": 1
+     }
+    },
+    "editor": {
+     "context_chars": 2048,
+     "exec_errors": 0,
+     "targets": 3,
+     "structural": 0,
+     "edits": 3
+    }
+   },
+   "judgments": [
+    {
+     "id": 0,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 9 | 설명]"
+     ],
+     "relevant": true,
+     "reason": "칸 내용에 '기본 CBT 회기 알림 시각은 18:00'이라는 사실이 포함되어 있으므로 변경 요청에 영향을 받는다."
+    },
+    {
+     "id": 1,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 9 | 기준#p2]"
+     ],
+     "relevant": true,
+     "reason": "칸 내용에 '오후 6시'라는 표현이 사용되어 있으며, 이는 18:00과 동일한 시간을 의미하므로 변경 요청에 영향을 받는다."
+    },
+    {
+     "id": 2,
+     "kind": "origin",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 14 | 기준#p1]"
+     ],
+     "relevant": true,
+     "reason": "칸 내용에 'CBT 회기 알림의 기본 설정 시간이 18시'라는 사실이 포함되어 있으므로 변경 요청에 영향을 받는다."
+    }
+   ],
+   "anchors": {},
+   "rule_info": {}
+  }
+ ],
+ "merge": {
+  "conflicts": []
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "link",
+    "sec": "IA-01",
+    "sites": [
+     "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 설문 기능은 사용자 식별 및 인증과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 1,
+    "kind": "link",
+    "sec": "IA-02",
+    "sites": [
+     "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 계정 관리와 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 2,
+    "kind": "link",
+    "sec": "IA-03",
+    "sites": [
+     "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 식별정보 관리와 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 3,
+    "kind": "link",
+    "sec": "IA-04",
+    "sites": [
+     "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 인증정보 관리와 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 4,
+    "kind": "link",
+    "sec": "IA-05",
+    "sites": [
+     "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 비밀번호 강도 설정과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 5,
+    "kind": "link",
+    "sec": "IA-06",
+    "sites": [
+     "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 인증정보 피드백과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 6,
+    "kind": "link",
+    "sec": "IA-07",
+    "sites": [
+     "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 로그인 시도 제한과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 7,
+    "kind": "link",
+    "sec": "IA-08",
+    "sites": [
+     "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 시스템 사용 알림 메시지와 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 8,
+    "kind": "link",
+    "sec": "UC-01",
+    "sites": [
+     "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 권한 부여와 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 9,
+    "kind": "link",
+    "sec": "UC-03",
+    "sites": [
+     "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 세션 잠금과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 10,
+    "kind": "link",
+    "sec": "UC-04",
+    "sites": [
+     "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 감사기록 생성과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 11,
+    "kind": "link",
+    "sec": "UC-05",
+    "sites": [
+     "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 감사 처리 실패 대응과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 12,
+    "kind": "link",
+    "sec": "UC-06",
+    "sites": [
+     "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 타임스탬프와 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 13,
+    "kind": "link",
+    "sec": "SI-01",
+    "sites": [
+     "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 통신 무결성과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 14,
+    "kind": "link",
+    "sec": "SI-02",
+    "sites": [
+     "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 악성코드 보호와 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 15,
+    "kind": "link",
+    "sec": "SI-03",
+    "sites": [
+     "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 보안 기능 검증과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 16,
+    "kind": "link",
+    "sec": "SI-04",
+    "sites": [
+     "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 소프트웨어 무결성 점검과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 17,
+    "kind": "link",
+    "sec": "SI-05",
+    "sites": [
+     "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "설문 응답 값 검증은 입력값 검증 보안 항목과 직접적인 관련이 있음",
+    "part": 0
+   },
+   {
+    "id": 18,
+    "kind": "link",
+    "sec": "SI-06",
+    "sites": [
+     "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 오류 시 출력 상태와 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 19,
+    "kind": "link",
+    "sec": "SI-07",
+    "sites": [
+     "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 오류 처리와 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 20,
+    "kind": "link",
+    "sec": "DC-01",
+    "sites": [
+     "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 정보 기밀성과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 21,
+    "kind": "link",
+    "sec": "DC-03",
+    "sites": [
+     "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 암호화 사용과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 22,
+    "kind": "link",
+    "sec": "TRE-01",
+    "sites": [
+     "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 감사로그 접근 제한과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 23,
+    "kind": "link",
+    "sec": "RA-01",
+    "sites": [
+     "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 서비스 거부 방지와 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 24,
+    "kind": "link",
+    "sec": "RA-02",
+    "sites": [
+     "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 백업과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 25,
+    "kind": "link",
+    "sec": "RA-03",
+    "sites": [
+     "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 복구 및 재구성과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 26,
+    "kind": "link",
+    "sec": "RA-04",
+    "sites": [
+     "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "설문 기능은 네트워크 구성 설정과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 9 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "칸 내용에 '기본 CBT 회기 알림 시각은 18:00'이라는 사실이 포함되어 있으므로 변경 요청에 영향을 받는다.",
+    "part": 1
+   },
+   {
+    "id": 1,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 9 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "칸 내용에 '오후 6시'라는 표현이 사용되어 있으며, 이는 18:00과 동일한 시간을 의미하므로 변경 요청에 영향을 받는다.",
+    "part": 1
+   },
+   {
+    "id": 2,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 14 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "칸 내용에 'CBT 회기 알림의 기본 설정 시간이 18시'라는 사실이 포함되어 있으므로 변경 요청에 영향을 받는다.",
+    "part": 1
+   }
+  ],
+  "anchors": {
+   "MDSR": "Req. 18"
+  },
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 1,
+  "n_cells": 384,
+  "doc_chars": 10788,
+  "doc_tokens": 5394,
+  "n_candidates": 36,
+  "n_relevant": 10,
+  "n_retrieved": 10,
+  "context_tokens": 12212,
+  "llm_calls": 4,
+  "rounds": 2,
+  "tokens_in": 12212,
+  "tokens_out": 1623,
+  "cost_usd": 0.0,
+  "seconds": 161.96
+ }
+}

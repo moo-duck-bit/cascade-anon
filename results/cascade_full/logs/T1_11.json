@@ -1,0 +1,220 @@
+{
+ "case_id": "T1_11",
+ "config_hash": "31fb367887edac80",
+ "stages": {
+  "graph": {
+   "cells": 975,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 3,
+   "doc_chars": 24729
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 3055,
+   "candidates": 8,
+   "units": 8,
+   "relevant": 8,
+   "by_kind": {
+    "value": 1,
+    "origin": 2,
+    "same_id": 1,
+    "trace": 4
+   }
+  },
+  "editor": {
+   "context_chars": 4296,
+   "exec_errors": 0,
+   "targets": 8,
+   "structural": 0,
+   "edits": 8
+  }
+ },
+ "llm_calls": 2,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1868,
+   "tokens_out": 486,
+   "seconds": 47.618,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 2697,
+   "tokens_out": 727,
+   "seconds": 66.838,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 4565,
+ "tokens_out": 1213,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 8,
+   "exec_errors": 0,
+   "tokens": 5778,
+   "sites": [
+    "[MDDR | Req. 1 | 설계#p1]",
+    "[MDSR | 3.4 일반적 제한 | 본문#p3]",
+    "[MDSR | Req. 1 | 기준#p1]",
+    "[MDSR | Req. 1 | 설명]",
+    "[XXCS | IA-05 | 시험방법#p1]",
+    "[XXCS | IA-05 | 확인결과#p1]",
+    "[XXCS | IA-05 | 확인결과#p3]",
+    "[XXCS | SI-05 | 확인결과#p1]"
+   ],
+   "issue_list": []
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_11/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T1_11/input/MDDR.docx",
+  "data/sleepcoach_v0.3.1/cases/T1_11/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_11/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_11/round0/MDSR.docx",
+  "work/cascade_full/T1_11/round0/MDDR.docx",
+  "work/cascade_full/T1_11/round0/XXCS.docx",
+  "work/cascade_full/T1_11/final/MDSR.docx",
+  "work/cascade_full/T1_11/final/MDDR.docx",
+  "work/cascade_full/T1_11/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 118.207,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_11/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | 3.4 일반적 제한 | 본문#p3]"
+    ],
+    "relevant": true,
+    "reason": "비밀번호 최소 길이인 '8글자 이상'이 칸에 포함되어 있으며, 변경 요청과 동일한 사실을 다루고 있다."
+   },
+   {
+    "id": 1,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 1 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "변경 요청의 출발 요구사항 설명에 포함된 '8자 이상'의 비밀번호 길이가 그대로 반영되어 있으며, 변경 대상 사실을 포함한다."
+   },
+   {
+    "id": 2,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 1 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "비밀번호 최소 길이인 '8 자 이상'이 명시되어 있으며, 변경 요청과 동일한 사실을 다루고 있다."
+   },
+   {
+    "id": 3,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 1 | 설계#p1]"
+    ],
+    "relevant": true,
+    "reason": "변경 요청의 출발 요구사항과 동일한 내용인 '8자 이상'의 비밀번호 길이가 포함되어 있으며, 변경 대상 사실을 포함한다."
+   },
+   {
+    "id": 4,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-05 | 시험방법#p1]"
+    ],
+    "relevant": true,
+    "reason": "비밀번호 최소 길이인 '8 자 이상'을 시험 조건으로 명시하고 있으며, 변경 요청과 동일한 사실을 다루고 있다."
+   },
+   {
+    "id": 5,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-05 | 확인결과#p1]"
+    ],
+    "relevant": true,
+    "reason": "비밀번호 최소 길이인 '8글자 이상'을 확인 조건으로 명시하고 있으며, 변경 요청과 동일한 사실을 다루고 있다."
+   },
+   {
+    "id": 6,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-05 | 확인결과#p3]"
+    ],
+    "relevant": true,
+    "reason": "비밀번호 최소 길이인 '8자'를 확인 대상으로 명시하고 있으며, 변경 요청과 동일한 사실을 다루고 있다."
+   },
+   {
+    "id": 7,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | SI-05 | 확인결과#p1]"
+    ],
+    "relevant": true,
+    "reason": "비밀번호 최소 길이인 '8 자 이상'을 확인 조건으로 명시하고 있으며, 변경 요청과 동일한 사실을 다루고 있다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 3,
+  "n_cells": 975,
+  "doc_chars": 24729,
+  "doc_tokens": 12364,
+  "n_candidates": 8,
+  "n_relevant": 8,
+  "n_retrieved": 0,
+  "context_tokens": 4565,
+  "llm_calls": 2,
+  "rounds": 1,
+  "tokens_in": 4565,
+  "tokens_out": 1213,
+  "cost_usd": 0.0,
+  "seconds": 118.2
+ }
+}

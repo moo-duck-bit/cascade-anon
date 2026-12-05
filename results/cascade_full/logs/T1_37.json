@@ -1,0 +1,301 @@
+{
+ "case_id": "T1_37",
+ "config_hash": "31fb367887edac80",
+ "stages": {
+  "graph": {
+   "cells": 812,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 2,
+   "doc_chars": 19715
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 3403,
+   "candidates": 10,
+   "units": 10,
+   "relevant": 9,
+   "by_kind": {
+    "value": 2,
+    "origin": 2,
+    "trace": 5
+   }
+  },
+  "editor": {
+   "context_chars": 5035,
+   "exec_errors": 0,
+   "targets": 9,
+   "structural": 0,
+   "edits": 9
+  }
+ },
+ "llm_calls": 3,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 2092,
+   "tokens_out": 421,
+   "seconds": 40.198,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 3174,
+   "tokens_out": 725,
+   "seconds": 75.402,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 4179,
+   "tokens_out": 555,
+   "seconds": 55.692,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 9445,
+ "tokens_out": 1701,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 7,
+   "real_issues": 7,
+   "by_type": {
+    "V2": 5,
+    "V6": 2
+   },
+   "edits": 9,
+   "exec_errors": 0,
+   "tokens": 6412,
+   "sites": [
+    "[MDSR | 3.4 일반적 제한 | 본문#p5]",
+    "[MDSR | Req. 104 | 설명]",
+    "[MDSR | Req. 6 | 기준#p1]",
+    "[MDSR | Req. 6 | 설명]",
+    "[XXCS | TRE-01 | 확인결과#p2]",
+    "[XXCS | UC-04 | 시험방법#p2]",
+    "[XXCS | UC-04 | 확인결과#p2]",
+    "[XXCS | UC-05 | 시험방법#p1]",
+    "[XXCS | UC-05 | 확인결과#p1]"
+   ],
+   "issue_list": [
+    {
+     "type": "V2",
+     "site": "[MDSR | 3.4 일반적 제한 | 본문#p5]",
+     "detail": "관련 칸에 옛 값 180일이(가) 남아 있음"
+    },
+    {
+     "type": "V2",
+     "site": "[MDSR | Req. 6 | 설명]",
+     "detail": "관련 칸에 옛 값 180일이(가) 남아 있음"
+    },
+    {
+     "type": "V2",
+     "site": "[MDSR | Req. 6 | 기준#p1]",
+     "detail": "관련 칸에 옛 값 180일이(가) 남아 있음"
+    },
+    {
+     "type": "V2",
+     "site": "[XXCS | UC-04 | 시험방법#p2]",
+     "detail": "관련 칸에 옛 값 180일이(가) 남아 있음"
+    },
+    {
+     "type": "V2",
+     "site": "[XXCS | UC-04 | 확인결과#p2]",
+     "detail": "관련 칸에 옛 값 180일이(가) 남아 있음"
+    },
+    {
+     "type": "V6",
+     "site": "[MDSR | Req. 104 | 설명]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 365일이(가) 없음"
+    },
+    {
+     "type": "V6",
+     "site": "[XXCS | UC-05 | 시험방법#p1]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 365일이(가) 없음"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "issues": 7,
+   "real_issues": 7,
+   "by_type": {
+    "V2": 5,
+    "V6": 2
+   },
+   "edits": 9,
+   "tokens": 11146,
+   "unchanged": true
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_37/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T1_37/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_37/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_37/round0/MDSR.docx",
+  "work/cascade_full/T1_37/round0/XXCS.docx",
+  "work/cascade_full/T1_37/final/MDSR.docx",
+  "work/cascade_full/T1_37/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 172.613,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_37/final",
+  "final_issues": {
+   "V2": 5,
+   "V6": 2
+  },
+  "structural_deficit": 0,
+  "consistency_regression": 2
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | 3.4 일반적 제한 | 본문#p5]"
+    ],
+    "relevant": true,
+    "reason": "감사로그 보관 기간 180일이 칸에 포함되어 있으므로 변경이 필요하다."
+   },
+   {
+    "id": 1,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 6 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "감사로그 보관 기간 180일이 칸에 포함되어 있으므로 변경이 필요하다."
+   },
+   {
+    "id": 2,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 6 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "감사로그 보관 기간 180일이 칸에 포함되어 있으므로 변경이 필요하다."
+   },
+   {
+    "id": 3,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-04 | 시험방법#p2]"
+    ],
+    "relevant": true,
+    "reason": "감사로그 보관 기간 180일이 시험 조건으로 포함되어 있으므로 변경이 필요하다."
+   },
+   {
+    "id": 4,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-04 | 확인결과#p2]"
+    ],
+    "relevant": true,
+    "reason": "감사로그 보관 기간 180일이 확인 결과로 포함되어 있으므로 변경이 필요하다."
+   },
+   {
+    "id": 5,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-05 | 확인결과#p1]"
+    ],
+    "relevant": true,
+    "reason": "감사로그 보관 기간 180일이 시험 조건으로 포함되어 있으므로 변경이 필요하다."
+   },
+   {
+    "id": 6,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | TRE-01 | 확인결과#p2]"
+    ],
+    "relevant": true,
+    "reason": "감사로그 보관 기간 180일이 확인 결과로 포함되어 있으므로 변경이 필요하다."
+   },
+   {
+    "id": 7,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 104 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "6개월은 180일과 동일한 표현이므로 변경이 필요하다."
+   },
+   {
+    "id": 8,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-05 | 시험방법#p1]"
+    ],
+    "relevant": true,
+    "reason": "6개월은 180일과 동일한 표현이므로 변경이 필요하다."
+   },
+   {
+    "id": 9,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | TRE-01 | 확인결과#p3]"
+    ],
+    "relevant": false,
+    "reason": "6개월은 180일과 동일하지만 감사로그가 아닌 의료진 접속 기록에 해당하므로 무관하다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_change",
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 812,
+  "doc_chars": 19715,
+  "doc_tokens": 9857,
+  "n_candidates": 10,
+  "n_relevant": 9,
+  "n_retrieved": 0,
+  "context_tokens": 5266,
+  "llm_calls": 3,
+  "rounds": 2,
+  "tokens_in": 9445,
+  "tokens_out": 1701,
+  "cost_usd": 0.0,
+  "seconds": 172.61
+ }
+}

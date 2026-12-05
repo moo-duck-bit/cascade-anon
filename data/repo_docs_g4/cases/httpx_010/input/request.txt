@@ -1,0 +1,1 @@
+README.md 'Installation'의 값을 3.6에서 3.7(으)로 변경한다.

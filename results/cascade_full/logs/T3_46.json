@@ -1,0 +1,424 @@
+{
+ "case_id": "T3_46",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 547,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 2,
+   "doc_chars": 15802
+  },
+  "retrieval": {
+   "calls": 1,
+   "chunks": 10,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "복용 기록 사용자는 복용한 수면 관련 약과 복용 시각을 기록할 수 있어야 하며, 복용 기록은 기기 내부에 암호화된 형태로 저장되어야 한다.",
+   "clause_ids": [
+    "첨부3-RA-04-세부요구사항",
+    "첨부3-UC-04-세부요구사항",
+    "첨부3-p69-c1",
+    "첨부3-p70-c1",
+    "첨부3-RA-03-시험기준",
+    "첨부3-p11-c1",
+    "첨부3-DC-01-세부요구사항",
+    "첨부3-IA-04-세부요구사항",
+    "첨부4-p9-c4",
+    "첨부3-DC-01-시험방법"
+   ]
+  },
+  "locator": {
+   "context_chars": 11723,
+   "candidates": 37,
+   "units": 27,
+   "relevant": 13,
+   "by_kind": {
+    "insert": 10,
+    "link": 3
+   }
+  },
+  "editor": {
+   "context_chars": 5520,
+   "exec_errors": 0,
+   "targets": 7,
+   "structural": 6,
+   "edits": 13
+  }
+ },
+ "llm_calls": 2,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 7175,
+   "tokens_out": 1064,
+   "seconds": 111.685,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 3432,
+   "tokens_out": 487,
+   "seconds": 51.053,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 10607,
+ "tokens_out": 1551,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 13,
+   "exec_errors": 0,
+   "tokens": 12158,
+   "sites": [
+    "[MDDR | Req. 19 | 번호]",
+    "[MDDR | Req. 19 | 설계#p1]",
+    "[MDDR | Req. 19 | 설계#p2]",
+    "[MDDR | Req. 19 | 설계#p3]",
+    "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | Req. 19 | 기준#p1]",
+    "[MDSR | Req. 19 | 기준#p2]",
+    "[MDSR | Req. 19 | 목적]",
+    "[MDSR | Req. 19 | 번호]",
+    "[MDSR | Req. 19 | 설명]",
+    "[MDSR | Req. 19 | 제목]",
+    "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]"
+   ],
+   "issue_list": []
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T3_46/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T3_46/input/MDDR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T3_46/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T3_46/round0/MDSR.docx",
+  "work/cascade_full/T3_46/round0/MDDR.docx",
+  "work/cascade_full/T3_46/final/MDSR.docx",
+  "work/cascade_full/T3_46/final/MDDR.docx"
+ ],
+ "violations": [],
+ "seconds": 163.425,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T3_46/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "link",
+    "sec": "IA-01",
+    "sites": [
+     "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "사용자 식별 및 인증은 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 1,
+    "kind": "link",
+    "sec": "IA-02",
+    "sites": [
+     "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "계정 관리는 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 2,
+    "kind": "link",
+    "sec": "IA-03",
+    "sites": [
+     "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "식별정보 관리는 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 3,
+    "kind": "link",
+    "sec": "IA-04",
+    "sites": [
+     "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "인증정보 관리는 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 4,
+    "kind": "link",
+    "sec": "IA-05",
+    "sites": [
+     "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "비밀번호 강도 설정은 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 5,
+    "kind": "link",
+    "sec": "IA-06",
+    "sites": [
+     "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "인증정보에 대한 피드백은 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 6,
+    "kind": "link",
+    "sec": "IA-07",
+    "sites": [
+     "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "연속적인 로그인 시도 실패 시 로그인 제한은 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 7,
+    "kind": "link",
+    "sec": "IA-08",
+    "sites": [
+     "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "시스템 사용 알림 메시지는 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 8,
+    "kind": "link",
+    "sec": "UC-01",
+    "sites": [
+     "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "권한 부여는 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 9,
+    "kind": "link",
+    "sec": "UC-03",
+    "sites": [
+     "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "세션 잠금은 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 10,
+    "kind": "link",
+    "sec": "UC-04",
+    "sites": [
+     "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "복용 기록은 감사기록 생성 대상이 될 수 있으며, 저장 시 이벤트로 포함될 수 있음"
+   },
+   {
+    "id": 11,
+    "kind": "link",
+    "sec": "UC-05",
+    "sites": [
+     "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "감사 처리 실패 대응은 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 12,
+    "kind": "link",
+    "sec": "UC-06",
+    "sites": [
+     "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "타임스탬프는 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 13,
+    "kind": "link",
+    "sec": "SI-01",
+    "sites": [
+     "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "통신 무결성은 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 14,
+    "kind": "link",
+    "sec": "SI-02",
+    "sites": [
+     "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "악성코드로부터 보호는 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 15,
+    "kind": "link",
+    "sec": "SI-03",
+    "sites": [
+     "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "보안 기능 검증은 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 16,
+    "kind": "link",
+    "sec": "SI-04",
+    "sites": [
+     "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "무결성 점검은 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 17,
+    "kind": "link",
+    "sec": "SI-05",
+    "sites": [
+     "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "입력값 검증은 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 18,
+    "kind": "link",
+    "sec": "SI-06",
+    "sites": [
+     "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "오류 시 사전 결정된 상태로 출력은 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 19,
+    "kind": "link",
+    "sec": "SI-07",
+    "sites": [
+     "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "오류 처리는 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 20,
+    "kind": "link",
+    "sec": "DC-01",
+    "sites": [
+     "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "복용 기록은 기기 내부에 암호화되어 저장되므로 정보 기밀성 보장 항목과 직접 관련됨"
+   },
+   {
+    "id": 21,
+    "kind": "link",
+    "sec": "DC-03",
+    "sites": [
+     "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "복용 기록 저장 시 암호화가 요구되므로 안전한 암호화 사용 항목과 직접 관련됨"
+   },
+   {
+    "id": 22,
+    "kind": "link",
+    "sec": "TRE-01",
+    "sites": [
+     "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "감사로그 접근 제한은 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 23,
+    "kind": "link",
+    "sec": "RA-01",
+    "sites": [
+     "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "서비스 거부 방지는 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 24,
+    "kind": "link",
+    "sec": "RA-02",
+    "sites": [
+     "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "의료기기 백업은 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 25,
+    "kind": "link",
+    "sec": "RA-03",
+    "sites": [
+     "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "의료기기 복구 및 재구성은 복용 기록 기능과 직접 관련되지 않음"
+   },
+   {
+    "id": 26,
+    "kind": "link",
+    "sec": "RA-04",
+    "sites": [
+     "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "네트워크 및 보안 구성 설정은 복용 기록 기능과 직접 관련되지 않음"
+   }
+  ],
+  "anchors": {
+   "MDSR": "Req. 18",
+   "MDDR": "Req. 18"
+  },
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 547,
+  "doc_chars": 15802,
+  "doc_tokens": 7901,
+  "n_candidates": 37,
+  "n_relevant": 13,
+  "n_retrieved": 10,
+  "context_tokens": 10607,
+  "llm_calls": 2,
+  "rounds": 1,
+  "tokens_in": 10607,
+  "tokens_out": 1551,
+  "cost_usd": 0.0,
+  "seconds": 163.42
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "case_id": "flask_004",
+ "old": "py.test",
+ "new": "pytest",
+ "origin": {
+  "file": "CONTRIBUTING.rst",
+  "line": 41
+ },
+ "changed": [
+  {
+   "file": "CONTRIBUTING.rst",
+   "line": 41
+  },
+  {
+   "file": "CONTRIBUTING.rst",
+   "line": 57
+  },
+  {
+   "file": "CONTRIBUTING.rst",
+   "line": 59
+  },
+  {
+   "file": "CONTRIBUTING.rst",
+   "line": 82
+  },
+  {
+   "file": "CONTRIBUTING.rst",
+   "line": 86
+  },
+  {
+   "file": "docs/tutorial/testing.rst",
+   "line": 49
+  }
+ ],
+ "traps": []
+}

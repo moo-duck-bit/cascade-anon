@@ -1,0 +1,1 @@
+docs/user/advanced.rst 'Streaming Uploads'의 값을 https://docs.python.org/2/tutorial/inputoutput.html에서 https://docs.python.org/3/tutorial/inputoutput.html(으)로 변경한다.

@@ -1,0 +1,101 @@
+{
+ "case_id": "flask_003",
+ "old": "1.0",
+ "new": "0.11",
+ "origin": {
+  "file": "docs/cli.rst",
+  "line": 6
+ },
+ "changed": [
+  {
+   "file": "docs/cli.rst",
+   "line": 6
+  },
+  {
+   "file": "docs/config.rst",
+   "line": 244
+  },
+  {
+   "file": "docs/errorhandling.rst",
+   "line": 66
+  }
+ ],
+ "traps": [
+  {
+   "file": "docs/cli.rst",
+   "line": 10
+  },
+  {
+   "file": "docs/errorhandling.rst",
+   "line": 134
+  },
+  {
+   "file": "docs/api.rst",
+   "line": 292
+  },
+  {
+   "file": "docs/extensiondev.rst",
+   "line": 88
+  },
+  {
+   "file": "docs/extensiondev.rst",
+   "line": 411
+  },
+  {
+   "file": "docs/extensiondev.rst",
+   "line": 412
+  },
+  {
+   "file": "docs/htmlfaq.rst",
+   "line": 52
+  },
+  {
+   "file": "docs/htmlfaq.rst",
+   "line": 72
+  },
+  {
+   "file": "docs/htmlfaq.rst",
+   "line": 108
+  },
+  {
+   "file": "docs/patterns/distribute.rst",
+   "line": 60
+  },
+  {
+   "file": "docs/patterns/distribute.rst",
+   "line": 122
+  },
+  {
+   "file": "docs/patterns/fabric.rst",
+   "line": 15
+  },
+  {
+   "file": "docs/quickstart.rst",
+   "line": 90
+  },
+  {
+   "file": "docs/server.rst",
+   "line": 8
+  },
+  {
+   "file": "docs/server.rst",
+   "line": 43
+  },
+  {
+   "file": "docs/shell.rst",
+   "line": 32
+  },
+  {
+   "file": "docs/upgrading.rst",
+   "line": 24
+  },
+  {
+   "file": "docs/upgrading.rst",
+   "line": 30
+  },
+  {
+   "file": "docs/upgrading.rst",
+   "line": 209
+  }
+ ]
+}

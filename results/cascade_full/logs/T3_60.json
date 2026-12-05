@@ -1,0 +1,1159 @@
+{
+ "case_id": "T3_60",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 547,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 2,
+   "doc_chars": 15802
+  },
+  "retrieval": {
+   "calls": 2,
+   "chunks": 10
+  },
+  "locator": {
+   "context_chars": 15239,
+   "candidates": 48,
+   "units": 38,
+   "relevant": 19
+  },
+  "editor": {
+   "context_chars": 8976,
+   "exec_errors": 0,
+   "targets": 15,
+   "structural": 4,
+   "edits": 19
+  }
+ },
+ "llm_calls": 6,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 7292,
+   "tokens_out": 1376,
+   "seconds": 129.044,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 3549,
+   "tokens_out": 499,
+   "seconds": 39.866,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 2011,
+   "tokens_out": 620,
+   "seconds": 48.941,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 2093,
+   "tokens_out": 580,
+   "seconds": 43.123,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 3060,
+   "tokens_out": 529,
+   "seconds": 41.134,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r2",
+   "calls": 1,
+   "tokens_in": 2985,
+   "tokens_out": 6,
+   "seconds": 0.963,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 20990,
+ "tokens_out": 3610,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 11,
+   "exec_errors": 0,
+   "tokens": 12716,
+   "sites": [
+    "[MDDR | Req. 109 | 번호]",
+    "[MDDR | Req. 109 | 설계#p1]",
+    "[MDDR | Req. 109 | 설계#p2]",
+    "[MDDR | Req. 109 | 설계#p3]",
+    "[MDSR | Req. 109 | 기준#p1]",
+    "[MDSR | Req. 109 | 기준#p2]",
+    "[MDSR | Req. 109 | 목적]",
+    "[MDSR | Req. 109 | 번호]",
+    "[MDSR | Req. 109 | 설명]",
+    "[MDSR | Req. 109 | 제목]",
+    "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+   ],
+   "issue_list": [],
+   "part": 0
+  },
+  {
+   "round": 0,
+   "issues": 4,
+   "real_issues": 4,
+   "by_type": {
+    "V6": 2,
+    "V6b": 2
+   },
+   "edits": 8,
+   "exec_errors": 0,
+   "tokens": 18020,
+   "sites": [
+    "[MDDR | Req. 105 | 설계#p1]",
+    "[MDDR | Req. 105 | 설계#p2]",
+    "[MDDR | Req. 7 | 설계#p1]",
+    "[MDSR | 3.4 일반적 제한 | 본문#p7]",
+    "[MDSR | Req. 105 | 기준#p1]",
+    "[MDSR | Req. 105 | 설명]",
+    "[MDSR | Req. 7 | 기준#p1]",
+    "[MDSR | Req. 7 | 설명]"
+   ],
+   "issue_list": [
+    {
+     "type": "V6",
+     "site": "[MDSR | Req. 105 | 설명]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 12시간이(가) 없음"
+    },
+    {
+     "type": "V6",
+     "site": "[MDDR | Req. 7 | 설계#p1]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 12시간이(가) 없음"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 8 | 설명]",
+     "detail": "옛 값 24시간과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 8 | 기준#p1]",
+     "detail": "옛 값 24시간과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    }
+   ],
+   "part": 1
+  },
+  {
+   "round": 1,
+   "issues": 2,
+   "real_issues": 2,
+   "by_type": {
+    "V6b": 2
+   },
+   "edits": 8,
+   "exec_errors": 0,
+   "tokens": 21609,
+   "sites": [
+    "[MDDR | Req. 105 | 설계#p1]",
+    "[MDDR | Req. 105 | 설계#p2]",
+    "[MDDR | Req. 7 | 설계#p1]",
+    "[MDSR | 3.4 일반적 제한 | 본문#p7]",
+    "[MDSR | Req. 105 | 기준#p1]",
+    "[MDSR | Req. 105 | 설명]",
+    "[MDSR | Req. 7 | 기준#p1]",
+    "[MDSR | Req. 7 | 설명]"
+   ],
+   "issue_list": [
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 8 | 설명]",
+     "detail": "옛 값 24시간과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 8 | 기준#p1]",
+     "detail": "옛 값 24시간과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    }
+   ],
+   "part": 1
+  },
+  {
+   "round": 2,
+   "issues": 2,
+   "real_issues": 2,
+   "by_type": {
+    "V6b": 2
+   },
+   "edits": 8,
+   "tokens": 24600,
+   "unchanged": true,
+   "part": 1
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T3_60/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T3_60/input/MDDR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T3_60/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T3_60/part0/round0/MDSR.docx",
+  "work/cascade_full/T3_60/part0/round0/MDDR.docx",
+  "work/cascade_full/T3_60/part1/round0/MDSR.docx",
+  "work/cascade_full/T3_60/part1/round0/MDDR.docx",
+  "work/cascade_full/T3_60/part1/round1/MDSR.docx",
+  "work/cascade_full/T3_60/part1/round1/MDDR.docx",
+  "work/cascade_full/T3_60/final/MDSR.docx",
+  "work/cascade_full/T3_60/final/MDDR.docx"
+ ],
+ "violations": [],
+ "seconds": 304.146,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T3_60/final",
+  "final_issues": {
+   "V6b": 2
+  },
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "parts": [
+  {
+   "kind": "T3_add",
+   "stop_reason": "no_issues",
+   "stages": {
+    "retrieval": {
+     "calls": 1,
+     "chunks": 10,
+     "retriever": "hybrid",
+     "k": 10,
+     "query": "알림 음량 설정 서버는 사용자가 정한 알림 음량 설정을 저장하여 여러 기기에서 같은 설정을 쓰도록 하여야 하며, 저장 전에 설정값의 허용 범위를 검증하여야 한다.",
+     "clause_ids": [
+      "첨부3-IA-08-시험기준",
+      "첨부5-p25-c4",
+      "첨부3-IA-08-시험방법",
+      "첨부5-p26-c2",
+      "첨부3-IA-08-세부요구사항",
+      "첨부3-p70-c1",
+      "첨부4-p13-c1",
+      "첨부3-SI-05-시험방법",
+      "첨부3-IA-07-세부요구사항",
+      "첨부3-SI-05-세부요구사항"
+     ]
+    },
+    "locator": {
+     "context_chars": 11861,
+     "candidates": 37,
+     "units": 27,
+     "relevant": 11,
+     "by_kind": {
+      "insert": 10,
+      "link": 1
+     }
+    },
+    "editor": {
+     "context_chars": 5596,
+     "exec_errors": 0,
+     "targets": 7,
+     "structural": 4,
+     "edits": 11
+    }
+   },
+   "judgments": [
+    {
+     "id": 0,
+     "kind": "link",
+     "sec": "IA-01",
+     "sites": [
+      "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 사용자 식별 및 인증과 직접적인 관련이 없으며, 저장 및 검증 기능에 초점이 맞춰져 있다."
+    },
+    {
+     "id": 1,
+     "kind": "link",
+     "sec": "IA-02",
+     "sites": [
+      "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 계정 관리와는 관련이 없으며, 알림 음량 설정은 계정 기반의 설정이 아닌 사용자 설정이다."
+    },
+    {
+     "id": 2,
+     "kind": "link",
+     "sec": "IA-03",
+     "sites": [
+      "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 식별정보 관리와는 관련이 없으며, 알림 음량은 사용자 설정 값이다."
+    },
+    {
+     "id": 3,
+     "kind": "link",
+     "sec": "IA-04",
+     "sites": [
+      "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 인증정보 관리와는 관련이 없으며, 알림 음량은 인증 과정과 무관하다."
+    },
+    {
+     "id": 4,
+     "kind": "link",
+     "sec": "IA-05",
+     "sites": [
+      "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 비밀번호 강도 설정과는 관련이 없으며, 알림 음량은 비밀번호와 무관하다."
+    },
+    {
+     "id": 5,
+     "kind": "link",
+     "sec": "IA-06",
+     "sites": [
+      "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 인증정보 피드백과는 관련이 없으며, 알림 음량은 인증 과정의 피드백이 아니다."
+    },
+    {
+     "id": 6,
+     "kind": "link",
+     "sec": "IA-07",
+     "sites": [
+      "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 로그인 제한과는 관련이 없으며, 알림 음량은 로그인 시도와 무관하다."
+    },
+    {
+     "id": 7,
+     "kind": "link",
+     "sec": "IA-08",
+     "sites": [
+      "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 시스템 사용 알림 메시지와는 관련이 없으며, 알림 음량은 시스템 메시지와는 다른 범주이다."
+    },
+    {
+     "id": 8,
+     "kind": "link",
+     "sec": "UC-01",
+     "sites": [
+      "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 권한 부여와는 직접적인 관련이 없으며, 알림 음량은 권한 설정이 아닌 사용자 설정이다."
+    },
+    {
+     "id": 9,
+     "kind": "link",
+     "sec": "UC-03",
+     "sites": [
+      "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 세션 잠금과는 관련이 없으며, 알림 음량은 세션 관리와 무관하다."
+    },
+    {
+     "id": 10,
+     "kind": "link",
+     "sec": "UC-04",
+     "sites": [
+      "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 감사기록 생성과는 관련이 없으며, 알림 음량은 감사와 무관하다."
+    },
+    {
+     "id": 11,
+     "kind": "link",
+     "sec": "UC-05",
+     "sites": [
+      "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 감사 처리 실패 대응과는 관련이 없으며, 알림 음량은 감사와 무관하다."
+    },
+    {
+     "id": 12,
+     "kind": "link",
+     "sec": "UC-06",
+     "sites": [
+      "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 타임스탬프와는 관련이 없으며, 알림 음량은 시간 기반 설정이 아니다."
+    },
+    {
+     "id": 13,
+     "kind": "link",
+     "sec": "SI-01",
+     "sites": [
+      "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 통신 무결성과는 관련이 없으며, 알림 음량은 통신 기능과 무관하다."
+    },
+    {
+     "id": 14,
+     "kind": "link",
+     "sec": "SI-02",
+     "sites": [
+      "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 악성코드 보호와는 관련이 없으며, 알림 음량은 보안 위협과 무관하다."
+    },
+    {
+     "id": 15,
+     "kind": "link",
+     "sec": "SI-03",
+     "sites": [
+      "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 보안 기능 검증과는 관련이 없으며, 알림 음량은 보안 기능이 아니다."
+    },
+    {
+     "id": 16,
+     "kind": "link",
+     "sec": "SI-04",
+     "sites": [
+      "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 무결성 점검과는 관련이 없으며, 알림 음량은 데이터 무결성과 무관하다."
+    },
+    {
+     "id": 17,
+     "kind": "link",
+     "sec": "SI-05",
+     "sites": [
+      "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": true,
+     "reason": "새로운 요구사항은 입력값 검증을 포함하며, 저장 전에 허용 범위를 검증해야 하므로 해당 보안 항목과 직접 관련된다."
+    },
+    {
+     "id": 18,
+     "kind": "link",
+     "sec": "SI-06",
+     "sites": [
+      "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 오류 시 출력 상태와는 관련이 없으며, 알림 음량은 오류 처리와 무관하다."
+    },
+    {
+     "id": 19,
+     "kind": "link",
+     "sec": "SI-07",
+     "sites": [
+      "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 오류 처리와는 관련이 없으며, 알림 음량은 오류 상황과 무관하다."
+    },
+    {
+     "id": 20,
+     "kind": "link",
+     "sec": "DC-01",
+     "sites": [
+      "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 정보 기밀성과는 관련이 없으며, 알림 음량은 기밀 정보가 아니다."
+    },
+    {
+     "id": 21,
+     "kind": "link",
+     "sec": "DC-03",
+     "sites": [
+      "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 암호화 사용과는 관련이 없으며, 알림 음량은 암호화 대상이 아니다."
+    },
+    {
+     "id": 22,
+     "kind": "link",
+     "sec": "TRE-01",
+     "sites": [
+      "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 감사로그 접근 제한과는 관련이 없으며, 알림 음량은 감사와 무관하다."
+    },
+    {
+     "id": 23,
+     "kind": "link",
+     "sec": "RA-01",
+     "sites": [
+      "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 서비스 거부 방지와는 관련이 없으며, 알림 음량은 네트워크 부하와 무관하다."
+    },
+    {
+     "id": 24,
+     "kind": "link",
+     "sec": "RA-02",
+     "sites": [
+      "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 백업과는 관련이 없으며, 알림 음량은 데이터 백업 대상이 아니다."
+    },
+    {
+     "id": 25,
+     "kind": "link",
+     "sec": "RA-03",
+     "sites": [
+      "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 복구 및 재구성과는 관련이 없으며, 알림 음량은 시스템 복구와 무관하다."
+    },
+    {
+     "id": 26,
+     "kind": "link",
+     "sec": "RA-04",
+     "sites": [
+      "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새로운 요구사항은 네트워크 구성 설정과는 관련이 없으며, 알림 음량은 네트워크 설정과 무관하다."
+    }
+   ],
+   "anchors": {
+    "MDSR": "Req. 108",
+    "MDDR": "Req. 108"
+   },
+   "rule_info": {}
+  },
+  {
+   "kind": "T1",
+   "stop_reason": "no_change",
+   "stages": {
+    "retrieval": {
+     "calls": 1,
+     "chunks": 0,
+     "retriever": "hybrid",
+     "k": 10,
+     "query": "",
+     "clause_ids": []
+    },
+    "locator": {
+     "context_chars": 3378,
+     "candidates": 11,
+     "units": 11,
+     "relevant": 8,
+     "by_kind": {
+      "value": 4,
+      "origin": 2,
+      "same_id": 2
+     }
+    },
+    "editor": {
+     "context_chars": 3380,
+     "exec_errors": 0,
+     "targets": 8,
+     "structural": 0,
+     "edits": 8
+    }
+   },
+   "judgments": [
+    {
+     "id": 0,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDSR | 3.4 일반적 제한 | 본문#p7]"
+     ],
+     "relevant": true,
+     "reason": "백업 주기 24시간이 포함되어 있으며, 변경 요청과 동일한 사실을 다루므로 영향을 받는다."
+    },
+    {
+     "id": 1,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 7 | 설명]"
+     ],
+     "relevant": true,
+     "reason": "백업 주기 24시간이 명시되어 있으며, 변경 요청과 동일한 사실을 다루므로 영향을 받는다."
+    },
+    {
+     "id": 2,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 7 | 기준#p1]"
+     ],
+     "relevant": true,
+     "reason": "백업 주기 24시간이 포함되어 있으며, 변경 요청과 동일한 사실을 다루므로 영향을 받는다."
+    },
+    {
+     "id": 3,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 8 | 설명]"
+     ],
+     "relevant": false,
+     "reason": "24시간은 수면일기 기록과 관련된 것으로, 백업 주기와는 다른 사실을 다루므로 영향을 받지 않는다."
+    },
+    {
+     "id": 4,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 8 | 기준#p1]"
+     ],
+     "relevant": false,
+     "reason": "24시간은 수면일기 완료 기준과 관련된 것으로, 백업 주기와는 다른 사실을 다루므로 영향을 받지 않는다."
+    },
+    {
+     "id": 5,
+     "kind": "origin",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 105 | 기준#p1]"
+     ],
+     "relevant": true,
+     "reason": "백업 주기 24시간이 포함되어 있으며, 변경 요청과 동일한 사실을 다루므로 영향을 받는다."
+    },
+    {
+     "id": 6,
+     "kind": "same_id",
+     "sec": "",
+     "sites": [
+      "[MDDR | Req. 105 | 설계#p1]"
+     ],
+     "relevant": true,
+     "reason": "백업 주기 24시간이 포함되어 있으며, 변경 요청과 동일한 사실을 다루므로 영향을 받는다."
+    },
+    {
+     "id": 7,
+     "kind": "same_id",
+     "sec": "",
+     "sites": [
+      "[MDDR | Req. 105 | 설계#p2]"
+     ],
+     "relevant": true,
+     "reason": "백업 주기 24시간이 포함되어 있으며, 변경 요청과 동일한 사실을 다루므로 영향을 받는다."
+    },
+    {
+     "id": 8,
+     "kind": "origin",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 105 | 설명]"
+     ],
+     "relevant": true,
+     "reason": "백업 주기 24시간(매일)이 포함되어 있으며, 변경 요청과 동일한 사실을 다루므로 영향을 받는다."
+    },
+    {
+     "id": 9,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDDR | Req. 7 | 설계#p1]"
+     ],
+     "relevant": true,
+     "reason": "백업 주기 24시간(매일)이 포함되어 있으며, 변경 요청과 동일한 사실을 다루므로 영향을 받는다."
+    },
+    {
+     "id": 10,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDDR | Req. 8 | 설계#p1]"
+     ],
+     "relevant": false,
+     "reason": "24시간은 수면일기 입력 기한과 관련된 것으로, 백업 주기와는 다른 사실을 다루므로 영향을 받지 않는다."
+    }
+   ],
+   "anchors": {},
+   "rule_info": {}
+  }
+ ],
+ "merge": {
+  "conflicts": []
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "link",
+    "sec": "IA-01",
+    "sites": [
+     "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 사용자 식별 및 인증과 직접적인 관련이 없으며, 저장 및 검증 기능에 초점이 맞춰져 있다.",
+    "part": 0
+   },
+   {
+    "id": 1,
+    "kind": "link",
+    "sec": "IA-02",
+    "sites": [
+     "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 계정 관리와는 관련이 없으며, 알림 음량 설정은 계정 기반의 설정이 아닌 사용자 설정이다.",
+    "part": 0
+   },
+   {
+    "id": 2,
+    "kind": "link",
+    "sec": "IA-03",
+    "sites": [
+     "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 식별정보 관리와는 관련이 없으며, 알림 음량은 사용자 설정 값이다.",
+    "part": 0
+   },
+   {
+    "id": 3,
+    "kind": "link",
+    "sec": "IA-04",
+    "sites": [
+     "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 인증정보 관리와는 관련이 없으며, 알림 음량은 인증 과정과 무관하다.",
+    "part": 0
+   },
+   {
+    "id": 4,
+    "kind": "link",
+    "sec": "IA-05",
+    "sites": [
+     "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 비밀번호 강도 설정과는 관련이 없으며, 알림 음량은 비밀번호와 무관하다.",
+    "part": 0
+   },
+   {
+    "id": 5,
+    "kind": "link",
+    "sec": "IA-06",
+    "sites": [
+     "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 인증정보 피드백과는 관련이 없으며, 알림 음량은 인증 과정의 피드백이 아니다.",
+    "part": 0
+   },
+   {
+    "id": 6,
+    "kind": "link",
+    "sec": "IA-07",
+    "sites": [
+     "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 로그인 제한과는 관련이 없으며, 알림 음량은 로그인 시도와 무관하다.",
+    "part": 0
+   },
+   {
+    "id": 7,
+    "kind": "link",
+    "sec": "IA-08",
+    "sites": [
+     "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 시스템 사용 알림 메시지와는 관련이 없으며, 알림 음량은 시스템 메시지와는 다른 범주이다.",
+    "part": 0
+   },
+   {
+    "id": 8,
+    "kind": "link",
+    "sec": "UC-01",
+    "sites": [
+     "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 권한 부여와는 직접적인 관련이 없으며, 알림 음량은 권한 설정이 아닌 사용자 설정이다.",
+    "part": 0
+   },
+   {
+    "id": 9,
+    "kind": "link",
+    "sec": "UC-03",
+    "sites": [
+     "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 세션 잠금과는 관련이 없으며, 알림 음량은 세션 관리와 무관하다.",
+    "part": 0
+   },
+   {
+    "id": 10,
+    "kind": "link",
+    "sec": "UC-04",
+    "sites": [
+     "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 감사기록 생성과는 관련이 없으며, 알림 음량은 감사와 무관하다.",
+    "part": 0
+   },
+   {
+    "id": 11,
+    "kind": "link",
+    "sec": "UC-05",
+    "sites": [
+     "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 감사 처리 실패 대응과는 관련이 없으며, 알림 음량은 감사와 무관하다.",
+    "part": 0
+   },
+   {
+    "id": 12,
+    "kind": "link",
+    "sec": "UC-06",
+    "sites": [
+     "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 타임스탬프와는 관련이 없으며, 알림 음량은 시간 기반 설정이 아니다.",
+    "part": 0
+   },
+   {
+    "id": 13,
+    "kind": "link",
+    "sec": "SI-01",
+    "sites": [
+     "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 통신 무결성과는 관련이 없으며, 알림 음량은 통신 기능과 무관하다.",
+    "part": 0
+   },
+   {
+    "id": 14,
+    "kind": "link",
+    "sec": "SI-02",
+    "sites": [
+     "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 악성코드 보호와는 관련이 없으며, 알림 음량은 보안 위협과 무관하다.",
+    "part": 0
+   },
+   {
+    "id": 15,
+    "kind": "link",
+    "sec": "SI-03",
+    "sites": [
+     "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 보안 기능 검증과는 관련이 없으며, 알림 음량은 보안 기능이 아니다.",
+    "part": 0
+   },
+   {
+    "id": 16,
+    "kind": "link",
+    "sec": "SI-04",
+    "sites": [
+     "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 무결성 점검과는 관련이 없으며, 알림 음량은 데이터 무결성과 무관하다.",
+    "part": 0
+   },
+   {
+    "id": 17,
+    "kind": "link",
+    "sec": "SI-05",
+    "sites": [
+     "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "새로운 요구사항은 입력값 검증을 포함하며, 저장 전에 허용 범위를 검증해야 하므로 해당 보안 항목과 직접 관련된다.",
+    "part": 0
+   },
+   {
+    "id": 18,
+    "kind": "link",
+    "sec": "SI-06",
+    "sites": [
+     "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 오류 시 출력 상태와는 관련이 없으며, 알림 음량은 오류 처리와 무관하다.",
+    "part": 0
+   },
+   {
+    "id": 19,
+    "kind": "link",
+    "sec": "SI-07",
+    "sites": [
+     "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 오류 처리와는 관련이 없으며, 알림 음량은 오류 상황과 무관하다.",
+    "part": 0
+   },
+   {
+    "id": 20,
+    "kind": "link",
+    "sec": "DC-01",
+    "sites": [
+     "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 정보 기밀성과는 관련이 없으며, 알림 음량은 기밀 정보가 아니다.",
+    "part": 0
+   },
+   {
+    "id": 21,
+    "kind": "link",
+    "sec": "DC-03",
+    "sites": [
+     "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 암호화 사용과는 관련이 없으며, 알림 음량은 암호화 대상이 아니다.",
+    "part": 0
+   },
+   {
+    "id": 22,
+    "kind": "link",
+    "sec": "TRE-01",
+    "sites": [
+     "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 감사로그 접근 제한과는 관련이 없으며, 알림 음량은 감사와 무관하다.",
+    "part": 0
+   },
+   {
+    "id": 23,
+    "kind": "link",
+    "sec": "RA-01",
+    "sites": [
+     "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 서비스 거부 방지와는 관련이 없으며, 알림 음량은 네트워크 부하와 무관하다.",
+    "part": 0
+   },
+   {
+    "id": 24,
+    "kind": "link",
+    "sec": "RA-02",
+    "sites": [
+     "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 백업과는 관련이 없으며, 알림 음량은 데이터 백업 대상이 아니다.",
+    "part": 0
+   },
+   {
+    "id": 25,
+    "kind": "link",
+    "sec": "RA-03",
+    "sites": [
+     "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 복구 및 재구성과는 관련이 없으며, 알림 음량은 시스템 복구와 무관하다.",
+    "part": 0
+   },
+   {
+    "id": 26,
+    "kind": "link",
+    "sec": "RA-04",
+    "sites": [
+     "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 네트워크 구성 설정과는 관련이 없으며, 알림 음량은 네트워크 설정과 무관하다.",
+    "part": 0
+   },
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | 3.4 일반적 제한 | 본문#p7]"
+    ],
+    "relevant": true,
+    "reason": "백업 주기 24시간이 포함되어 있으며, 변경 요청과 동일한 사실을 다루므로 영향을 받는다.",
+    "part": 1
+   },
+   {
+    "id": 1,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 7 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "백업 주기 24시간이 명시되어 있으며, 변경 요청과 동일한 사실을 다루므로 영향을 받는다.",
+    "part": 1
+   },
+   {
+    "id": 2,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 7 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "백업 주기 24시간이 포함되어 있으며, 변경 요청과 동일한 사실을 다루므로 영향을 받는다.",
+    "part": 1
+   },
+   {
+    "id": 3,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 8 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "24시간은 수면일기 기록과 관련된 것으로, 백업 주기와는 다른 사실을 다루므로 영향을 받지 않는다.",
+    "part": 1
+   },
+   {
+    "id": 4,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 8 | 기준#p1]"
+    ],
+    "relevant": false,
+    "reason": "24시간은 수면일기 완료 기준과 관련된 것으로, 백업 주기와는 다른 사실을 다루므로 영향을 받지 않는다.",
+    "part": 1
+   },
+   {
+    "id": 5,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 105 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "백업 주기 24시간이 포함되어 있으며, 변경 요청과 동일한 사실을 다루므로 영향을 받는다.",
+    "part": 1
+   },
+   {
+    "id": 6,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 105 | 설계#p1]"
+    ],
+    "relevant": true,
+    "reason": "백업 주기 24시간이 포함되어 있으며, 변경 요청과 동일한 사실을 다루므로 영향을 받는다.",
+    "part": 1
+   },
+   {
+    "id": 7,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 105 | 설계#p2]"
+    ],
+    "relevant": true,
+    "reason": "백업 주기 24시간이 포함되어 있으며, 변경 요청과 동일한 사실을 다루므로 영향을 받는다.",
+    "part": 1
+   },
+   {
+    "id": 8,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 105 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "백업 주기 24시간(매일)이 포함되어 있으며, 변경 요청과 동일한 사실을 다루므로 영향을 받는다.",
+    "part": 1
+   },
+   {
+    "id": 9,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 7 | 설계#p1]"
+    ],
+    "relevant": true,
+    "reason": "백업 주기 24시간(매일)이 포함되어 있으며, 변경 요청과 동일한 사실을 다루므로 영향을 받는다.",
+    "part": 1
+   },
+   {
+    "id": 10,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 8 | 설계#p1]"
+    ],
+    "relevant": false,
+    "reason": "24시간은 수면일기 입력 기한과 관련된 것으로, 백업 주기와는 다른 사실을 다루므로 영향을 받지 않는다.",
+    "part": 1
+   }
+  ],
+  "anchors": {
+   "MDSR": "Req. 108",
+   "MDDR": "Req. 108"
+  },
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues+no_change",
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 547,
+  "doc_chars": 15802,
+  "doc_tokens": 7901,
+  "n_candidates": 48,
+  "n_relevant": 19,
+  "n_retrieved": 10,
+  "context_tokens": 14945,
+  "llm_calls": 6,
+  "rounds": 4,
+  "tokens_in": 20990,
+  "tokens_out": 3610,
+  "cost_usd": 0.0,
+  "seconds": 304.14
+ }
+}

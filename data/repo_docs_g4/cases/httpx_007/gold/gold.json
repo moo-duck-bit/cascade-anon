@@ -1,0 +1,20 @@
+{
+ "case_id": "httpx_007",
+ "old": "0.16.",
+ "new": "0.17.",
+ "origin": {
+  "file": "README.md",
+  "line": 19
+ },
+ "changed": [
+  {
+   "file": "README.md",
+   "line": 19
+  },
+  {
+   "file": "docs/index.md",
+   "line": 30
+  }
+ ],
+ "traps": []
+}

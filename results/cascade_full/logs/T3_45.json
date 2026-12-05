@@ -1,0 +1,422 @@
+{
+ "case_id": "T3_45",
+ "config_hash": "31fb367887edac80",
+ "stages": {
+  "graph": {
+   "cells": 547,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 2,
+   "doc_chars": 15802
+  },
+  "retrieval": {
+   "calls": 1,
+   "chunks": 10,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "수면 효율 메모 서버는 의료진이 사용자의 수면 효율 결과에 메모를 작성할 수 있도록 하여야 하며, 메모를 작성하거나 수정할 때마다 감사기록을 생성하여야 한다.",
+   "clause_ids": [
+    "첨부3-UC-07-시험기준",
+    "첨부3-UC-07-시험방법",
+    "첨부3-UC-04-시험방법",
+    "첨부3-UC-04-시험기준",
+    "첨부3-UC-04-세부요구사항",
+    "첨부3-TRE-01-시험방법",
+    "첨부3-UC-05-시험방법",
+    "첨부3-SI-03-시험방법",
+    "첨부5-p24-c6",
+    "첨부5-p15-c1"
+   ]
+  },
+  "locator": {
+   "context_chars": 10983,
+   "candidates": 37,
+   "units": 27,
+   "relevant": 11,
+   "by_kind": {
+    "insert": 10,
+    "link": 1
+   }
+  },
+  "editor": {
+   "context_chars": 4716,
+   "exec_errors": 0,
+   "targets": 7,
+   "structural": 4,
+   "edits": 11
+  }
+ },
+ "llm_calls": 2,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 6709,
+   "tokens_out": 1287,
+   "seconds": 154.815,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 2966,
+   "tokens_out": 484,
+   "seconds": 53.716,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 9675,
+ "tokens_out": 1771,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 11,
+   "exec_errors": 0,
+   "tokens": 11446,
+   "sites": [
+    "[MDDR | Req. 109 | 번호]",
+    "[MDDR | Req. 109 | 설계#p1]",
+    "[MDDR | Req. 109 | 설계#p2]",
+    "[MDDR | Req. 109 | 설계#p3]",
+    "[MDSR | Req. 109 | 기준#p1]",
+    "[MDSR | Req. 109 | 기준#p2]",
+    "[MDSR | Req. 109 | 목적]",
+    "[MDSR | Req. 109 | 번호]",
+    "[MDSR | Req. 109 | 설명]",
+    "[MDSR | Req. 109 | 제목]",
+    "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]"
+   ],
+   "issue_list": []
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T3_45/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T3_45/input/MDDR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T3_45/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T3_45/round0/MDSR.docx",
+  "work/cascade_full/T3_45/round0/MDDR.docx",
+  "work/cascade_full/T3_45/final/MDSR.docx",
+  "work/cascade_full/T3_45/final/MDDR.docx"
+ ],
+ "violations": [],
+ "seconds": 209.23,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T3_45/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "link",
+    "sec": "IA-01",
+    "sites": [
+     "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 사용자 식별 및 인증과 직접 관련되지 않으며, 감사기록 생성에 초점이 맞춰져 있다."
+   },
+   {
+    "id": 1,
+    "kind": "link",
+    "sec": "IA-02",
+    "sites": [
+     "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "의료진 계정 관리와는 관련이 없으며, 메모 기능은 계정 관리의 범주에 속하지 않는다."
+   },
+   {
+    "id": 2,
+    "kind": "link",
+    "sec": "IA-03",
+    "sites": [
+     "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "메모 기능은 사용자 식별 정보 관리와 직접적인 관련이 없으며, 감사기록 생성에 초점이 맞춰져 있다."
+   },
+   {
+    "id": 3,
+    "kind": "link",
+    "sec": "IA-04",
+    "sites": [
+     "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "인증정보 관리와는 관련이 없으며, 메모 기능은 인증정보와 직접적인 연관이 없다."
+   },
+   {
+    "id": 4,
+    "kind": "link",
+    "sec": "IA-05",
+    "sites": [
+     "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "비밀번호 강도 설정과는 관련이 없으며, 메모 기능은 비밀번호 관리와 직접적인 연관이 없다."
+   },
+   {
+    "id": 5,
+    "kind": "link",
+    "sec": "IA-06",
+    "sites": [
+     "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "인증정보 피드백과는 관련이 없으며, 메모 기능은 인증정보 피드백과 직접적인 연관이 없다."
+   },
+   {
+    "id": 6,
+    "kind": "link",
+    "sec": "IA-07",
+    "sites": [
+     "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "연속 로그인 실패 제한과는 관련이 없으며, 메모 기능은 로그인 시도와 직접적인 연관이 없다."
+   },
+   {
+    "id": 7,
+    "kind": "link",
+    "sec": "IA-08",
+    "sites": [
+     "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "시스템 사용 알림 메시지와는 관련이 없으며, 메모 기능은 알림 메시지와 직접적인 연관이 없다."
+   },
+   {
+    "id": 8,
+    "kind": "link",
+    "sec": "UC-01",
+    "sites": [
+     "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "권한 부여와는 관련이 없으며, 메모 기능은 권한 부여와 직접적인 연관이 없다."
+   },
+   {
+    "id": 9,
+    "kind": "link",
+    "sec": "UC-03",
+    "sites": [
+     "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "세션 잠금과는 관련이 없으며, 메모 기능은 세션 관리와 직접적인 연관이 없다."
+   },
+   {
+    "id": 10,
+    "kind": "link",
+    "sec": "UC-04",
+    "sites": [
+     "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "메모 작성 및 수정 시 감사기록 생성이 요구되며, UC-04 감사기록 생성 항목과 직접적으로 관련된다."
+   },
+   {
+    "id": 11,
+    "kind": "link",
+    "sec": "UC-05",
+    "sites": [
+     "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "감사 처리 실패 대응과는 관련이 없으며, 메모 기능은 감사 저장 용량 문제와 직접적인 연관이 없다."
+   },
+   {
+    "id": 12,
+    "kind": "link",
+    "sec": "UC-06",
+    "sites": [
+     "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "타임스탬프와는 관련이 있지만, 감사기록 생성에만 해당하며, 메모 기능 자체와는 직접적인 연관이 없다."
+   },
+   {
+    "id": 13,
+    "kind": "link",
+    "sec": "SI-01",
+    "sites": [
+     "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "통신 무결성과는 관련이 없으며, 메모 기능은 데이터 전송과 직접적인 연관이 없다."
+   },
+   {
+    "id": 14,
+    "kind": "link",
+    "sec": "SI-02",
+    "sites": [
+     "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "악성코드 보호와는 관련이 없으며, 메모 기능은 보안 위협과 직접적인 연관이 없다."
+   },
+   {
+    "id": 15,
+    "kind": "link",
+    "sec": "SI-03",
+    "sites": [
+     "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "보안 기능 검증과는 관련이 없으며, 메모 기능은 보안 기능 자체가 아니다."
+   },
+   {
+    "id": 16,
+    "kind": "link",
+    "sec": "SI-04",
+    "sites": [
+     "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "무결성 점검과는 관련이 없으며, 메모 기능은 데이터 무결성과 직접적인 연관이 없다."
+   },
+   {
+    "id": 17,
+    "kind": "link",
+    "sec": "SI-05",
+    "sites": [
+     "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "입력값 검증과는 관련이 없으며, 메모 기능은 입력값 검증과 직접적인 연관이 없다."
+   },
+   {
+    "id": 18,
+    "kind": "link",
+    "sec": "SI-06",
+    "sites": [
+     "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "오류 시 출력 상태와는 관련이 없으며, 메모 기능은 오류 처리와 직접적인 연관이 없다."
+   },
+   {
+    "id": 19,
+    "kind": "link",
+    "sec": "SI-07",
+    "sites": [
+     "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "오류 처리와는 관련이 없으며, 메모 기능은 오류 발생 시 대응과 직접적인 연관이 없다."
+   },
+   {
+    "id": 20,
+    "kind": "link",
+    "sec": "DC-01",
+    "sites": [
+     "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "정보 기밀성과는 관련이 없으며, 메모 기능은 데이터 암호화와 직접적인 연관이 없다."
+   },
+   {
+    "id": 21,
+    "kind": "link",
+    "sec": "DC-03",
+    "sites": [
+     "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "암호화 사용과는 관련이 없으며, 메모 기능은 암호화와 직접적인 연관이 없다."
+   },
+   {
+    "id": 22,
+    "kind": "link",
+    "sec": "TRE-01",
+    "sites": [
+     "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "감사로그 접근 제한과는 관련이 없으며, 메모 기능은 감사로그 보호와 직접적인 연관이 없다."
+   },
+   {
+    "id": 23,
+    "kind": "link",
+    "sec": "RA-01",
+    "sites": [
+     "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "서비스 거부 방지와는 관련이 없으며, 메모 기능은 네트워크 공격 방지와 직접적인 연관이 없다."
+   },
+   {
+    "id": 24,
+    "kind": "link",
+    "sec": "RA-02",
+    "sites": [
+     "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "의료기기 백업과는 관련이 없으며, 메모 기능은 백업과 직접적인 연관이 없다."
+   },
+   {
+    "id": 25,
+    "kind": "link",
+    "sec": "RA-03",
+    "sites": [
+     "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "의료기기 복구와는 관련이 없으며, 메모 기능은 복구와 직접적인 연관이 없다."
+   },
+   {
+    "id": 26,
+    "kind": "link",
+    "sec": "RA-04",
+    "sites": [
+     "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "네트워크 구성 설정과는 관련이 없으며, 메모 기능은 네트워크 설정과 직접적인 연관이 없다."
+   }
+  ],
+  "anchors": {
+   "MDSR": "Req. 108",
+   "MDDR": "Req. 108"
+  },
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 547,
+  "doc_chars": 15802,
+  "doc_tokens": 7901,
+  "n_candidates": 37,
+  "n_relevant": 11,
+  "n_retrieved": 10,
+  "context_tokens": 9675,
+  "llm_calls": 2,
+  "rounds": 1,
+  "tokens_in": 9675,
+  "tokens_out": 1771,
+  "cost_usd": 0.0,
+  "seconds": 209.23
+ }
+}

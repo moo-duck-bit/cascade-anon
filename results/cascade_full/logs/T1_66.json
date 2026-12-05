@@ -1,0 +1,299 @@
+{
+ "case_id": "T1_66",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 384,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 1,
+   "doc_chars": 10788
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 3301,
+   "candidates": 10,
+   "units": 10,
+   "relevant": 1,
+   "by_kind": {
+    "origin": 1
+   }
+  },
+  "editor": {
+   "context_chars": 1760,
+   "exec_errors": 0,
+   "targets": 1,
+   "structural": 0,
+   "edits": 1
+  }
+ },
+ "llm_calls": 3,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1954,
+   "tokens_out": 585,
+   "seconds": 58.855,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 1023,
+   "tokens_out": 86,
+   "seconds": 8.07,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 2360,
+   "tokens_out": 605,
+   "seconds": 60.974,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 5337,
+ "tokens_out": 1276,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 8,
+   "real_issues": 8,
+   "by_type": {
+    "V6b": 8
+   },
+   "edits": 1,
+   "exec_errors": 0,
+   "tokens": 3648,
+   "sites": [
+    "[MDSR | Req. 13 | 기준#p2]"
+   ],
+   "issue_list": [
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 11 | 설명]",
+     "detail": "옛 값 7일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 11 | 기준#p1]",
+     "detail": "옛 값 7일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 12 | 설명]",
+     "detail": "옛 값 7일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 12 | 기준#p2]",
+     "detail": "옛 값 7일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 16 | 설명]",
+     "detail": "옛 값 7일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 16 | 기준#p1]",
+     "detail": "옛 값 7일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 17 | 설명]",
+     "detail": "옛 값 7일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 17 | 기준#p1]",
+     "detail": "옛 값 7일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 9,
+   "exec_errors": 0,
+   "tokens": 6613,
+   "sites": [
+    "[MDSR | Req. 11 | 기준#p1]",
+    "[MDSR | Req. 11 | 설명]",
+    "[MDSR | Req. 12 | 기준#p2]",
+    "[MDSR | Req. 12 | 설명]",
+    "[MDSR | Req. 13 | 기준#p2]",
+    "[MDSR | Req. 16 | 기준#p1]",
+    "[MDSR | Req. 16 | 설명]",
+    "[MDSR | Req. 17 | 기준#p1]",
+    "[MDSR | Req. 17 | 설명]"
+   ],
+   "issue_list": []
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_66/input/MDSR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_66/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_66/round0/MDSR.docx",
+  "work/cascade_full/T1_66/round1/MDSR.docx",
+  "work/cascade_full/T1_66/final/MDSR.docx"
+ ],
+ "violations": [],
+ "seconds": 128.496,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_66/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 11 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "칸 내용은 '자극 조절 교육 7일'에 관한 것으로, CBT 회기 기본 간격과는 다른 사실이다."
+   },
+   {
+    "id": 1,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 11 | 기준#p1]"
+    ],
+    "relevant": false,
+    "reason": "칸 내용은 '자극 조절 교육 완료 기록 확인'에 관한 것으로, CBT 회기 기본 간격과는 다른 사실이다."
+   },
+   {
+    "id": 2,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 12 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "칸 내용은 '수면 위생 교육 7일'에 관한 것으로, CBT 회기 기본 간격과는 다른 사실이다."
+   },
+   {
+    "id": 3,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 12 | 기준#p2]"
+    ],
+    "relevant": false,
+    "reason": "칸 내용은 '수면 위생 교육 7일 지속 확인'에 관한 것으로, CBT 회기 기본 간격과는 다른 사실이다."
+   },
+   {
+    "id": 4,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 13 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "칸 내용은 'CBT 회기 기본 간격 7일'에 직접적으로 관련되어 있으며, 변경 요청과 동일한 사실을 포함한다."
+   },
+   {
+    "id": 5,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 16 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "칸 내용은 '수면 효율 리포트 7일 간격'에 관한 것으로, CBT 회기 기본 간격과는 다른 사실이다."
+   },
+   {
+    "id": 6,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 16 | 기준#p1]"
+    ],
+    "relevant": false,
+    "reason": "칸 내용은 '수면 효율 리포트 7일 단위 생성 확인'에 관한 것으로, CBT 회기 기본 간격과는 다른 사실이다."
+   },
+   {
+    "id": 7,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 17 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "칸 내용은 '의료진 메시지 7일 표시'에 관한 것으로, CBT 회기 기본 간격과는 다른 사실이다."
+   },
+   {
+    "id": 8,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 17 | 기준#p1]"
+    ],
+    "relevant": false,
+    "reason": "칸 내용은 '의료진 메시지 7일 경과 후 숨김 확인'에 관한 것으로, CBT 회기 기본 간격과는 다른 사실이다."
+   },
+   {
+    "id": 9,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 17 | 기준#p2]"
+    ],
+    "relevant": false,
+    "reason": "칸 내용은 '의료진 메시지 1주일 유효 기간 확인'에 관한 것으로, CBT 회기 기본 간격과는 다른 사실이다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 1,
+  "n_cells": 384,
+  "doc_chars": 10788,
+  "doc_tokens": 5394,
+  "n_candidates": 10,
+  "n_relevant": 1,
+  "n_retrieved": 0,
+  "context_tokens": 2977,
+  "llm_calls": 3,
+  "rounds": 2,
+  "tokens_in": 5337,
+  "tokens_out": 1276,
+  "cost_usd": 0.0,
+  "seconds": 128.49
+ }
+}

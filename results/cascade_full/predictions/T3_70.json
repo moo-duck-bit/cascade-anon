@@ -1,0 +1,180 @@
+{
+ "case_id": "T3_70",
+ "case_type": "T3",
+ "method": "cascade_full",
+ "model": "qwen3-32b",
+ "config_hash": "cf2f33ed5676d2ba",
+ "seed": 20261103,
+ "propagation_type": "structural_add+constraint",
+ "edits": [
+  {
+   "site": "[MDSR | Req. 109 | 번호]",
+   "doc": "MDSR",
+   "item": "Req. 109",
+   "field": "번호",
+   "new_text": "Req. 109",
+   "op": "insert",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | Req. 109 | 제목]",
+   "doc": "MDSR",
+   "item": "Req. 109",
+   "field": "제목",
+   "new_text": "여행 일정 안내",
+   "op": "insert",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]",
+   "doc": "MDSR",
+   "item": "UC-06",
+   "field": "소프트웨어 기능 요구사항 번호",
+   "new_text": "Req. 3, Req. 6, Req. 8, Req. 106, Req. 109",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | UC-06 | 해당 요구사항]",
+   "doc": "XXCS",
+   "item": "UC-06",
+   "field": "해당 요구사항",
+   "new_text": "Req. 3, Req. 6, Req. 8, Req. 106, Req. 109",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | Req. 109 | 설명]",
+   "doc": "MDSR",
+   "item": "Req. 109",
+   "field": "설명",
+   "new_text": "서버는 사용자가 등록한 여행 일정에 맞춰 수면 안내를 보낼 수 있어야 하며, 시간대가 바뀌어도 기록의 타임스탬프를 같은 기준 시각으로 저장하여야 한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 109 | 목적]",
+   "doc": "MDSR",
+   "item": "Req. 109",
+   "field": "목적",
+   "new_text": "사용자의 여행 일정에 맞춘 맞춤형 수면 안내를 제공하고, 타임스탬프의 일관성을 통해 데이터의 신뢰성을 유지한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 109 | 기준#p1]",
+   "doc": "MDSR",
+   "item": "Req. 109",
+   "field": "기준#p1",
+   "new_text": "사용자가 등록한 여행 일정에 따라 수면 안내가 전송되는지 확인함",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 109 | 기준#p2]",
+   "doc": "MDSR",
+   "item": "Req. 109",
+   "field": "기준#p2",
+   "new_text": "타임스탬프가 시간대 변경에도 일관된 기준 시각으로 저장되는지 확인함",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDDR | Req. 109 | 설계#p1]",
+   "doc": "MDDR",
+   "item": "Req. 109",
+   "field": "설계#p1",
+   "new_text": "• 사용자의 여행 일정 데이터를 서버 내에서 저장하고, 일정에 맞춰 수면 안내를 트리거하도록 설계한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDDR | Req. 109 | 설계#p2]",
+   "doc": "MDDR",
+   "item": "Req. 109",
+   "field": "설계#p2",
+   "new_text": "• 타임스탬프는 UTC 기준 시각을 사용하여 저장되며, 시간대 변경 시에도 일관된 기준을 유지하도록 설계한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDDR | Req. 109 | 설계#p3]",
+   "doc": "MDDR",
+   "item": "Req. 109",
+   "field": "설계#p3",
+   "new_text": "• 수면 안내 전송 시점의 타임스탬프는 감사 기록에 포함되며, UC-06 타임스탬프 관련 규정을 준수하도록 구현한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | DC-02 | 체크리스트 적용 여부]",
+   "doc": "XXCS",
+   "item": "DC-02",
+   "field": "체크리스트 적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | DC-02 | 적용 여부]",
+   "doc": "XXCS",
+   "item": "DC-02",
+   "field": "적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | DC-02 | 체크리스트 입증 방법]",
+   "doc": "XXCS",
+   "item": "DC-02",
+   "field": "체크리스트 입증 방법",
+   "new_text": "의료기기가 개인식별정보를 저장하는지 확인한다.",
+   "op": "modify",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | DC-02 | 판정]",
+   "doc": "XXCS",
+   "item": "DC-02",
+   "field": "판정",
+   "new_text": "시험 예정",
+   "op": "modify",
+   "source": "llm"
+  }
+ ],
+ "parse_ok": true,
+ "truncated": false,
+ "error": null,
+ "stop_reason": "no_issues+max_rounds",
+ "changes": [
+  "T3_add",
+  "T2"
+ ],
+ "complexity": {
+  "n_docs": 3,
+  "n_cells": 975,
+  "doc_chars": 24729,
+  "doc_tokens": 12364,
+  "n_candidates": 70,
+  "n_relevant": 16,
+  "n_retrieved": 20,
+  "context_tokens": 12761,
+  "llm_calls": 6,
+  "rounds": 4,
+  "tokens_in": 16729,
+  "tokens_out": 1917,
+  "cost_usd": 0.0,
+  "seconds": 315.87
+ },
+ "n_pred": 15,
+ "input_tokens": 16729,
+ "output_tokens": 1917,
+ "n_calls": 6,
+ "exec_errors": 0,
+ "cost_usd": 0.0,
+ "seconds": 315.87,
+ "log_path": "logs/T3_70.json",
+ "rounds": 4,
+ "format_retry": false
+}

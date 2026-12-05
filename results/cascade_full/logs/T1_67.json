@@ -1,0 +1,265 @@
+{
+ "case_id": "T1_67",
+ "config_hash": "31fb367887edac80",
+ "stages": {
+  "graph": {
+   "cells": 384,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 1,
+   "doc_chars": 10788
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 3053,
+   "candidates": 8,
+   "units": 8,
+   "relevant": 1,
+   "by_kind": {
+    "origin": 1
+   }
+  },
+  "editor": {
+   "context_chars": 1711,
+   "exec_errors": 0,
+   "targets": 1,
+   "structural": 0,
+   "edits": 1
+  }
+ },
+ "llm_calls": 3,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1853,
+   "tokens_out": 390,
+   "seconds": 52.749,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 1007,
+   "tokens_out": 85,
+   "seconds": 8.046,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 2577,
+   "tokens_out": 73,
+   "seconds": 8.896,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 5437,
+ "tokens_out": 548,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 7,
+   "real_issues": 7,
+   "by_type": {
+    "V6b": 7
+   },
+   "edits": 1,
+   "exec_errors": 0,
+   "tokens": 3335,
+   "sites": [
+    "[MDSR | Req. 14 | 기준#p2]"
+   ],
+   "issue_list": [
+    {
+     "type": "V6b",
+     "site": "[MDSR | 3.4 일반적 제한 | 본문#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | 3.4 일반적 제한 | 본문#p2]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 2 | 설명]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 2 | 기준#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 3 | 설명]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 3 | 기준#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 3 | 기준#p2]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "issues": 7,
+   "real_issues": 7,
+   "by_type": {
+    "V6b": 7
+   },
+   "edits": 1,
+   "tokens": 5985,
+   "unchanged": true
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_67/input/MDSR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_67/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_67/round0/MDSR.docx",
+  "work/cascade_full/T1_67/final/MDSR.docx"
+ ],
+ "violations": [],
+ "seconds": 70.16,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_67/final",
+  "final_issues": {
+   "V6b": 7
+  },
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | 3.4 일반적 제한 | 본문#p1]"
+    ],
+    "relevant": false,
+    "reason": "15분은 계정 잠금 해제와 관련된 시간이며, CBT 회기 알림 반복 간격과는 다른 사실이다."
+   },
+   {
+    "id": 1,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | 3.4 일반적 제한 | 본문#p2]"
+    ],
+    "relevant": false,
+    "reason": "15분은 세션 자동 종료 시간이며, CBT 회기 알림 반복 간격과는 다른 사실이다."
+   },
+   {
+    "id": 2,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 2 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "15분은 로그인 실패 시 계정 잠금 시간이며, CBT 회기 알림 반복 간격과는 다른 사실이다."
+   },
+   {
+    "id": 3,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 2 | 기준#p1]"
+    ],
+    "relevant": false,
+    "reason": "15분은 로그인 실패 시 계정 잠금 시간이며, CBT 회기 알림 반복 간격과는 다른 사실이다."
+   },
+   {
+    "id": 4,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 3 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "15분은 세션 종료 시간이며, CBT 회기 알림 반복 간격과는 다른 사실이다."
+   },
+   {
+    "id": 5,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 3 | 기준#p1]"
+    ],
+    "relevant": false,
+    "reason": "15분은 세션 종료 시간이며, CBT 회기 알림 반복 간격과는 다른 사실이다."
+   },
+   {
+    "id": 6,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 3 | 기준#p2]"
+    ],
+    "relevant": false,
+    "reason": "15분은 세션 종료 전 안내 시간이며, CBT 회기 알림 반복 간격과는 다른 사실이다."
+   },
+   {
+    "id": 7,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 14 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "15분은 CBT 회기 알림 반복 간격의 기준 값으로 명시되어 있으며, 변경 대상과 동일한 사실이다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_change",
+ "complexity": {
+  "n_docs": 1,
+  "n_cells": 384,
+  "doc_chars": 10788,
+  "doc_tokens": 5394,
+  "n_candidates": 8,
+  "n_relevant": 1,
+  "n_retrieved": 0,
+  "context_tokens": 2860,
+  "llm_calls": 3,
+  "rounds": 2,
+  "tokens_in": 5437,
+  "tokens_out": 548,
+  "cost_usd": 0.0,
+  "seconds": 70.16
+ }
+}

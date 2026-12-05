@@ -1,0 +1,15 @@
+{
+ "case_id": "flask_006",
+ "repo": "flask",
+ "sha": "fafc132dcb0597b40ae836d737e24a24035dc756",
+ "parent": "3261a9451aba86853e2d89e51722380558fb6e27",
+ "cover": 1.0,
+ "files_changed": [
+  "docs/deploying/fastcgi.rst",
+  "docs/deploying/uwsgi.rst"
+ ],
+ "inputs": [
+  "docs/deploying/fastcgi.rst",
+  "docs/deploying/uwsgi.rst"
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "case_id": "T1_68",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 384,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 1,
+   "doc_chars": 10788
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 1516,
+   "candidates": 2,
+   "units": 2,
+   "relevant": 2,
+   "by_kind": {
+    "origin": 2
+   }
+  },
+  "editor": {
+   "context_chars": 1664,
+   "exec_errors": 0,
+   "targets": 2,
+   "structural": 0,
+   "edits": 2
+  }
+ },
+ "llm_calls": 2,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 912,
+   "tokens_out": 102,
+   "seconds": 8.791,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 997,
+   "tokens_out": 156,
+   "seconds": 14.564,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 1909,
+ "tokens_out": 258,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 2,
+   "exec_errors": 0,
+   "tokens": 2167,
+   "sites": [
+    "[MDSR | Req. 15 | 기준#p2]",
+    "[MDSR | Req. 15 | 설명]"
+   ],
+   "issue_list": []
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_68/input/MDSR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_68/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_68/round0/MDSR.docx",
+  "work/cascade_full/T1_68/final/MDSR.docx"
+ ],
+ "violations": [],
+ "seconds": 23.81,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_68/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 15 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "칸 내용에 '세션 시작 알림이 3회까지 반복되어 전달되어야 한다'는 바뀌는 사실이 포함되어 있다."
+   },
+   {
+    "id": 1,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 15 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "칸 내용에 '세션 시작 알림이 3회까지 반복되어 전달됨'이라는 바뀌는 사실이 포함되어 있다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 1,
+  "n_cells": 384,
+  "doc_chars": 10788,
+  "doc_tokens": 5394,
+  "n_candidates": 2,
+  "n_relevant": 2,
+  "n_retrieved": 0,
+  "context_tokens": 1909,
+  "llm_calls": 2,
+  "rounds": 1,
+  "tokens_in": 1909,
+  "tokens_out": 258,
+  "cost_usd": 0.0,
+  "seconds": 23.81
+ }
+}

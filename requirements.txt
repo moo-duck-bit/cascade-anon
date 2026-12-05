@@ -1,0 +1,5 @@
+# CASCADE and the scorers
+python-docx==1.2.0
+# tests
+pytest>=8
+# optional: rebuilding the corpus from PDFs (pypdf), the embedding server (FlagEmbedding), serving the LLM (vllm==0.8.5)

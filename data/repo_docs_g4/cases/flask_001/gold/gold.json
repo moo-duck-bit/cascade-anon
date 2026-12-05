@@ -1,0 +1,20 @@
+{
+ "case_id": "flask_001",
+ "old": "contents.rst",
+ "new": "contents.rst.inc",
+ "origin": {
+  "file": "docs/index.rst",
+  "line": 28
+ },
+ "changed": [
+  {
+   "file": "docs/index.rst",
+   "line": 28
+  },
+  {
+   "file": "docs/latexindex.rst",
+   "line": 4
+  }
+ ],
+ "traps": []
+}

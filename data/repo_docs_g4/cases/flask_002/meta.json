@@ -1,0 +1,23 @@
+{
+ "case_id": "flask_002",
+ "repo": "flask",
+ "sha": "ce6e4cbd73d57cb8c1bba85c46490f71061f865f",
+ "parent": "dfecc86dd315586bec8f5f0838195d03ba7165d3",
+ "cover": 1.0,
+ "files_changed": [
+  "docs/config.rst",
+  "docs/errorhandling.rst",
+  "docs/patterns/flashing.rst",
+  "docs/quickstart.rst",
+  "docs/shell.rst",
+  "docs/upgrading.rst"
+ ],
+ "inputs": [
+  "docs/config.rst",
+  "docs/errorhandling.rst",
+  "docs/patterns/flashing.rst",
+  "docs/quickstart.rst",
+  "docs/shell.rst",
+  "docs/upgrading.rst"
+ ]
+}

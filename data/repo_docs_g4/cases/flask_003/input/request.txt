@@ -1,0 +1,1 @@
+docs/cli.rst 'Command Line Interface'의 값을 1.0에서 0.11(으)로 변경한다.

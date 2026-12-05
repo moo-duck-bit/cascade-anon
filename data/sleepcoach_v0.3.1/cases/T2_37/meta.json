@@ -1,0 +1,24 @@
+{
+  "case_id": "T2_37",
+  "case_type": "T2",
+  "subtype": "rule_flip",
+  "n_docs": 1,
+  "docs": [
+    "XXCS"
+  ],
+  "paths": {
+    "rule": 3
+  },
+  "trap_paths": {
+    "rule": 6
+  },
+  "n_impact": 3,
+  "n_traps": 6,
+  "n_neutral": 7,
+  "request_structured": "제품 사이버보안 속성 '자동화 프로세스 연결'(automation_link)을 true에서 false로 변경한다. 첨부3 적용 예외에 따라 문서를 갱신한다.",
+  "request_nl": "수면코치를 외부 자동화 프로세스와 연결하지 않도록 바꾸려고 합니다. 보안 문서에서 달라져야 할 부분을 고쳐 주세요.",
+  "sheet_type": "T2",
+  "sheet_paths": "rule",
+  "seed": 20261102,
+  "review_status": "규칙 기반 선정·자동 검증, 사람 검수 대기"
+}

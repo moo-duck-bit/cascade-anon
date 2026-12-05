@@ -1,0 +1,26 @@
+{
+ "case_id": "flask_003",
+ "repo": "flask",
+ "sha": "c5900a1adf8e868eca745225f3cf32218cdbbb23",
+ "parent": "bdbca923ef26424f605b4c744131512a5edb0f1e",
+ "cover": 1.0,
+ "files_changed": [
+  "docs/cli.rst",
+  "docs/config.rst",
+  "docs/errorhandling.rst"
+ ],
+ "inputs": [
+  "docs/cli.rst",
+  "docs/config.rst",
+  "docs/errorhandling.rst",
+  "docs/api.rst",
+  "docs/extensiondev.rst",
+  "docs/htmlfaq.rst",
+  "docs/patterns/distribute.rst",
+  "docs/patterns/fabric.rst",
+  "docs/quickstart.rst",
+  "docs/server.rst",
+  "docs/shell.rst",
+  "docs/upgrading.rst"
+ ]
+}

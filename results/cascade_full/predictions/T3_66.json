@@ -1,0 +1,189 @@
+{
+ "case_id": "T3_66",
+ "case_type": "T3",
+ "method": "cascade_full",
+ "model": "qwen3-32b",
+ "config_hash": "cf2f33ed5676d2ba",
+ "seed": 20261103,
+ "propagation_type": "structural_add+constraint",
+ "edits": [
+  {
+   "site": "[MDSR | Req. 19 | 번호]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "번호",
+   "new_text": "Req. 19",
+   "op": "insert",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 제목]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "제목",
+   "new_text": "사용 안내 열람",
+   "op": "insert",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]",
+   "doc": "MDSR",
+   "item": "IA-08",
+   "field": "소프트웨어 기능 요구사항 번호",
+   "new_text": "Req. 15, Req. 18, Req. 19",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | IA-08 | 해당 요구사항]",
+   "doc": "XXCS",
+   "item": "IA-08",
+   "field": "해당 요구사항",
+   "new_text": "Req. 15, Req. 18, Req. 19",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 설명]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "설명",
+   "new_text": "앱은 로그인하기 전에 시스템 사용 안내 문구를 표시해야 하며, 사용자가 안내를 확인한 후에 로그인할 수 있도록 해야 한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 목적]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "목적",
+   "new_text": "사용자가 시스템에 접근하기 전에 시스템 사용과 관련된 중요한 정보를 인지하고, 이를 확인한 후에 로그인하도록 하여 사용자의 의도적 접근을 보장한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 기준#p1]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "기준#p1",
+   "new_text": "• 앱은 로그인 화면 이전에 시스템 사용 안내 문구를 표시한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 기준#p2]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "기준#p2",
+   "new_text": "• 사용자는 안내 문구를 확인한 후에 로그인을 진행할 수 있도록 해야 한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | SI-10 | 체크리스트 적용 여부]",
+   "doc": "XXCS",
+   "item": "SI-10",
+   "field": "체크리스트 적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-10 | 적용 여부]",
+   "doc": "XXCS",
+   "item": "SI-10",
+   "field": "적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-11 | 체크리스트 적용 여부]",
+   "doc": "XXCS",
+   "item": "SI-11",
+   "field": "체크리스트 적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-11 | 적용 여부]",
+   "doc": "XXCS",
+   "item": "SI-11",
+   "field": "적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-10 | 체크리스트 입증 방법]",
+   "doc": "XXCS",
+   "item": "SI-10",
+   "field": "체크리스트 입증 방법",
+   "new_text": "의료기기의 물리적 하드웨어가 없는 상태에서 변조 방지 기능이 내재되어 있는지 확인한다.",
+   "op": "modify",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | SI-10 | 판정]",
+   "doc": "XXCS",
+   "item": "SI-10",
+   "field": "판정",
+   "new_text": "시험 예정",
+   "op": "modify",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | SI-11 | 체크리스트 입증 방법]",
+   "doc": "XXCS",
+   "item": "SI-11",
+   "field": "체크리스트 입증 방법",
+   "new_text": "의료기기의 부트 프로세스가 무결성 검증 기능을 포함하고 있는지 확인한다.",
+   "op": "modify",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | SI-11 | 판정]",
+   "doc": "XXCS",
+   "item": "SI-11",
+   "field": "판정",
+   "new_text": "시험 예정",
+   "op": "modify",
+   "source": "llm"
+  }
+ ],
+ "parse_ok": true,
+ "truncated": false,
+ "error": null,
+ "stop_reason": "no_issues+max_rounds",
+ "changes": [
+  "T3_add",
+  "T2"
+ ],
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 812,
+  "doc_chars": 19715,
+  "doc_tokens": 9857,
+  "n_candidates": 72,
+  "n_relevant": 18,
+  "n_retrieved": 20,
+  "context_tokens": 14857,
+  "llm_calls": 7,
+  "rounds": 5,
+  "tokens_in": 25676,
+  "tokens_out": 3324,
+  "cost_usd": 0.0,
+  "seconds": 1065.57
+ },
+ "n_pred": 16,
+ "input_tokens": 25676,
+ "output_tokens": 3324,
+ "n_calls": 7,
+ "exec_errors": 13,
+ "cost_usd": 0.0,
+ "seconds": 1065.57,
+ "log_path": "logs/T3_66.json",
+ "rounds": 5,
+ "format_retry": false
+}

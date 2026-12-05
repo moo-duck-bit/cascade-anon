@@ -1,0 +1,257 @@
+{
+ "case_id": "T1_46",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 547,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 2,
+   "doc_chars": 15802
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 2861,
+   "candidates": 8,
+   "units": 8,
+   "relevant": 6,
+   "by_kind": {
+    "origin": 2,
+    "value": 3,
+    "same_id": 1
+   }
+  },
+  "editor": {
+   "context_chars": 2573,
+   "exec_errors": 0,
+   "targets": 6,
+   "structural": 0,
+   "edits": 6
+  }
+ },
+ "llm_calls": 3,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1730,
+   "tokens_out": 447,
+   "seconds": 37.775,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 1588,
+   "tokens_out": 461,
+   "seconds": 37.641,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 2144,
+   "tokens_out": 132,
+   "seconds": 11.216,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 5462,
+ "tokens_out": 1040,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 2,
+   "real_issues": 2,
+   "by_type": {
+    "V6": 2
+   },
+   "edits": 6,
+   "exec_errors": 0,
+   "tokens": 4226,
+   "sites": [
+    "[MDDR | Req. 104 | 설계#p2]",
+    "[MDDR | Req. 6 | 설계#p2]",
+    "[MDSR | Req. 104 | 기준#p2]",
+    "[MDSR | Req. 104 | 설명]",
+    "[MDSR | Req. 6 | 기준#p2]",
+    "[MDSR | Req. 6 | 설명]"
+   ],
+   "issue_list": [
+    {
+     "type": "V6",
+     "site": "[MDSR | Req. 104 | 설명]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 30일이(가) 없음"
+    },
+    {
+     "type": "V6",
+     "site": "[MDSR | Req. 104 | 기준#p2]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 30일이(가) 없음"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 6,
+   "exec_errors": 0,
+   "tokens": 6502,
+   "sites": [
+    "[MDDR | Req. 104 | 설계#p2]",
+    "[MDDR | Req. 6 | 설계#p2]",
+    "[MDSR | Req. 104 | 기준#p2]",
+    "[MDSR | Req. 104 | 설명]",
+    "[MDSR | Req. 6 | 기준#p2]",
+    "[MDSR | Req. 6 | 설명]"
+   ],
+   "issue_list": []
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_46/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T1_46/input/MDDR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_46/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_46/round0/MDSR.docx",
+  "work/cascade_full/T1_46/round0/MDDR.docx",
+  "work/cascade_full/T1_46/round1/MDSR.docx",
+  "work/cascade_full/T1_46/round1/MDDR.docx",
+  "work/cascade_full/T1_46/final/MDSR.docx",
+  "work/cascade_full/T1_46/final/MDDR.docx"
+ ],
+ "violations": [],
+ "seconds": 87.328,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_46/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 104 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "의료진 접속 기록의 감사 주기(1개월 반)가 명시되어 있으며, 변경 요청과 동일한 사실을 포함한다."
+   },
+   {
+    "id": 1,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 104 | 목적]"
+    ],
+    "relevant": false,
+    "reason": "의료진 접속 기록 감사 주기의 값이 아닌 일반적인 목적을 설명하고 있다."
+   },
+   {
+    "id": 2,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 104 | 기준#p1]"
+    ],
+    "relevant": false,
+    "reason": "의료진 접속 기록의 보관 여부를 확인하는 기준이지, 감사 주기의 값은 포함되어 있지 않다."
+   },
+   {
+    "id": 3,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 104 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "의료진 접속 기록의 감사 주기 검토 여부를 확인하는 기준으로, 변경 요청과 관련된 사실을 포함한다."
+   },
+   {
+    "id": 4,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 6 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "의료진 접속 기록의 감사 주기(45일)가 명시되어 있으며, 변경 요청과 동일한 사실을 포함한다."
+   },
+   {
+    "id": 5,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 6 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "의료진 접속 기록의 감사 주기(45일)가 명시되어 있으며, 변경 요청과 동일한 사실을 포함한다."
+   },
+   {
+    "id": 6,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 6 | 설계#p2]"
+    ],
+    "relevant": true,
+    "reason": "의료진 접속 기록의 감사 주기(45일)가 명시되어 있으며, 변경 요청과 동일한 사실을 포함한다."
+   },
+   {
+    "id": 7,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 104 | 설계#p2]"
+    ],
+    "relevant": true,
+    "reason": "의료진 접속 기록의 감사 주기(45일)가 명시되어 있으며, 변경 요청과 동일한 사실을 포함한다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 547,
+  "doc_chars": 15802,
+  "doc_tokens": 7901,
+  "n_candidates": 8,
+  "n_relevant": 6,
+  "n_retrieved": 0,
+  "context_tokens": 3318,
+  "llm_calls": 3,
+  "rounds": 2,
+  "tokens_in": 5462,
+  "tokens_out": 1040,
+  "cost_usd": 0.0,
+  "seconds": 87.33
+ }
+}

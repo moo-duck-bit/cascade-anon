@@ -1,0 +1,20 @@
+{
+ "case_id": "flask_006",
+ "old": "http://cherokee-project.com/",
+ "new": "https://cherokee-project.com/",
+ "origin": {
+  "file": "docs/deploying/fastcgi.rst",
+  "line": 237
+ },
+ "changed": [
+  {
+   "file": "docs/deploying/fastcgi.rst",
+   "line": 237
+  },
+  {
+   "file": "docs/deploying/uwsgi.rst",
+   "line": 70
+  }
+ ],
+ "traps": []
+}

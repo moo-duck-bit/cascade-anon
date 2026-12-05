@@ -1,0 +1,1 @@
+docs/config.rst 'Configuration Handling'의 값을 0.5에서 0.3(으)로 변경한다.

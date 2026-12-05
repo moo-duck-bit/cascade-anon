@@ -1,0 +1,148 @@
+{
+ "case_id": "httpx_001",
+ "old": "httpx.Client",
+ "new": "httpx.AsyncClient",
+ "origin": {
+  "file": "docs/advanced.md",
+  "line": 17
+ },
+ "changed": [
+  {
+   "file": "docs/advanced.md",
+   "line": 17
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 27
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 48
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 66
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 104
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 122
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 135
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 180
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 193
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 209
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 224
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 228
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 248
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 275
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 286
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 296
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 297
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 298
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 328
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 407
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 440
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 441
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 442
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 455
+  },
+  {
+   "file": "docs/advanced.md",
+   "line": 472
+  },
+  {
+   "file": "docs/api.md",
+   "line": 37
+  },
+  {
+   "file": "docs/compatibility.md",
+   "line": 55
+  },
+  {
+   "file": "docs/compatibility.md",
+   "line": 64
+  },
+  {
+   "file": "docs/environment_variables.md",
+   "line": 7
+  },
+  {
+   "file": "docs/environment_variables.md",
+   "line": 27
+  },
+  {
+   "file": "docs/environment_variables.md",
+   "line": 92
+  },
+  {
+   "file": "docs/http2.md",
+   "line": 33
+  },
+  {
+   "file": "docs/http2.md",
+   "line": 42
+  },
+  {
+   "file": "docs/http2.md",
+   "line": 57
+  }
+ ],
+ "traps": []
+}

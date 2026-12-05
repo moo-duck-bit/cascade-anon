@@ -1,0 +1,286 @@
+{
+ "case_id": "T1_72",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 384,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 1,
+   "doc_chars": 10788
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 3344,
+   "candidates": 10,
+   "units": 10,
+   "relevant": 2,
+   "by_kind": {
+    "origin": 2
+   }
+  },
+  "editor": {
+   "context_chars": 1721,
+   "exec_errors": 0,
+   "targets": 2,
+   "structural": 0,
+   "edits": 2
+  }
+ },
+ "llm_calls": 3,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1988,
+   "tokens_out": 482,
+   "seconds": 49.764,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 1020,
+   "tokens_out": 171,
+   "seconds": 15.749,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 2410,
+   "tokens_out": 153,
+   "seconds": 17.078,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 5418,
+ "tokens_out": 806,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 7,
+   "real_issues": 7,
+   "by_type": {
+    "V6b": 7
+   },
+   "edits": 2,
+   "exec_errors": 0,
+   "tokens": 3661,
+   "sites": [
+    "[MDSR | Req. 16 | 기준#p1]",
+    "[MDSR | Req. 16 | 설명]"
+   ],
+   "issue_list": [
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 11 | 설명]",
+     "detail": "옛 값 7일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 11 | 기준#p1]",
+     "detail": "옛 값 7일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 12 | 설명]",
+     "detail": "옛 값 7일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 12 | 기준#p2]",
+     "detail": "옛 값 7일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 13 | 기준#p2]",
+     "detail": "옛 값 7일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 17 | 설명]",
+     "detail": "옛 값 7일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 17 | 기준#p1]",
+     "detail": "옛 값 7일과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "issues": 7,
+   "real_issues": 7,
+   "by_type": {
+    "V6b": 7
+   },
+   "edits": 2,
+   "tokens": 6224,
+   "unchanged": true
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_72/input/MDSR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_72/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_72/round0/MDSR.docx",
+  "work/cascade_full/T1_72/final/MDSR.docx"
+ ],
+ "violations": [],
+ "seconds": 83.05,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_72/final",
+  "final_issues": {
+   "V6b": 7
+  },
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 11 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "7일은 자극 조절 교육 기간을 가리키며, 수면 효율 리포트 생성 주기와 관련이 없음"
+   },
+   {
+    "id": 1,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 11 | 기준#p1]"
+    ],
+    "relevant": false,
+    "reason": "7일은 자극 조절 교육 완료 기간을 가리키며, 수면 효율 리포트 생성 주기와 관련이 없음"
+   },
+   {
+    "id": 2,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 12 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "7일은 수면 위생 교육 기간을 가리키며, 수면 효율 리포트 생성 주기와 관련이 없음"
+   },
+   {
+    "id": 3,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 12 | 기준#p2]"
+    ],
+    "relevant": false,
+    "reason": "7일은 수면 위생 교육 지속 기간을 가리키며, 수면 효율 리포트 생성 주기와 관련이 없음"
+   },
+   {
+    "id": 4,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 13 | 기준#p2]"
+    ],
+    "relevant": false,
+    "reason": "7일은 CBT 회기 간격을 가리키며, 수면 효율 리포트 생성 주기와 관련이 없음"
+   },
+   {
+    "id": 5,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 16 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "수면 효율 리포트 생성 주기인 7일이 명시되어 있으며, 변경 대상임"
+   },
+   {
+    "id": 6,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 16 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "수면 효율 리포트 생성 주기인 7일이 명시되어 있으며, 변경 대상임"
+   },
+   {
+    "id": 7,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 17 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "7일은 의료진 메시지 표시 기간을 가리키며, 수면 효율 리포트 생성 주기와 관련이 없음"
+   },
+   {
+    "id": 8,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 17 | 기준#p1]"
+    ],
+    "relevant": false,
+    "reason": "7일은 의료진 메시지 표시 기간을 가리키며, 수면 효율 리포트 생성 주기와 관련이 없음"
+   },
+   {
+    "id": 9,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 17 | 기준#p2]"
+    ],
+    "relevant": false,
+    "reason": "7일은 의료진 메시지 유효 기간을 가리키며, 수면 효율 리포트 생성 주기와 관련이 없음"
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_change",
+ "complexity": {
+  "n_docs": 1,
+  "n_cells": 384,
+  "doc_chars": 10788,
+  "doc_tokens": 5394,
+  "n_candidates": 10,
+  "n_relevant": 2,
+  "n_retrieved": 0,
+  "context_tokens": 3008,
+  "llm_calls": 3,
+  "rounds": 2,
+  "tokens_in": 5418,
+  "tokens_out": 806,
+  "cost_usd": 0.0,
+  "seconds": 83.05
+ }
+}

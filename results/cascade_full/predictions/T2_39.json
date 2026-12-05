@@ -1,0 +1,104 @@
+{
+ "case_id": "T2_39",
+ "case_type": "T2",
+ "method": "cascade_full",
+ "model": "qwen3-32b",
+ "config_hash": "cf2f33ed5676d2ba",
+ "seed": 20261103,
+ "propagation_type": "constraint",
+ "edits": [
+  {
+   "site": "[XXCS | DC-02 | 체크리스트 적용 여부]",
+   "doc": "XXCS",
+   "item": "DC-02",
+   "field": "체크리스트 적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | DC-02 | 적용 여부]",
+   "doc": "XXCS",
+   "item": "DC-02",
+   "field": "적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-06 | 체크리스트 적용 여부]",
+   "doc": "XXCS",
+   "item": "SI-06",
+   "field": "체크리스트 적용 여부",
+   "new_text": "N/A",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-06 | 적용 여부]",
+   "doc": "XXCS",
+   "item": "SI-06",
+   "field": "적용 여부",
+   "new_text": "N/A",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-06 | 판정]",
+   "doc": "XXCS",
+   "item": "SI-06",
+   "field": "판정",
+   "new_text": "해당 없음",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | DC-02 | 체크리스트 입증 방법]",
+   "doc": "XXCS",
+   "item": "DC-02",
+   "field": "체크리스트 입증 방법",
+   "new_text": "보안 요구사항 DC-02를 확인하는 방법은 보건의료정보가 개인식별정보로 식별될 수 없도록 처리되는지 확인하는 것이다.",
+   "op": "modify",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | DC-02 | 판정]",
+   "doc": "XXCS",
+   "item": "DC-02",
+   "field": "판정",
+   "new_text": "시험 예정",
+   "op": "modify",
+   "source": "llm"
+  }
+ ],
+ "parse_ok": true,
+ "truncated": false,
+ "error": null,
+ "stop_reason": "max_rounds",
+ "complexity": {
+  "n_docs": 1,
+  "n_cells": 428,
+  "doc_chars": 8927,
+  "doc_tokens": 4463,
+  "n_candidates": 9,
+  "n_relevant": 8,
+  "n_retrieved": 11,
+  "context_tokens": 3485,
+  "llm_calls": 4,
+  "rounds": 3,
+  "tokens_in": 8715,
+  "tokens_out": 667,
+  "cost_usd": 0.0,
+  "seconds": 111.84
+ },
+ "n_pred": 7,
+ "input_tokens": 8715,
+ "output_tokens": 667,
+ "n_calls": 4,
+ "exec_errors": 1,
+ "cost_usd": 0.0,
+ "seconds": 111.84,
+ "log_path": "logs/T2_39.json",
+ "rounds": 3,
+ "format_retry": false
+}

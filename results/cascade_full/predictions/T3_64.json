@@ -1,0 +1,180 @@
+{
+ "case_id": "T3_64",
+ "case_type": "T3",
+ "method": "cascade_full",
+ "model": "qwen3-32b",
+ "config_hash": "cf2f33ed5676d2ba",
+ "seed": 20261103,
+ "propagation_type": "structural_add+constraint",
+ "edits": [
+  {
+   "site": "[MDSR | Req. 19 | 번호]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "번호",
+   "new_text": "Req. 19",
+   "op": "insert",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 제목]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "제목",
+   "new_text": "동기화 상태 표시",
+   "op": "insert",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]",
+   "doc": "MDSR",
+   "item": "SI-01",
+   "field": "소프트웨어 기능 요구사항 번호",
+   "new_text": "Req. 1, Req. 3, Req. 4, Req. 5, Req. 7, Req. 10, Req. 19, Req. 100, Req. 108",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-01 | 해당 요구사항]",
+   "doc": "XXCS",
+   "item": "SI-01",
+   "field": "해당 요구사항",
+   "new_text": "Req. 1, Req. 3, Req. 4, Req. 5, Req. 7, Req. 10, Req. 19, Req. 100, Req. 108",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]",
+   "doc": "MDSR",
+   "item": "SI-04",
+   "field": "소프트웨어 기능 요구사항 번호",
+   "new_text": "Req. 13, Req. 18, Req. 19",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-04 | 해당 요구사항]",
+   "doc": "XXCS",
+   "item": "SI-04",
+   "field": "해당 요구사항",
+   "new_text": "Req. 13, Req. 18, Req. 19",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]",
+   "doc": "MDSR",
+   "item": "RA-02",
+   "field": "소프트웨어 기능 요구사항 번호",
+   "new_text": "Req. 7, Req. 13, Req. 19, Req. 100, Req. 102",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | RA-02 | 해당 요구사항]",
+   "doc": "XXCS",
+   "item": "RA-02",
+   "field": "해당 요구사항",
+   "new_text": "Req. 7, Req. 13, Req. 19, Req. 100, Req. 102",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 설명]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "설명",
+   "new_text": "앱은 서버와의 동기화 상태를 화면에 표시하여야 하며, 전송 데이터의 무결성 확인에 실패하면 사용자에게 이를 알려야 한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 목적]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "목적",
+   "new_text": "사용자가 앱과 서버 간의 동기화 상태를 확인할 수 있도록 하며, 데이터 무결성 문제가 발생했을 경우 즉시 사용자에게 알림을 제공하여 보안 및 신뢰성을 확보한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 기준#p1]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "기준#p1",
+   "new_text": "동기화 상태는 사용자 인터페이스에 명확하게 표시되어야 하며, 무결성 확인 실패 시 사용자에게 알림이 발생해야 한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 기준#p2]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "기준#p2",
+   "new_text": "무결성 확인 실패 시, 사용자에게 명확한 오류 메시지가 표시되어야 하며, 해당 상태는 로그에 기록되어야 한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | SI-06 | 체크리스트 적용 여부]",
+   "doc": "XXCS",
+   "item": "SI-06",
+   "field": "체크리스트 적용 여부",
+   "new_text": "N/A",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-06 | 적용 여부]",
+   "doc": "XXCS",
+   "item": "SI-06",
+   "field": "적용 여부",
+   "new_text": "N/A",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-06 | 판정]",
+   "doc": "XXCS",
+   "item": "SI-06",
+   "field": "판정",
+   "new_text": "해당 없음",
+   "op": "modify",
+   "source": "rule"
+  }
+ ],
+ "parse_ok": true,
+ "truncated": false,
+ "error": null,
+ "stop_reason": "no_issues+max_rounds",
+ "changes": [
+  "T3_add",
+  "T2"
+ ],
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 812,
+  "doc_chars": 19715,
+  "doc_tokens": 9857,
+  "n_candidates": 65,
+  "n_relevant": 17,
+  "n_retrieved": 20,
+  "context_tokens": 13117,
+  "llm_calls": 7,
+  "rounds": 5,
+  "tokens_in": 22615,
+  "tokens_out": 2569,
+  "cost_usd": 0.0,
+  "seconds": 927.27
+ },
+ "n_pred": 15,
+ "input_tokens": 22615,
+ "output_tokens": 2569,
+ "n_calls": 7,
+ "exec_errors": 9,
+ "cost_usd": 0.0,
+ "seconds": 927.27,
+ "log_path": "logs/T3_64.json",
+ "rounds": 5,
+ "format_retry": false
+}

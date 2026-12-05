@@ -1,0 +1,17 @@
+{
+ "case_id": "flask_005",
+ "repo": "flask",
+ "sha": "1580aa30cb77c1db119c5c71b88795141d0a5045",
+ "parent": "a40c381ffdc4c28a19a0910c4da8ec54e3ae63cf",
+ "cover": 1.0,
+ "files_changed": [
+  "CONTRIBUTING.rst",
+  "README.rst",
+  "docs/extensiondev.rst"
+ ],
+ "inputs": [
+  "CONTRIBUTING.rst",
+  "README.rst",
+  "docs/extensiondev.rst"
+ ]
+}

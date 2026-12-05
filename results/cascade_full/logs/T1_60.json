@@ -1,0 +1,241 @@
+{
+ "case_id": "T1_60",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 384,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 1,
+   "doc_chars": 10788
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 2613,
+   "candidates": 7,
+   "units": 7,
+   "relevant": 2,
+   "by_kind": {
+    "origin": 2
+   }
+  },
+  "editor": {
+   "context_chars": 1676,
+   "exec_errors": 0,
+   "targets": 2,
+   "structural": 0,
+   "edits": 2
+  }
+ },
+ "llm_calls": 3,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1561,
+   "tokens_out": 283,
+   "seconds": 23.359,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 995,
+   "tokens_out": 151,
+   "seconds": 14.623,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 2393,
+   "tokens_out": 136,
+   "seconds": 12.123,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 4949,
+ "tokens_out": 570,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 4,
+   "real_issues": 4,
+   "by_type": {
+    "V6b": 4
+   },
+   "edits": 2,
+   "exec_errors": 0,
+   "tokens": 2990,
+   "sites": [
+    "[MDSR | Req. 8 | 기준#p1]",
+    "[MDSR | Req. 8 | 설명]"
+   ],
+   "issue_list": [
+    {
+     "type": "V6b",
+     "site": "[MDSR | 3.4 일반적 제한 | 본문#p7]",
+     "detail": "옛 값 24시간과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 7 | 설명]",
+     "detail": "옛 값 24시간과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 7 | 기준#p1]",
+     "detail": "옛 값 24시간과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 105 | 기준#p1]",
+     "detail": "옛 값 24시간과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "issues": 4,
+   "real_issues": 4,
+   "by_type": {
+    "V6b": 4
+   },
+   "edits": 2,
+   "tokens": 5519,
+   "unchanged": true
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_60/input/MDSR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_60/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_60/round0/MDSR.docx",
+  "work/cascade_full/T1_60/final/MDSR.docx"
+ ],
+ "violations": [],
+ "seconds": 50.836,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_60/final",
+  "final_issues": {
+   "V6b": 4
+  },
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | 3.4 일반적 제한 | 본문#p7]"
+    ],
+    "relevant": false,
+    "reason": "24시간은 백업 주기를 나타내며, 수면일기 입력 기한과 관련이 없음"
+   },
+   {
+    "id": 1,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 7 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "24시간은 백업 간격을 나타내며, 수면일기 입력 기한과 관련이 없음"
+   },
+   {
+    "id": 2,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 7 | 기준#p1]"
+    ],
+    "relevant": false,
+    "reason": "24시간은 백업 간격을 나타내며, 수면일기 입력 기한과 관련이 없음"
+   },
+   {
+    "id": 3,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 8 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "수면일기 입력 기한 24시간이 명시되어 있음"
+   },
+   {
+    "id": 4,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 8 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "수면일기 입력 기한 24시간이 명시되어 있음"
+   },
+   {
+    "id": 5,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 105 | 기준#p1]"
+    ],
+    "relevant": false,
+    "reason": "24시간은 백업 주기를 나타내며, 수면일기 입력 기한과 관련이 없음"
+   },
+   {
+    "id": 6,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 105 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "24시간은 백업 간격을 나타내며, 수면일기 입력 기한과 관련이 없음"
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_change",
+ "complexity": {
+  "n_docs": 1,
+  "n_cells": 384,
+  "doc_chars": 10788,
+  "doc_tokens": 5394,
+  "n_candidates": 7,
+  "n_relevant": 2,
+  "n_retrieved": 0,
+  "context_tokens": 2556,
+  "llm_calls": 3,
+  "rounds": 2,
+  "tokens_in": 4949,
+  "tokens_out": 570,
+  "cost_usd": 0.0,
+  "seconds": 50.84
+ }
+}

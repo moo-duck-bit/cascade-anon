@@ -1,0 +1,21 @@
+{
+ "case_id": "httpx_001",
+ "repo": "httpx",
+ "sha": "e284b84bf9365c8c10a681140a72066980e0da9d",
+ "parent": "3462999366e01dcbc1db58ee9634093931bc9dbe",
+ "cover": 0.861,
+ "files_changed": [
+  "docs/advanced.md",
+  "docs/api.md",
+  "docs/compatibility.md",
+  "docs/environment_variables.md",
+  "docs/http2.md"
+ ],
+ "inputs": [
+  "docs/advanced.md",
+  "docs/api.md",
+  "docs/compatibility.md",
+  "docs/environment_variables.md",
+  "docs/http2.md"
+ ]
+}

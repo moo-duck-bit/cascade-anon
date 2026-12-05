@@ -1,0 +1,231 @@
+{
+ "case_id": "T1_47",
+ "config_hash": "31fb367887edac80",
+ "stages": {
+  "graph": {
+   "cells": 547,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 2,
+   "doc_chars": 15802
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 2508,
+   "candidates": 6,
+   "units": 6,
+   "relevant": 5,
+   "by_kind": {
+    "origin": 2,
+    "value": 1,
+    "same_id": 2
+   }
+  },
+  "editor": {
+   "context_chars": 2317,
+   "exec_errors": 0,
+   "targets": 5,
+   "structural": 0,
+   "edits": 5
+  }
+ },
+ "llm_calls": 3,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1475,
+   "tokens_out": 280,
+   "seconds": 26.542,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 1383,
+   "tokens_out": 403,
+   "seconds": 36.309,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 2072,
+   "tokens_out": 438,
+   "seconds": 38.164,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 4930,
+ "tokens_out": 1121,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 1,
+   "real_issues": 1,
+   "by_type": {
+    "V6b": 1
+   },
+   "edits": 5,
+   "exec_errors": 0,
+   "tokens": 3541,
+   "sites": [
+    "[MDDR | Req. 10 | 설계#p1]",
+    "[MDDR | Req. 10 | 설계#p3]",
+    "[MDDR | Req. 8 | 설계#p2]",
+    "[MDSR | Req. 10 | 기준#p1]",
+    "[MDSR | Req. 10 | 설명]"
+   ],
+   "issue_list": [
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 8 | 설명]",
+     "detail": "옛 값 22:00과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 6,
+   "exec_errors": 0,
+   "tokens": 6051,
+   "sites": [
+    "[MDDR | Req. 10 | 설계#p1]",
+    "[MDDR | Req. 10 | 설계#p3]",
+    "[MDDR | Req. 8 | 설계#p2]",
+    "[MDSR | Req. 10 | 기준#p1]",
+    "[MDSR | Req. 10 | 설명]",
+    "[MDSR | Req. 8 | 설명]"
+   ],
+   "issue_list": []
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_47/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T1_47/input/MDDR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_47/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_47/round0/MDSR.docx",
+  "work/cascade_full/T1_47/round0/MDDR.docx",
+  "work/cascade_full/T1_47/round1/MDSR.docx",
+  "work/cascade_full/T1_47/round1/MDDR.docx",
+  "work/cascade_full/T1_47/final/MDSR.docx",
+  "work/cascade_full/T1_47/final/MDDR.docx"
+ ],
+ "violations": [],
+ "seconds": 101.808,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_47/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 8 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "수면일기의 기본값은 수면 제한 요법과 관련이 없으며, 바뀌는 사실과 무관하다."
+   },
+   {
+    "id": 1,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 10 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "바뀌는 사실인 '수면 제한 요법 기본 취침 시간'의 값인 22시가 포함되어 있다."
+   },
+   {
+    "id": 2,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 10 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "바뀌는 사실인 '수면 제한 요법 기본 취침 시간'의 값인 22:00이 포함되어 있다."
+   },
+   {
+    "id": 3,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 8 | 설계#p2]"
+    ],
+    "relevant": true,
+    "reason": "바뀌는 사실인 '수면 제한 요법 기본 취침 시간'의 값인 22시가 포함되어 있다."
+   },
+   {
+    "id": 4,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 10 | 설계#p1]"
+    ],
+    "relevant": true,
+    "reason": "바뀌는 사실인 '수면 제한 요법 기본 취침 시간'의 값인 22:00이 포함되어 있다."
+   },
+   {
+    "id": 5,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 10 | 설계#p3]"
+    ],
+    "relevant": true,
+    "reason": "바뀌는 사실인 '수면 제한 요법 기본 취침 시간'의 값인 22시가 포함되어 있다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 547,
+  "doc_chars": 15802,
+  "doc_tokens": 7901,
+  "n_candidates": 6,
+  "n_relevant": 5,
+  "n_retrieved": 0,
+  "context_tokens": 2858,
+  "llm_calls": 3,
+  "rounds": 2,
+  "tokens_in": 4930,
+  "tokens_out": 1121,
+  "cost_usd": 0.0,
+  "seconds": 101.81
+ }
+}

@@ -1,0 +1,455 @@
+{
+ "case_id": "T3_48",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 975,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 3,
+   "doc_chars": 24729
+  },
+  "retrieval": {
+   "calls": 1,
+   "chunks": 10,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "각성 횟수 기록 사용자는 밤중에 깬 횟수를 기록할 수 있어야 하며, 앱은 깬 시점마다 기기 시각 기준의 타임스탬프를 저장하여야 한다.",
+   "clause_ids": [
+    "첨부3-UC-06-시험방법",
+    "첨부3-UC-06-세부요구사항",
+    "첨부3-UC-06-시험기준",
+    "첨부3-IA-07-세부요구사항",
+    "첨부3-UC-04-세부요구사항",
+    "첨부3-UC-07-세부요구사항",
+    "첨부3-UC-04-시험기준",
+    "첨부3-UC-07-시험기준",
+    "첨부3-IA-08-시험기준",
+    "첨부3-p70-c1"
+   ]
+  },
+  "locator": {
+   "context_chars": 11254,
+   "candidates": 64,
+   "units": 27,
+   "relevant": 14,
+   "by_kind": {
+    "insert": 10,
+    "link": 4
+   }
+  },
+  "editor": {
+   "context_chars": 5126,
+   "exec_errors": 0,
+   "targets": 7,
+   "structural": 7,
+   "edits": 14
+  }
+ },
+ "llm_calls": 2,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 6906,
+   "tokens_out": 1380,
+   "seconds": 143.531,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 3207,
+   "tokens_out": 422,
+   "seconds": 41.543,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 10113,
+ "tokens_out": 1802,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 14,
+   "exec_errors": 0,
+   "tokens": 11915,
+   "sites": [
+    "[MDDR | Req. 19 | 번호]",
+    "[MDDR | Req. 19 | 설계#p1]",
+    "[MDDR | Req. 19 | 설계#p2]",
+    "[MDDR | Req. 19 | 설계#p3]",
+    "[MDSR | Req. 19 | 기준#p1]",
+    "[MDSR | Req. 19 | 기준#p2]",
+    "[MDSR | Req. 19 | 목적]",
+    "[MDSR | Req. 19 | 번호]",
+    "[MDSR | Req. 19 | 설명]",
+    "[MDSR | Req. 19 | 제목]",
+    "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]",
+    "[XXCS | UC-04 | 해당 요구사항]",
+    "[XXCS | UC-06 | 해당 요구사항]"
+   ],
+   "issue_list": []
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T3_48/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T3_48/input/MDDR.docx",
+  "data/sleepcoach_v0.3.1/cases/T3_48/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T3_48/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T3_48/round0/MDSR.docx",
+  "work/cascade_full/T3_48/round0/MDDR.docx",
+  "work/cascade_full/T3_48/round0/XXCS.docx",
+  "work/cascade_full/T3_48/final/MDSR.docx",
+  "work/cascade_full/T3_48/final/MDDR.docx",
+  "work/cascade_full/T3_48/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 186.611,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T3_48/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "link",
+    "sec": "IA-01",
+    "sites": [
+     "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "사용자 식별 및 인증은 로그인과 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 1,
+    "kind": "link",
+    "sec": "IA-02",
+    "sites": [
+     "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-02 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "계정 관리는 사용자 계정 생성 및 관리와 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 2,
+    "kind": "link",
+    "sec": "IA-03",
+    "sites": [
+     "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "식별정보 관리는 사용자 식별 정보와 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 3,
+    "kind": "link",
+    "sec": "IA-04",
+    "sites": [
+     "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-04 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "인증정보 관리는 인증 관련 정보와 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 4,
+    "kind": "link",
+    "sec": "IA-05",
+    "sites": [
+     "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-05 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "비밀번호 강도 설정은 비밀번호 정책과 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 5,
+    "kind": "link",
+    "sec": "IA-06",
+    "sites": [
+     "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-06 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "인증정보 피드백은 인증 시도 결과와 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 6,
+    "kind": "link",
+    "sec": "IA-07",
+    "sites": [
+     "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-07 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "연속 로그인 실패 제한은 로그인 보안과 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 7,
+    "kind": "link",
+    "sec": "IA-08",
+    "sites": [
+     "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-08 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "시스템 사용 알림 메시지는 사용자 알림과 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 8,
+    "kind": "link",
+    "sec": "UC-01",
+    "sites": [
+     "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "권한 부여는 사용자 권한 설정과 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 9,
+    "kind": "link",
+    "sec": "UC-03",
+    "sites": [
+     "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "세션 잠금은 세션 관리와 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 10,
+    "kind": "link",
+    "sec": "UC-04",
+    "sites": [
+     "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-04 | 해당 요구사항]"
+    ],
+    "relevant": true,
+    "reason": "감사기록 생성은 각성 횟수 기록 시 타임스탬프를 포함한 이벤트 기록과 관련이 있음"
+   },
+   {
+    "id": 11,
+    "kind": "link",
+    "sec": "UC-05",
+    "sites": [
+     "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-05 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "감사 처리 실패 대응은 감사 시스템의 오류 처리와 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 12,
+    "kind": "link",
+    "sec": "UC-06",
+    "sites": [
+     "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-06 | 해당 요구사항]"
+    ],
+    "relevant": true,
+    "reason": "타임스탬프 생성은 각성 횟수 기록 시 기기 시각 기준으로 저장하는 요구사항과 직접 관련됨"
+   },
+   {
+    "id": 13,
+    "kind": "link",
+    "sec": "SI-01",
+    "sites": [
+     "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "통신 무결성 보장은 데이터 전송과 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 14,
+    "kind": "link",
+    "sec": "SI-02",
+    "sites": [
+     "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-02 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "악성코드 보호는 시스템 보안과 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 15,
+    "kind": "link",
+    "sec": "SI-03",
+    "sites": [
+     "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "보안 기능 검증은 시스템 전체 보안 검증과 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 16,
+    "kind": "link",
+    "sec": "SI-04",
+    "sites": [
+     "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-04 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "무결성 점검은 데이터 무결성과 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 17,
+    "kind": "link",
+    "sec": "SI-05",
+    "sites": [
+     "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-05 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "입력값 검증은 사용자 입력 검증과 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 18,
+    "kind": "link",
+    "sec": "SI-06",
+    "sites": [
+     "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-06 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "오류 시 상태 유지와 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 19,
+    "kind": "link",
+    "sec": "SI-07",
+    "sites": [
+     "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-07 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "오류 처리는 시스템 오류 대응과 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 20,
+    "kind": "link",
+    "sec": "DC-01",
+    "sites": [
+     "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | DC-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "정보 기밀성 보장은 데이터 암호화와 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 21,
+    "kind": "link",
+    "sec": "DC-03",
+    "sites": [
+     "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | DC-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "안전한 암호화 사용은 암호화 기술과 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 22,
+    "kind": "link",
+    "sec": "TRE-01",
+    "sites": [
+     "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | TRE-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "감사로그 접근 제한은 감사로그 보호와 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 23,
+    "kind": "link",
+    "sec": "RA-01",
+    "sites": [
+     "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "서비스 거부 방지는 시스템 공격 방어와 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 24,
+    "kind": "link",
+    "sec": "RA-02",
+    "sites": [
+     "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-02 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "의료기기 백업은 데이터 백업과 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 25,
+    "kind": "link",
+    "sec": "RA-03",
+    "sites": [
+     "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "의료기기 복구 및 재구성은 시스템 복구와 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   },
+   {
+    "id": 26,
+    "kind": "link",
+    "sec": "RA-04",
+    "sites": [
+     "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-04 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "네트워크 및 보안 구성 설정은 네트워크 보안과 관련된 항목이며, 각성 횟수 기록과 직접적인 관련이 없음"
+   }
+  ],
+  "anchors": {
+   "MDSR": "Req. 18",
+   "MDDR": "Req. 18"
+  },
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 3,
+  "n_cells": 975,
+  "doc_chars": 24729,
+  "doc_tokens": 12364,
+  "n_candidates": 64,
+  "n_relevant": 14,
+  "n_retrieved": 10,
+  "context_tokens": 10113,
+  "llm_calls": 2,
+  "rounds": 1,
+  "tokens_in": 10113,
+  "tokens_out": 1802,
+  "cost_usd": 0.0,
+  "seconds": 186.61
+ }
+}

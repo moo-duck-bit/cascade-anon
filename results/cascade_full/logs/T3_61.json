@@ -1,0 +1,1117 @@
+{
+ "case_id": "T3_61",
+ "config_hash": "31fb367887edac80",
+ "stages": {
+  "graph": {
+   "cells": 547,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 2,
+   "doc_chars": 15802
+  },
+  "retrieval": {
+   "calls": 2,
+   "chunks": 10
+  },
+  "locator": {
+   "context_chars": 15251,
+   "candidates": 47,
+   "units": 37,
+   "relevant": 20
+  },
+  "editor": {
+   "context_chars": 8076,
+   "exec_errors": 0,
+   "targets": 17,
+   "structural": 3,
+   "edits": 20
+  }
+ },
+ "llm_calls": 6,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 7306,
+   "tokens_out": 897,
+   "seconds": 96.512,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 3381,
+   "tokens_out": 501,
+   "seconds": 49.031,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 3909,
+   "tokens_out": 29,
+   "seconds": 3.054,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1945,
+   "tokens_out": 574,
+   "seconds": 49.68,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 1556,
+   "tokens_out": 744,
+   "seconds": 57.998,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 2416,
+   "tokens_out": 678,
+   "seconds": 53.927,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 20513,
+ "tokens_out": 3423,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 1,
+   "real_issues": 1,
+   "by_type": {
+    "V3": 1
+   },
+   "edits": 10,
+   "exec_errors": 0,
+   "tokens": 12085,
+   "sites": [
+    "[MDDR | Req. 19 | 번호]",
+    "[MDDR | Req. 19 | 설계#p1]",
+    "[MDDR | Req. 19 | 설계#p2]",
+    "[MDDR | Req. 19 | 설계#p3]",
+    "[MDSR | Req. 19 | 기준#p1]",
+    "[MDSR | Req. 19 | 기준#p2]",
+    "[MDSR | Req. 19 | 목적]",
+    "[MDSR | Req. 19 | 번호]",
+    "[MDSR | Req. 19 | 설명]",
+    "[MDSR | Req. 19 | 제목]"
+   ],
+   "issue_list": [
+    {
+     "type": "V3",
+     "site": "[MDSR | Req. 19 | 번호]",
+     "detail": "새 Req. 19이(가) 어느 연결 칸에도 없음"
+    }
+   ],
+   "part": 0
+  },
+  {
+   "round": 1,
+   "issues": 1,
+   "real_issues": 1,
+   "by_type": {
+    "V3": 1
+   },
+   "edits": 10,
+   "tokens": 16023,
+   "unchanged": true,
+   "part": 0
+  },
+  {
+   "round": 0,
+   "issues": 3,
+   "real_issues": 3,
+   "by_type": {
+    "V6": 3
+   },
+   "edits": 10,
+   "exec_errors": 0,
+   "tokens": 20842,
+   "sites": [
+    "[MDDR | Req. 100 | 설계#p1]",
+    "[MDDR | Req. 100 | 설계#p3]",
+    "[MDDR | Req. 101 | 설계#p1]",
+    "[MDDR | Req. 101 | 설계#p2]",
+    "[MDDR | Req. 101 | 설계#p3]",
+    "[MDSR | Req. 100 | 기준#p1]",
+    "[MDSR | Req. 100 | 설명]",
+    "[MDSR | Req. 101 | 기준#p1]",
+    "[MDSR | Req. 101 | 기준#p2]",
+    "[MDSR | Req. 101 | 설명]"
+   ],
+   "issue_list": [
+    {
+     "type": "V6",
+     "site": "[MDSR | Req. 101 | 설명]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 120분이(가) 없음"
+    },
+    {
+     "type": "V6",
+     "site": "[MDDR | Req. 100 | 설계#p1]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 120분이(가) 없음"
+    },
+    {
+     "type": "V6",
+     "site": "[MDDR | Req. 101 | 설계#p2]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 120분이(가) 없음"
+    }
+   ],
+   "part": 1
+  },
+  {
+   "round": 1,
+   "issues": 3,
+   "real_issues": 3,
+   "by_type": {
+    "V6": 3
+   },
+   "edits": 10,
+   "tokens": 23936,
+   "unchanged": true,
+   "part": 1
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T3_61/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T3_61/input/MDDR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T3_61/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T3_61/part0/round0/MDSR.docx",
+  "work/cascade_full/T3_61/part0/round0/MDDR.docx",
+  "work/cascade_full/T3_61/part1/round0/MDSR.docx",
+  "work/cascade_full/T3_61/part1/round0/MDDR.docx",
+  "work/cascade_full/T3_61/final/MDSR.docx",
+  "work/cascade_full/T3_61/final/MDDR.docx"
+ ],
+ "violations": [],
+ "seconds": 311.205,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T3_61/final",
+  "final_issues": {
+   "V3": 1,
+   "V6": 3
+  },
+  "structural_deficit": 1,
+  "consistency_regression": 3
+ },
+ "parts": [
+  {
+   "kind": "T3_add",
+   "stop_reason": "no_change",
+   "stages": {
+    "retrieval": {
+     "calls": 1,
+     "chunks": 10,
+     "retriever": "hybrid",
+     "k": 10,
+     "query": "어두운 화면 안내 앱은 취침 전 시간대에 어두운 화면 모드를 안내하여야 하며, 기기의 화면 설정을 읽지 못하면 미리 정한 기본 화면 상태로 표시하여야 한다.",
+     "clause_ids": [
+      "첨부3-SI-06-세부요구사항",
+      "첨부3-SI-06-시험기준",
+      "첨부3-SI-06-시험방법",
+      "첨부3-IA-08-시험기준",
+      "첨부3-RA-03-시험기준",
+      "첨부3-UC-03-시험기준",
+      "첨부3-IA-07-시험기준",
+      "첨부3-UC-02-시험기준",
+      "첨부3-IA-07-세부요구사항",
+      "첨부3-SI-11-세부요구사항"
+     ]
+    },
+    "locator": {
+     "context_chars": 11970,
+     "candidates": 37,
+     "units": 27,
+     "relevant": 10,
+     "by_kind": {
+      "insert": 10
+     }
+    },
+    "editor": {
+     "context_chars": 5495,
+     "exec_errors": 0,
+     "targets": 7,
+     "structural": 3,
+     "edits": 10
+    }
+   },
+   "judgments": [
+    {
+     "id": 0,
+     "kind": "link",
+     "sec": "IA-01",
+     "sites": [
+      "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 사용자 식별 및 인증과 직접 관련되지 않음"
+    },
+    {
+     "id": 1,
+     "kind": "link",
+     "sec": "IA-02",
+     "sites": [
+      "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 계정 관리와 직접 관련되지 않음"
+    },
+    {
+     "id": 2,
+     "kind": "link",
+     "sec": "IA-03",
+     "sites": [
+      "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 식별정보 관리와 직접 관련되지 않음"
+    },
+    {
+     "id": 3,
+     "kind": "link",
+     "sec": "IA-04",
+     "sites": [
+      "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 인증정보 관리와 직접 관련되지 않음"
+    },
+    {
+     "id": 4,
+     "kind": "link",
+     "sec": "IA-05",
+     "sites": [
+      "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 비밀번호 강도 설정과 직접 관련되지 않음"
+    },
+    {
+     "id": 5,
+     "kind": "link",
+     "sec": "IA-06",
+     "sites": [
+      "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 인증정보에 대한 피드백과 직접 관련되지 않음"
+    },
+    {
+     "id": 6,
+     "kind": "link",
+     "sec": "IA-07",
+     "sites": [
+      "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 로그인 시도 실패 제한과 직접 관련되지 않음"
+    },
+    {
+     "id": 7,
+     "kind": "link",
+     "sec": "IA-08",
+     "sites": [
+      "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 시스템 사용 알림 메시지와 직접 관련되지 않음"
+    },
+    {
+     "id": 8,
+     "kind": "link",
+     "sec": "UC-01",
+     "sites": [
+      "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 권한 부여와 직접 관련되지 않음"
+    },
+    {
+     "id": 9,
+     "kind": "link",
+     "sec": "UC-03",
+     "sites": [
+      "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 세션 잠금과 직접 관련되지 않음"
+    },
+    {
+     "id": 10,
+     "kind": "link",
+     "sec": "UC-04",
+     "sites": [
+      "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 감사기록 생성과 직접 관련되지 않음"
+    },
+    {
+     "id": 11,
+     "kind": "link",
+     "sec": "UC-05",
+     "sites": [
+      "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 감사 처리 실패 대응과 직접 관련되지 않음"
+    },
+    {
+     "id": 12,
+     "kind": "link",
+     "sec": "UC-06",
+     "sites": [
+      "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 타임스탬프와 직접 관련되지 않음"
+    },
+    {
+     "id": 13,
+     "kind": "link",
+     "sec": "SI-01",
+     "sites": [
+      "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 통신 무결성과 직접 관련되지 않음"
+    },
+    {
+     "id": 14,
+     "kind": "link",
+     "sec": "SI-02",
+     "sites": [
+      "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 악성코드 보호와 직접 관련되지 않음"
+    },
+    {
+     "id": 15,
+     "kind": "link",
+     "sec": "SI-03",
+     "sites": [
+      "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 보안 기능 검증과 직접 관련되지 않음"
+    },
+    {
+     "id": 16,
+     "kind": "link",
+     "sec": "SI-04",
+     "sites": [
+      "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 소프트웨어 무결성 점검과 직접 관련되지 않음"
+    },
+    {
+     "id": 17,
+     "kind": "link",
+     "sec": "SI-05",
+     "sites": [
+      "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 입력값 검증과 직접 관련되지 않음"
+    },
+    {
+     "id": 18,
+     "kind": "link",
+     "sec": "SI-06",
+     "sites": [
+      "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 오류 시 사전 결정된 상태로 출력과 직접 관련되지 않음"
+    },
+    {
+     "id": 19,
+     "kind": "link",
+     "sec": "SI-07",
+     "sites": [
+      "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 오류 처리와 직접 관련되지 않음"
+    },
+    {
+     "id": 20,
+     "kind": "link",
+     "sec": "DC-01",
+     "sites": [
+      "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 정보 기밀성과 직접 관련되지 않음"
+    },
+    {
+     "id": 21,
+     "kind": "link",
+     "sec": "DC-03",
+     "sites": [
+      "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 암호화 사용과 직접 관련되지 않음"
+    },
+    {
+     "id": 22,
+     "kind": "link",
+     "sec": "TRE-01",
+     "sites": [
+      "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 감사로그 접근 제한과 직접 관련되지 않음"
+    },
+    {
+     "id": 23,
+     "kind": "link",
+     "sec": "RA-01",
+     "sites": [
+      "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 서비스 거부 방지와 직접 관련되지 않음"
+    },
+    {
+     "id": 24,
+     "kind": "link",
+     "sec": "RA-02",
+     "sites": [
+      "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 의료기기 백업과 직접 관련되지 않음"
+    },
+    {
+     "id": 25,
+     "kind": "link",
+     "sec": "RA-03",
+     "sites": [
+      "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 복구 및 재구성과 직접 관련되지 않음"
+    },
+    {
+     "id": 26,
+     "kind": "link",
+     "sec": "RA-04",
+     "sites": [
+      "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "새 요구사항은 네트워크 및 보안 구성 설정과 직접 관련되지 않음"
+    }
+   ],
+   "anchors": {
+    "MDSR": "Req. 18",
+    "MDDR": "Req. 18"
+   },
+   "rule_info": {}
+  },
+  {
+   "kind": "T1",
+   "stop_reason": "no_change",
+   "stages": {
+    "retrieval": {
+     "calls": 1,
+     "chunks": 0,
+     "retriever": "hybrid",
+     "k": 10,
+     "query": "",
+     "clause_ids": []
+    },
+    "locator": {
+     "context_chars": 3281,
+     "candidates": 10,
+     "units": 10,
+     "relevant": 10,
+     "by_kind": {
+      "value": 4,
+      "origin": 3,
+      "same_id": 3
+     }
+    },
+    "editor": {
+     "context_chars": 2581,
+     "exec_errors": 0,
+     "targets": 10,
+     "structural": 0,
+     "edits": 10
+    }
+   },
+   "judgments": [
+    {
+     "id": 0,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 100 | 설명]"
+     ],
+     "relevant": true,
+     "reason": "동기화 주기 60분이 서술되어 있으며, 변경 요청의 바뀌는 사실과 동일하다."
+    },
+    {
+     "id": 1,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 100 | 기준#p1]"
+     ],
+     "relevant": true,
+     "reason": "동기화 주기 60 분이 명시되어 있으며, 변경 요청의 바뀌는 사실과 동일하다."
+    },
+    {
+     "id": 2,
+     "kind": "origin",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 101 | 기준#p1]"
+     ],
+     "relevant": true,
+     "reason": "의료진 대시보드의 동기화 주기 60분이 명시되어 있으며, 변경 요청의 바뀌는 사실과 동일하다."
+    },
+    {
+     "id": 3,
+     "kind": "origin",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 101 | 기준#p2]"
+     ],
+     "relevant": true,
+     "reason": "의료진 대시보드의 동기화 주기 60 분이 명시되어 있으며, 변경 요청의 바뀌는 사실과 동일하다."
+    },
+    {
+     "id": 4,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDDR | Req. 100 | 설계#p3]"
+     ],
+     "relevant": true,
+     "reason": "동기화 실패 시 60분 이후 재시도가 명시되어 있으며, 변경 요청의 바뀌는 사실과 관련이 있다."
+    },
+    {
+     "id": 5,
+     "kind": "same_id",
+     "sec": "",
+     "sites": [
+      "[MDDR | Req. 101 | 설계#p1]"
+     ],
+     "relevant": true,
+     "reason": "의료진 대시보드의 동기화 주기 60 분이 명시되어 있으며, 변경 요청의 바뀌는 사실과 동일하다."
+    },
+    {
+     "id": 6,
+     "kind": "same_id",
+     "sec": "",
+     "sites": [
+      "[MDDR | Req. 101 | 설계#p3]"
+     ],
+     "relevant": true,
+     "reason": "의료진 대시보드의 동기화 주기 60분이 명시되어 있으며, 변경 요청의 바뀌는 사실과 동일하다."
+    },
+    {
+     "id": 7,
+     "kind": "origin",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 101 | 설명]"
+     ],
+     "relevant": true,
+     "reason": "의료진 대시보드의 동기화 주기 1시간(60분)이 명시되어 있으며, 변경 요청의 바뀌는 사실과 동일하다."
+    },
+    {
+     "id": 8,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDDR | Req. 100 | 설계#p1]"
+     ],
+     "relevant": true,
+     "reason": "서버와 클라이언트 간 동기화 주기 1시간(60분)이 명시되어 있으며, 변경 요청의 바뀌는 사실과 동일하다."
+    },
+    {
+     "id": 9,
+     "kind": "same_id",
+     "sec": "",
+     "sites": [
+      "[MDDR | Req. 101 | 설계#p2]"
+     ],
+     "relevant": true,
+     "reason": "의료진 대시보드의 데이터 조회 주기 1시간(60분)이 명시되어 있으며, 변경 요청의 바뀌는 사실과 동일하다."
+    }
+   ],
+   "anchors": {},
+   "rule_info": {}
+  }
+ ],
+ "merge": {
+  "conflicts": []
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "link",
+    "sec": "IA-01",
+    "sites": [
+     "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 사용자 식별 및 인증과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 1,
+    "kind": "link",
+    "sec": "IA-02",
+    "sites": [
+     "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 계정 관리와 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 2,
+    "kind": "link",
+    "sec": "IA-03",
+    "sites": [
+     "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 식별정보 관리와 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 3,
+    "kind": "link",
+    "sec": "IA-04",
+    "sites": [
+     "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 인증정보 관리와 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 4,
+    "kind": "link",
+    "sec": "IA-05",
+    "sites": [
+     "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 비밀번호 강도 설정과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 5,
+    "kind": "link",
+    "sec": "IA-06",
+    "sites": [
+     "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 인증정보에 대한 피드백과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 6,
+    "kind": "link",
+    "sec": "IA-07",
+    "sites": [
+     "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 로그인 시도 실패 제한과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 7,
+    "kind": "link",
+    "sec": "IA-08",
+    "sites": [
+     "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 시스템 사용 알림 메시지와 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 8,
+    "kind": "link",
+    "sec": "UC-01",
+    "sites": [
+     "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 권한 부여와 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 9,
+    "kind": "link",
+    "sec": "UC-03",
+    "sites": [
+     "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 세션 잠금과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 10,
+    "kind": "link",
+    "sec": "UC-04",
+    "sites": [
+     "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 감사기록 생성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 11,
+    "kind": "link",
+    "sec": "UC-05",
+    "sites": [
+     "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 감사 처리 실패 대응과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 12,
+    "kind": "link",
+    "sec": "UC-06",
+    "sites": [
+     "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 타임스탬프와 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 13,
+    "kind": "link",
+    "sec": "SI-01",
+    "sites": [
+     "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 통신 무결성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 14,
+    "kind": "link",
+    "sec": "SI-02",
+    "sites": [
+     "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 악성코드 보호와 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 15,
+    "kind": "link",
+    "sec": "SI-03",
+    "sites": [
+     "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 보안 기능 검증과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 16,
+    "kind": "link",
+    "sec": "SI-04",
+    "sites": [
+     "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 소프트웨어 무결성 점검과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 17,
+    "kind": "link",
+    "sec": "SI-05",
+    "sites": [
+     "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 입력값 검증과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 18,
+    "kind": "link",
+    "sec": "SI-06",
+    "sites": [
+     "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 오류 시 사전 결정된 상태로 출력과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 19,
+    "kind": "link",
+    "sec": "SI-07",
+    "sites": [
+     "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 오류 처리와 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 20,
+    "kind": "link",
+    "sec": "DC-01",
+    "sites": [
+     "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 정보 기밀성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 21,
+    "kind": "link",
+    "sec": "DC-03",
+    "sites": [
+     "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 암호화 사용과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 22,
+    "kind": "link",
+    "sec": "TRE-01",
+    "sites": [
+     "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 감사로그 접근 제한과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 23,
+    "kind": "link",
+    "sec": "RA-01",
+    "sites": [
+     "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 서비스 거부 방지와 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 24,
+    "kind": "link",
+    "sec": "RA-02",
+    "sites": [
+     "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 의료기기 백업과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 25,
+    "kind": "link",
+    "sec": "RA-03",
+    "sites": [
+     "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 복구 및 재구성과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 26,
+    "kind": "link",
+    "sec": "RA-04",
+    "sites": [
+     "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "새 요구사항은 네트워크 및 보안 구성 설정과 직접 관련되지 않음",
+    "part": 0
+   },
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 100 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "동기화 주기 60분이 서술되어 있으며, 변경 요청의 바뀌는 사실과 동일하다.",
+    "part": 1
+   },
+   {
+    "id": 1,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 100 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "동기화 주기 60 분이 명시되어 있으며, 변경 요청의 바뀌는 사실과 동일하다.",
+    "part": 1
+   },
+   {
+    "id": 2,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 101 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드의 동기화 주기 60분이 명시되어 있으며, 변경 요청의 바뀌는 사실과 동일하다.",
+    "part": 1
+   },
+   {
+    "id": 3,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 101 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드의 동기화 주기 60 분이 명시되어 있으며, 변경 요청의 바뀌는 사실과 동일하다.",
+    "part": 1
+   },
+   {
+    "id": 4,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 100 | 설계#p3]"
+    ],
+    "relevant": true,
+    "reason": "동기화 실패 시 60분 이후 재시도가 명시되어 있으며, 변경 요청의 바뀌는 사실과 관련이 있다.",
+    "part": 1
+   },
+   {
+    "id": 5,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 101 | 설계#p1]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드의 동기화 주기 60 분이 명시되어 있으며, 변경 요청의 바뀌는 사실과 동일하다.",
+    "part": 1
+   },
+   {
+    "id": 6,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 101 | 설계#p3]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드의 동기화 주기 60분이 명시되어 있으며, 변경 요청의 바뀌는 사실과 동일하다.",
+    "part": 1
+   },
+   {
+    "id": 7,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 101 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드의 동기화 주기 1시간(60분)이 명시되어 있으며, 변경 요청의 바뀌는 사실과 동일하다.",
+    "part": 1
+   },
+   {
+    "id": 8,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 100 | 설계#p1]"
+    ],
+    "relevant": true,
+    "reason": "서버와 클라이언트 간 동기화 주기 1시간(60분)이 명시되어 있으며, 변경 요청의 바뀌는 사실과 동일하다.",
+    "part": 1
+   },
+   {
+    "id": 9,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 101 | 설계#p2]"
+    ],
+    "relevant": true,
+    "reason": "의료진 대시보드의 데이터 조회 주기 1시간(60분)이 명시되어 있으며, 변경 요청의 바뀌는 사실과 동일하다.",
+    "part": 1
+   }
+  ],
+  "anchors": {
+   "MDSR": "Req. 18",
+   "MDDR": "Req. 18"
+  },
+  "rule_info": {}
+ },
+ "stop_reason": "no_change",
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 547,
+  "doc_chars": 15802,
+  "doc_tokens": 7901,
+  "n_candidates": 47,
+  "n_relevant": 20,
+  "n_retrieved": 10,
+  "context_tokens": 14188,
+  "llm_calls": 6,
+  "rounds": 4,
+  "tokens_in": 20513,
+  "tokens_out": 3423,
+  "cost_usd": 0.0,
+  "seconds": 311.2
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "case_id": "T3_68",
+ "case_type": "T3",
+ "method": "cascade_full",
+ "model": "qwen3-32b",
+ "config_hash": "cf2f33ed5676d2ba",
+ "seed": 20261103,
+ "propagation_type": "structural_add+constraint",
+ "edits": [
+  {
+   "site": "[MDSR | Req. 19 | 번호]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "번호",
+   "new_text": "Req. 19",
+   "op": "insert",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 제목]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "제목",
+   "new_text": "연속 기록 표시",
+   "op": "insert",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]",
+   "doc": "MDSR",
+   "item": "UC-06",
+   "field": "소프트웨어 기능 요구사항 번호",
+   "new_text": "Req. 3, Req. 6, Req. 8, Req. 19, Req. 106",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | UC-06 | 해당 요구사항]",
+   "doc": "XXCS",
+   "item": "UC-06",
+   "field": "해당 요구사항",
+   "new_text": "Req. 3, Req. 6, Req. 8, Req. 19, Req. 106",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]",
+   "doc": "MDSR",
+   "item": "SI-05",
+   "field": "소프트웨어 기능 요구사항 번호",
+   "new_text": "Req. 1, Req. 8, Req. 10, Req. 13, Req. 14, Req. 19, Req. 106",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-05 | 해당 요구사항]",
+   "doc": "XXCS",
+   "item": "SI-05",
+   "field": "해당 요구사항",
+   "new_text": "Req. 1, Req. 8, Req. 10, Req. 13, Req. 14, Req. 19, Req. 106",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 설명]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "설명",
+   "new_text": "앱은 사용자가 수면일기를 연속으로 기록한 일수를 표시하여야 한다. 연속 일수는 각 기록에 저장된 타임스탬프를 기준으로 계산되어야 한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 목적]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "목적",
+   "new_text": "사용자의 수면일기 기록 일관성을 시각화하여 사용자의 참여도와 지속성을 촉진한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 기준#p1]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "기준#p1",
+   "new_text": "사용자가 수면일기를 연속으로 기록한 일수가 앱 상에서 정확히 표시되었음을 확인함",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 기준#p2]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "기준#p2",
+   "new_text": "연속 기록 일수는 각 기록에 저장된 타임스탬프를 기준으로 정확히 계산되었음을 확인함",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDDR | Req. 19 | 설계#p1]",
+   "doc": "MDDR",
+   "item": "Req. 19",
+   "field": "설계#p1",
+   "new_text": "• 수면일기 기록의 타임스탬프를 기준으로 연속 기록 일수를 계산하는 알고리즘을 구현한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDDR | Req. 19 | 설계#p2]",
+   "doc": "MDDR",
+   "item": "Req. 19",
+   "field": "설계#p2",
+   "new_text": "• 사용자 인터페이스에 연속 기록 일수를 시각적으로 표시하는 UI 요소를 구현한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDDR | Req. 19 | 설계#p3]",
+   "doc": "MDDR",
+   "item": "Req. 19",
+   "field": "설계#p3",
+   "new_text": "• 타임스탬프의 정확성과 일관성을 보장하기 위해 NTP 서버와 동기화된 시간을 사용한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | SI-06 | 체크리스트 적용 여부]",
+   "doc": "XXCS",
+   "item": "SI-06",
+   "field": "체크리스트 적용 여부",
+   "new_text": "N/A",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-06 | 적용 여부]",
+   "doc": "XXCS",
+   "item": "SI-06",
+   "field": "적용 여부",
+   "new_text": "N/A",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | SI-06 | 판정]",
+   "doc": "XXCS",
+   "item": "SI-06",
+   "field": "판정",
+   "new_text": "해당 없음",
+   "op": "modify",
+   "source": "rule"
+  }
+ ],
+ "parse_ok": true,
+ "truncated": false,
+ "error": null,
+ "stop_reason": "no_issues+max_rounds",
+ "changes": [
+  "T3_add",
+  "T2"
+ ],
+ "complexity": {
+  "n_docs": 3,
+  "n_cells": 975,
+  "doc_chars": 24729,
+  "doc_tokens": 12364,
+  "n_candidates": 69,
+  "n_relevant": 19,
+  "n_retrieved": 20,
+  "context_tokens": 13041,
+  "llm_calls": 6,
+  "rounds": 4,
+  "tokens_in": 18062,
+  "tokens_out": 2714,
+  "cost_usd": 0.0,
+  "seconds": 766.56
+ },
+ "n_pred": 16,
+ "input_tokens": 18062,
+ "output_tokens": 2714,
+ "n_calls": 6,
+ "exec_errors": 4,
+ "cost_usd": 0.0,
+ "seconds": 766.56,
+ "log_path": "logs/T3_68.json",
+ "rounds": 4,
+ "format_retry": false
+}

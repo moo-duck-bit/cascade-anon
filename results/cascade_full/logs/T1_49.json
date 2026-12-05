@@ -1,0 +1,282 @@
+{
+ "case_id": "T1_49",
+ "config_hash": "31fb367887edac80",
+ "stages": {
+  "graph": {
+   "cells": 384,
+   "trace_edges": 94,
+   "value_keys": 35,
+   "n_docs": 1,
+   "doc_chars": 10788
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 2567,
+   "candidates": 7,
+   "units": 7,
+   "relevant": 5,
+   "by_kind": {
+    "value": 3,
+    "origin": 2
+   }
+  },
+  "editor": {
+   "context_chars": 2907,
+   "exec_errors": 0,
+   "targets": 5,
+   "structural": 0,
+   "edits": 5
+  }
+ },
+ "llm_calls": 4,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1534,
+   "tokens_out": 283,
+   "seconds": 24.743,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 1798,
+   "tokens_out": 390,
+   "seconds": 34.022,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 2553,
+   "tokens_out": 355,
+   "seconds": 32.953,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r2",
+   "calls": 1,
+   "tokens_in": 2516,
+   "tokens_out": 355,
+   "seconds": 40.494,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 8401,
+ "tokens_out": 1383,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 3,
+   "real_issues": 3,
+   "by_type": {
+    "V6": 1,
+    "V6b": 2
+   },
+   "edits": 5,
+   "exec_errors": 0,
+   "tokens": 4005,
+   "sites": [
+    "[MDSR | 3.4 일반적 제한 | 본문#p7]",
+    "[MDSR | Req. 105 | 기준#p1]",
+    "[MDSR | Req. 105 | 설명]",
+    "[MDSR | Req. 7 | 기준#p1]",
+    "[MDSR | Req. 7 | 설명]"
+   ],
+   "issue_list": [
+    {
+     "type": "V6",
+     "site": "[MDSR | Req. 105 | 설명]",
+     "detail": "같은 사실로 판정된 칸인데 새 값 12시간이(가) 없음"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 8 | 설명]",
+     "detail": "옛 값 24시간과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 8 | 기준#p1]",
+     "detail": "옛 값 24시간과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "issues": 2,
+   "real_issues": 2,
+   "by_type": {
+    "V6b": 2
+   },
+   "edits": 5,
+   "exec_errors": 0,
+   "tokens": 6913,
+   "sites": [
+    "[MDSR | 3.4 일반적 제한 | 본문#p7]",
+    "[MDSR | Req. 105 | 기준#p1]",
+    "[MDSR | Req. 105 | 설명]",
+    "[MDSR | Req. 7 | 기준#p1]",
+    "[MDSR | Req. 7 | 설명]"
+   ],
+   "issue_list": [
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 8 | 설명]",
+     "detail": "옛 값 24시간과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 8 | 기준#p1]",
+     "detail": "옛 값 24시간과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "issues": 2,
+   "real_issues": 2,
+   "by_type": {
+    "V6b": 2
+   },
+   "edits": 5,
+   "tokens": 9784,
+   "unchanged": true
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_49/input/MDSR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_49/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_49/round0/MDSR.docx",
+  "work/cascade_full/T1_49/round1/MDSR.docx",
+  "work/cascade_full/T1_49/final/MDSR.docx"
+ ],
+ "violations": [],
+ "seconds": 132.888,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_49/final",
+  "final_issues": {
+   "V6b": 2
+  },
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | 3.4 일반적 제한 | 본문#p7]"
+    ],
+    "relevant": true,
+    "reason": "24 시간마다 자동 백업되는 내용이 포함되어 있어 변경 요청과 관련이 있다."
+   },
+   {
+    "id": 1,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 7 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "24시간 간격으로 백업하는 내용이 포함되어 있어 변경 요청과 관련이 있다."
+   },
+   {
+    "id": 2,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 7 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "백업 간격이 24시간으로 설정된 내용이 포함되어 있어 변경 요청과 관련이 있다."
+   },
+   {
+    "id": 3,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 8 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "24시간은 수면일기 기록과 관련된 것으로 백업 주기와 무관하다."
+   },
+   {
+    "id": 4,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 8 | 기준#p1]"
+    ],
+    "relevant": false,
+    "reason": "24시간은 수면일기 완료 기준과 관련된 것으로 백업 주기와 무관하다."
+   },
+   {
+    "id": 5,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 105 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "백업 주기 24시간이 명시되어 있어 변경 요청과 직접적으로 관련이 있다."
+   },
+   {
+    "id": 6,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 105 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "백업 주기 24시간이 명시되어 있어 변경 요청과 직접적으로 관련이 있다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_change",
+ "complexity": {
+  "n_docs": 1,
+  "n_cells": 384,
+  "doc_chars": 10788,
+  "doc_tokens": 5394,
+  "n_candidates": 7,
+  "n_relevant": 5,
+  "n_retrieved": 0,
+  "context_tokens": 3332,
+  "llm_calls": 4,
+  "rounds": 3,
+  "tokens_in": 8401,
+  "tokens_out": 1383,
+  "cost_usd": 0.0,
+  "seconds": 132.89
+ }
+}

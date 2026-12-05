@@ -1,0 +1,455 @@
+{
+ "case_id": "T3_50",
+ "config_hash": "6db5b2365786e711",
+ "stages": {
+  "graph": {
+   "cells": 975,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 3,
+   "doc_chars": 24729
+  },
+  "retrieval": {
+   "calls": 1,
+   "chunks": 10,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "저녁 점검 서버는 사용자가 제출한 저녁 점검 응답을 보관하여야 하며, 저녁 점검 기록을 정기 백업 대상에 포함하여야 한다.",
+   "clause_ids": [
+    "첨부3-UC-04-시험기준",
+    "첨부3-UC-07-시험기준",
+    "첨부3-RA-02-시험기준",
+    "첨부3-UC-04-세부요구사항",
+    "첨부3-UC-07-시험방법",
+    "첨부4-p16-c5",
+    "첨부3-SI-04-시험기준",
+    "첨부4-p12-c3",
+    "첨부5-p15-c1",
+    "첨부3-SI-04-시험방법"
+   ]
+  },
+  "locator": {
+   "context_chars": 11379,
+   "candidates": 64,
+   "units": 27,
+   "relevant": 14,
+   "by_kind": {
+    "insert": 10,
+    "link": 4
+   }
+  },
+  "editor": {
+   "context_chars": 5332,
+   "exec_errors": 0,
+   "targets": 7,
+   "structural": 7,
+   "edits": 14
+  }
+ },
+ "llm_calls": 2,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 6979,
+   "tokens_out": 1370,
+   "seconds": 141.363,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 3383,
+   "tokens_out": 466,
+   "seconds": 47.033,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 10362,
+ "tokens_out": 1836,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 14,
+   "exec_errors": 0,
+   "tokens": 12198,
+   "sites": [
+    "[MDDR | Req. 109 | 번호]",
+    "[MDDR | Req. 109 | 설계#p1]",
+    "[MDDR | Req. 109 | 설계#p2]",
+    "[MDDR | Req. 109 | 설계#p3]",
+    "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | Req. 109 | 기준#p1]",
+    "[MDSR | Req. 109 | 기준#p2]",
+    "[MDSR | Req. 109 | 목적]",
+    "[MDSR | Req. 109 | 번호]",
+    "[MDSR | Req. 109 | 설명]",
+    "[MDSR | Req. 109 | 제목]",
+    "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]",
+    "[XXCS | RA-02 | 해당 요구사항]",
+    "[XXCS | UC-05 | 해당 요구사항]"
+   ],
+   "issue_list": []
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T3_50/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T3_50/input/MDDR.docx",
+  "data/sleepcoach_v0.3.1/cases/T3_50/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T3_50/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T3_50/round0/MDSR.docx",
+  "work/cascade_full/T3_50/round0/MDDR.docx",
+  "work/cascade_full/T3_50/round0/XXCS.docx",
+  "work/cascade_full/T3_50/final/MDSR.docx",
+  "work/cascade_full/T3_50/final/MDDR.docx",
+  "work/cascade_full/T3_50/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 189.635,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T3_50/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "link",
+    "sec": "IA-01",
+    "sites": [
+     "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 사용자 식별 및 인증과 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 1,
+    "kind": "link",
+    "sec": "IA-02",
+    "sites": [
+     "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-02 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 계정 관리와 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 2,
+    "kind": "link",
+    "sec": "IA-03",
+    "sites": [
+     "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 식별정보 관리와 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 3,
+    "kind": "link",
+    "sec": "IA-04",
+    "sites": [
+     "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-04 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 인증정보 관리와 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 4,
+    "kind": "link",
+    "sec": "IA-05",
+    "sites": [
+     "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-05 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 비밀번호 강도 설정과 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 5,
+    "kind": "link",
+    "sec": "IA-06",
+    "sites": [
+     "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-06 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 인증정보에 대한 피드백과 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 6,
+    "kind": "link",
+    "sec": "IA-07",
+    "sites": [
+     "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-07 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 연속적인 로그인 시도 실패 시 로그인 제한과 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 7,
+    "kind": "link",
+    "sec": "IA-08",
+    "sites": [
+     "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | IA-08 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 시스템 사용 알림 메시지와 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 8,
+    "kind": "link",
+    "sec": "UC-01",
+    "sites": [
+     "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 권한 부여와 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 9,
+    "kind": "link",
+    "sec": "UC-03",
+    "sites": [
+     "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 세션 잠금과 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 10,
+    "kind": "link",
+    "sec": "UC-04",
+    "sites": [
+     "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-04 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 감사기록 생성과 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 11,
+    "kind": "link",
+    "sec": "UC-05",
+    "sites": [
+     "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-05 | 해당 요구사항]"
+    ],
+    "relevant": true,
+    "reason": "새로운 요구사항은 데이터 백업과 관련되어 있으며, 감사 처리 실패 대응과 백업 실패 시 대응이 관련될 수 있다."
+   },
+   {
+    "id": 12,
+    "kind": "link",
+    "sec": "UC-06",
+    "sites": [
+     "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | UC-06 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 타임스탬프와 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 13,
+    "kind": "link",
+    "sec": "SI-01",
+    "sites": [
+     "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 통신에 대한 무결성 보장과 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 14,
+    "kind": "link",
+    "sec": "SI-02",
+    "sites": [
+     "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-02 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 악성코드로부터 보호와 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 15,
+    "kind": "link",
+    "sec": "SI-03",
+    "sites": [
+     "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 보안 기능 검증과 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 16,
+    "kind": "link",
+    "sec": "SI-04",
+    "sites": [
+     "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-04 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 소프트웨어 및 정보에 대한 무결성 점검과 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 17,
+    "kind": "link",
+    "sec": "SI-05",
+    "sites": [
+     "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-05 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 입력값 검증과 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 18,
+    "kind": "link",
+    "sec": "SI-06",
+    "sites": [
+     "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-06 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 오류 시 사전 결정된 상태로 출력과 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 19,
+    "kind": "link",
+    "sec": "SI-07",
+    "sites": [
+     "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | SI-07 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 오류 처리와 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 20,
+    "kind": "link",
+    "sec": "DC-01",
+    "sites": [
+     "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | DC-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 정보에 대한 기밀성 보장과 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 21,
+    "kind": "link",
+    "sec": "DC-03",
+    "sites": [
+     "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | DC-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 안전한 암호화 사용과 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 22,
+    "kind": "link",
+    "sec": "TRE-01",
+    "sites": [
+     "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | TRE-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 감사로그에 대한 비인가된 접근 제한과 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 23,
+    "kind": "link",
+    "sec": "RA-01",
+    "sites": [
+     "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-01 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 서비스 거부 방지와 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 24,
+    "kind": "link",
+    "sec": "RA-02",
+    "sites": [
+     "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-02 | 해당 요구사항]"
+    ],
+    "relevant": true,
+    "reason": "새로운 요구사항은 데이터 백업과 관련되어 있으며, 해당 보안 항목 RA-02 '의료기기 백업'의 시험 대상이 된다."
+   },
+   {
+    "id": 25,
+    "kind": "link",
+    "sec": "RA-03",
+    "sites": [
+     "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-03 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 복구 및 재구성과 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   },
+   {
+    "id": 26,
+    "kind": "link",
+    "sec": "RA-04",
+    "sites": [
+     "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]",
+     "[XXCS | RA-04 | 해당 요구사항]"
+    ],
+    "relevant": false,
+    "reason": "새로운 요구사항은 네트워크 및 보안 구성 설정과 직접 관련되지 않으며, 해당 보안 항목의 시험 대상이 아니다."
+   }
+  ],
+  "anchors": {
+   "MDSR": "Req. 108",
+   "MDDR": "Req. 108"
+  },
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 3,
+  "n_cells": 975,
+  "doc_chars": 24729,
+  "doc_tokens": 12364,
+  "n_candidates": 64,
+  "n_relevant": 14,
+  "n_retrieved": 10,
+  "context_tokens": 10362,
+  "llm_calls": 2,
+  "rounds": 1,
+  "tokens_in": 10362,
+  "tokens_out": 1836,
+  "cost_usd": 0.0,
+  "seconds": 189.63
+ }
+}

@@ -1,0 +1,1 @@
+docs/index.rst 'Welcome to Flask'의 값을 contents.rst에서 contents.rst.inc(으)로 변경한다.

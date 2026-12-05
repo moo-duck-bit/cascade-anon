@@ -1,0 +1,937 @@
+{
+ "case_id": "T3_59",
+ "config_hash": "31fb367887edac80",
+ "stages": {
+  "graph": {
+   "cells": 547,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 2,
+   "doc_chars": 15802
+  },
+  "retrieval": {
+   "calls": 2,
+   "chunks": 10
+  },
+  "locator": {
+   "context_chars": 14100,
+   "candidates": 42,
+   "units": 32,
+   "relevant": 17
+  },
+  "editor": {
+   "context_chars": 8214,
+   "exec_errors": 0,
+   "targets": 12,
+   "structural": 5,
+   "edits": 17
+  }
+ },
+ "llm_calls": 4,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 7330,
+   "tokens_out": 1089,
+   "seconds": 120.96,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 3528,
+   "tokens_out": 469,
+   "seconds": 43.719,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 1258,
+   "tokens_out": 283,
+   "seconds": 25.708,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 1512,
+   "tokens_out": 347,
+   "seconds": 28.223,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 13628,
+ "tokens_out": 2188,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 12,
+   "exec_errors": 0,
+   "tokens": 12416,
+   "sites": [
+    "[MDDR | Req. 19 | 번호]",
+    "[MDDR | Req. 19 | 설계#p1]",
+    "[MDDR | Req. 19 | 설계#p2]",
+    "[MDDR | Req. 19 | 설계#p3]",
+    "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]",
+    "[MDSR | Req. 19 | 기준#p1]",
+    "[MDSR | Req. 19 | 기준#p2]",
+    "[MDSR | Req. 19 | 목적]",
+    "[MDSR | Req. 19 | 번호]",
+    "[MDSR | Req. 19 | 설명]",
+    "[MDSR | Req. 19 | 제목]"
+   ],
+   "issue_list": [],
+   "part": 0
+  },
+  {
+   "round": 0,
+   "issues": 0,
+   "real_issues": 0,
+   "by_type": {},
+   "edits": 5,
+   "exec_errors": 0,
+   "tokens": 15816,
+   "sites": [
+    "[MDDR | Req. 14 | 설계#p1]",
+    "[MDDR | Req. 9 | 설계#p2]",
+    "[MDSR | Req. 14 | 기준#p1]",
+    "[MDSR | Req. 9 | 기준#p2]",
+    "[MDSR | Req. 9 | 설명]"
+   ],
+   "issue_list": [],
+   "part": 1
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T3_59/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T3_59/input/MDDR.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T3_59/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T3_59/part0/round0/MDSR.docx",
+  "work/cascade_full/T3_59/part0/round0/MDDR.docx",
+  "work/cascade_full/T3_59/part1/round0/MDSR.docx",
+  "work/cascade_full/T3_59/part1/round0/MDDR.docx",
+  "work/cascade_full/T3_59/final/MDSR.docx",
+  "work/cascade_full/T3_59/final/MDDR.docx"
+ ],
+ "violations": [],
+ "seconds": 219.62,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T3_59/final",
+  "final_issues": {},
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "parts": [
+  {
+   "kind": "T3_add",
+   "stop_reason": "no_issues",
+   "stages": {
+    "retrieval": {
+     "calls": 1,
+     "chunks": 10,
+     "retriever": "hybrid",
+     "k": 10,
+     "query": "기록 내보내기 사용자는 자신의 수면 기록을 파일로 내보낼 수 있어야 하며, 내보내는 파일은 안전한 암호 방식으로 암호화되어야 한다.",
+     "clause_ids": [
+      "첨부3-p70-c1",
+      "첨부3-p69-c2",
+      "첨부3-DC-03-시험기준",
+      "첨부3-DC-01-시험방법",
+      "첨부3-UC-07-시험기준",
+      "첨부3-IA-04-세부요구사항",
+      "첨부3-RA-04-세부요구사항",
+      "첨부3-RA-03-시험기준",
+      "첨부3-p72-c1",
+      "첨부3-DC-03-세부요구사항"
+     ]
+    },
+    "locator": {
+     "context_chars": 11967,
+     "candidates": 37,
+     "units": 27,
+     "relevant": 12,
+     "by_kind": {
+      "insert": 10,
+      "link": 2
+     }
+    },
+    "editor": {
+     "context_chars": 5673,
+     "exec_errors": 0,
+     "targets": 7,
+     "structural": 5,
+     "edits": 12
+    }
+   },
+   "judgments": [
+    {
+     "id": 0,
+     "kind": "link",
+     "sec": "IA-01",
+     "sites": [
+      "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "사용자 식별 및 인증은 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 1,
+     "kind": "link",
+     "sec": "IA-02",
+     "sites": [
+      "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "계정 관리는 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 2,
+     "kind": "link",
+     "sec": "IA-03",
+     "sites": [
+      "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "식별정보 관리는 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 3,
+     "kind": "link",
+     "sec": "IA-04",
+     "sites": [
+      "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "인증정보 관리는 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 4,
+     "kind": "link",
+     "sec": "IA-05",
+     "sites": [
+      "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "비밀번호 강도 설정은 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 5,
+     "kind": "link",
+     "sec": "IA-06",
+     "sites": [
+      "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "인증정보에 대한 피드백은 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 6,
+     "kind": "link",
+     "sec": "IA-07",
+     "sites": [
+      "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "연속적인 로그인 시도 실패 시 로그인 제한은 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 7,
+     "kind": "link",
+     "sec": "IA-08",
+     "sites": [
+      "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "시스템 사용 알림 메시지는 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 8,
+     "kind": "link",
+     "sec": "UC-01",
+     "sites": [
+      "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "권한 부여는 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 9,
+     "kind": "link",
+     "sec": "UC-03",
+     "sites": [
+      "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "세션 잠금은 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 10,
+     "kind": "link",
+     "sec": "UC-04",
+     "sites": [
+      "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "감사기록 생성은 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 11,
+     "kind": "link",
+     "sec": "UC-05",
+     "sites": [
+      "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "감사 처리 실패 대응은 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 12,
+     "kind": "link",
+     "sec": "UC-06",
+     "sites": [
+      "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "타임스탬프는 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 13,
+     "kind": "link",
+     "sec": "SI-01",
+     "sites": [
+      "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "통신에 대한 무결성 보장은 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 14,
+     "kind": "link",
+     "sec": "SI-02",
+     "sites": [
+      "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "악성코드로부터 보호는 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 15,
+     "kind": "link",
+     "sec": "SI-03",
+     "sites": [
+      "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "보안 기능 검증은 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 16,
+     "kind": "link",
+     "sec": "SI-04",
+     "sites": [
+      "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "소프트웨어 및 정보에 대한 무결성 점검은 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 17,
+     "kind": "link",
+     "sec": "SI-05",
+     "sites": [
+      "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "입력값 검증은 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 18,
+     "kind": "link",
+     "sec": "SI-06",
+     "sites": [
+      "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "오류 시 사전 결정된 상태로 출력은 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 19,
+     "kind": "link",
+     "sec": "SI-07",
+     "sites": [
+      "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "오류 처리는 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 20,
+     "kind": "link",
+     "sec": "DC-01",
+     "sites": [
+      "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": true,
+     "reason": "정보에 대한 기밀성 보장은 암호화된 파일 내보내기와 직접적으로 관련됨"
+    },
+    {
+     "id": 21,
+     "kind": "link",
+     "sec": "DC-03",
+     "sites": [
+      "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": true,
+     "reason": "안전한 암호화 사용은 암호화된 파일 내보내기와 직접적으로 관련됨"
+    },
+    {
+     "id": 22,
+     "kind": "link",
+     "sec": "TRE-01",
+     "sites": [
+      "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "감사로그에 대한 비인가된 접근 제한은 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 23,
+     "kind": "link",
+     "sec": "RA-01",
+     "sites": [
+      "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "서비스 거부 방지는 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 24,
+     "kind": "link",
+     "sec": "RA-02",
+     "sites": [
+      "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "의료기기 백업은 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 25,
+     "kind": "link",
+     "sec": "RA-03",
+     "sites": [
+      "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "의료기기 복구 및 재구성은 데이터 내보내기 기능과 직접적인 관련이 없음"
+    },
+    {
+     "id": 26,
+     "kind": "link",
+     "sec": "RA-04",
+     "sites": [
+      "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]"
+     ],
+     "relevant": false,
+     "reason": "네트워크 및 보안 구성 설정은 데이터 내보내기 기능과 직접적인 관련이 없음"
+    }
+   ],
+   "anchors": {
+    "MDSR": "Req. 18",
+    "MDDR": "Req. 18"
+   },
+   "rule_info": {}
+  },
+  {
+   "kind": "T1",
+   "stop_reason": "no_issues",
+   "stages": {
+    "retrieval": {
+     "calls": 1,
+     "chunks": 0,
+     "retriever": "hybrid",
+     "k": 10,
+     "query": "",
+     "clause_ids": []
+    },
+    "locator": {
+     "context_chars": 2133,
+     "candidates": 5,
+     "units": 5,
+     "relevant": 5,
+     "by_kind": {
+      "origin": 2,
+      "value": 2,
+      "same_id": 1
+     }
+    },
+    "editor": {
+     "context_chars": 2541,
+     "exec_errors": 0,
+     "targets": 5,
+     "structural": 0,
+     "edits": 5
+    }
+   },
+   "judgments": [
+    {
+     "id": 0,
+     "kind": "origin",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 9 | 설명]"
+     ],
+     "relevant": true,
+     "reason": "칸 내용에 '기본 CBT 회기 알림 시각은 18:00'이 명시되어 있어 변경 요청과 동일한 사실을 포함한다."
+    },
+    {
+     "id": 1,
+     "kind": "origin",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 9 | 기준#p2]"
+     ],
+     "relevant": true,
+     "reason": "칸 내용에 '오후 6시'가 명시되어 있어 변경 요청의 '18:00'과 동일한 값을 포함한다."
+    },
+    {
+     "id": 2,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDSR | Req. 14 | 기준#p1]"
+     ],
+     "relevant": true,
+     "reason": "칸 내용에 '18시'가 명시되어 있어 변경 요청의 '18:00'과 동일한 값을 포함한다."
+    },
+    {
+     "id": 3,
+     "kind": "same_id",
+     "sec": "",
+     "sites": [
+      "[MDDR | Req. 9 | 설계#p2]"
+     ],
+     "relevant": true,
+     "reason": "칸 내용에 '18:00'이 명시되어 있어 변경 요청과 동일한 값을 포함한다."
+    },
+    {
+     "id": 4,
+     "kind": "value",
+     "sec": "",
+     "sites": [
+      "[MDDR | Req. 14 | 설계#p1]"
+     ],
+     "relevant": true,
+     "reason": "칸 내용에 '오후 6시'가 명시되어 있어 변경 요청의 '18:00'과 동일한 값을 포함한다."
+    }
+   ],
+   "anchors": {},
+   "rule_info": {}
+  }
+ ],
+ "merge": {
+  "conflicts": []
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "link",
+    "sec": "IA-01",
+    "sites": [
+     "[MDSR | IA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "사용자 식별 및 인증은 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 1,
+    "kind": "link",
+    "sec": "IA-02",
+    "sites": [
+     "[MDSR | IA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "계정 관리는 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 2,
+    "kind": "link",
+    "sec": "IA-03",
+    "sites": [
+     "[MDSR | IA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "식별정보 관리는 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 3,
+    "kind": "link",
+    "sec": "IA-04",
+    "sites": [
+     "[MDSR | IA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "인증정보 관리는 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 4,
+    "kind": "link",
+    "sec": "IA-05",
+    "sites": [
+     "[MDSR | IA-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "비밀번호 강도 설정은 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 5,
+    "kind": "link",
+    "sec": "IA-06",
+    "sites": [
+     "[MDSR | IA-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "인증정보에 대한 피드백은 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 6,
+    "kind": "link",
+    "sec": "IA-07",
+    "sites": [
+     "[MDSR | IA-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "연속적인 로그인 시도 실패 시 로그인 제한은 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 7,
+    "kind": "link",
+    "sec": "IA-08",
+    "sites": [
+     "[MDSR | IA-08 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "시스템 사용 알림 메시지는 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 8,
+    "kind": "link",
+    "sec": "UC-01",
+    "sites": [
+     "[MDSR | UC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "권한 부여는 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 9,
+    "kind": "link",
+    "sec": "UC-03",
+    "sites": [
+     "[MDSR | UC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "세션 잠금은 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 10,
+    "kind": "link",
+    "sec": "UC-04",
+    "sites": [
+     "[MDSR | UC-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "감사기록 생성은 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 11,
+    "kind": "link",
+    "sec": "UC-05",
+    "sites": [
+     "[MDSR | UC-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "감사 처리 실패 대응은 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 12,
+    "kind": "link",
+    "sec": "UC-06",
+    "sites": [
+     "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "타임스탬프는 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 13,
+    "kind": "link",
+    "sec": "SI-01",
+    "sites": [
+     "[MDSR | SI-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "통신에 대한 무결성 보장은 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 14,
+    "kind": "link",
+    "sec": "SI-02",
+    "sites": [
+     "[MDSR | SI-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "악성코드로부터 보호는 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 15,
+    "kind": "link",
+    "sec": "SI-03",
+    "sites": [
+     "[MDSR | SI-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "보안 기능 검증은 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 16,
+    "kind": "link",
+    "sec": "SI-04",
+    "sites": [
+     "[MDSR | SI-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "소프트웨어 및 정보에 대한 무결성 점검은 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 17,
+    "kind": "link",
+    "sec": "SI-05",
+    "sites": [
+     "[MDSR | SI-05 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "입력값 검증은 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 18,
+    "kind": "link",
+    "sec": "SI-06",
+    "sites": [
+     "[MDSR | SI-06 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "오류 시 사전 결정된 상태로 출력은 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 19,
+    "kind": "link",
+    "sec": "SI-07",
+    "sites": [
+     "[MDSR | SI-07 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "오류 처리는 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 20,
+    "kind": "link",
+    "sec": "DC-01",
+    "sites": [
+     "[MDSR | DC-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "정보에 대한 기밀성 보장은 암호화된 파일 내보내기와 직접적으로 관련됨",
+    "part": 0
+   },
+   {
+    "id": 21,
+    "kind": "link",
+    "sec": "DC-03",
+    "sites": [
+     "[MDSR | DC-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": true,
+    "reason": "안전한 암호화 사용은 암호화된 파일 내보내기와 직접적으로 관련됨",
+    "part": 0
+   },
+   {
+    "id": 22,
+    "kind": "link",
+    "sec": "TRE-01",
+    "sites": [
+     "[MDSR | TRE-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "감사로그에 대한 비인가된 접근 제한은 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 23,
+    "kind": "link",
+    "sec": "RA-01",
+    "sites": [
+     "[MDSR | RA-01 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "서비스 거부 방지는 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 24,
+    "kind": "link",
+    "sec": "RA-02",
+    "sites": [
+     "[MDSR | RA-02 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "의료기기 백업은 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 25,
+    "kind": "link",
+    "sec": "RA-03",
+    "sites": [
+     "[MDSR | RA-03 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "의료기기 복구 및 재구성은 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 26,
+    "kind": "link",
+    "sec": "RA-04",
+    "sites": [
+     "[MDSR | RA-04 | 소프트웨어 기능 요구사항 번호]"
+    ],
+    "relevant": false,
+    "reason": "네트워크 및 보안 구성 설정은 데이터 내보내기 기능과 직접적인 관련이 없음",
+    "part": 0
+   },
+   {
+    "id": 0,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 9 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "칸 내용에 '기본 CBT 회기 알림 시각은 18:00'이 명시되어 있어 변경 요청과 동일한 사실을 포함한다.",
+    "part": 1
+   },
+   {
+    "id": 1,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 9 | 기준#p2]"
+    ],
+    "relevant": true,
+    "reason": "칸 내용에 '오후 6시'가 명시되어 있어 변경 요청의 '18:00'과 동일한 값을 포함한다.",
+    "part": 1
+   },
+   {
+    "id": 2,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 14 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "칸 내용에 '18시'가 명시되어 있어 변경 요청의 '18:00'과 동일한 값을 포함한다.",
+    "part": 1
+   },
+   {
+    "id": 3,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 9 | 설계#p2]"
+    ],
+    "relevant": true,
+    "reason": "칸 내용에 '18:00'이 명시되어 있어 변경 요청과 동일한 값을 포함한다.",
+    "part": 1
+   },
+   {
+    "id": 4,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 14 | 설계#p1]"
+    ],
+    "relevant": true,
+    "reason": "칸 내용에 '오후 6시'가 명시되어 있어 변경 요청의 '18:00'과 동일한 값을 포함한다.",
+    "part": 1
+   }
+  ],
+  "anchors": {
+   "MDSR": "Req. 18",
+   "MDDR": "Req. 18"
+  },
+  "rule_info": {}
+ },
+ "stop_reason": "no_issues",
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 547,
+  "doc_chars": 15802,
+  "doc_tokens": 7901,
+  "n_candidates": 42,
+  "n_relevant": 17,
+  "n_retrieved": 10,
+  "context_tokens": 13628,
+  "llm_calls": 4,
+  "rounds": 2,
+  "tokens_in": 13628,
+  "tokens_out": 2188,
+  "cost_usd": 0.0,
+  "seconds": 219.62
+ }
+}

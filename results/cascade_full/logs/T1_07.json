@@ -1,0 +1,553 @@
+{
+ "case_id": "T1_07",
+ "config_hash": "31fb367887edac80",
+ "stages": {
+  "graph": {
+   "cells": 975,
+   "trace_edges": 94,
+   "value_keys": 40,
+   "n_docs": 3,
+   "doc_chars": 24729
+  },
+  "retrieval": {
+   "calls": 0,
+   "chunks": 0,
+   "retriever": "hybrid",
+   "k": 10,
+   "query": "",
+   "clause_ids": []
+  },
+  "locator": {
+   "context_chars": 7429,
+   "candidates": 29,
+   "units": 29,
+   "relevant": 10,
+   "by_kind": {
+    "value": 1,
+    "origin": 2,
+    "same_id": 2,
+    "trace": 5
+   }
+  },
+  "editor": {
+   "context_chars": 4111,
+   "exec_errors": 0,
+   "targets": 10,
+   "structural": 0,
+   "edits": 10
+  }
+ },
+ "llm_calls": 3,
+ "calls": [
+  {
+   "name": "locator",
+   "calls": 1,
+   "tokens_in": 4512,
+   "tokens_out": 1268,
+   "seconds": 120.997,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor",
+   "calls": 1,
+   "tokens_in": 2584,
+   "tokens_out": 748,
+   "seconds": 70.68,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "editor_r1",
+   "calls": 1,
+   "tokens_in": 5863,
+   "tokens_out": 682,
+   "seconds": 66.097,
+   "format_retry": false,
+   "truncated": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "tokens_in": 12959,
+ "tokens_out": 2698,
+ "cost_usd": 0.0,
+ "rounds": [
+  {
+   "round": 0,
+   "issues": 19,
+   "real_issues": 19,
+   "by_type": {
+    "V6b": 19
+   },
+   "edits": 10,
+   "exec_errors": 0,
+   "tokens": 9112,
+   "sites": [
+    "[MDDR | Req. 2 | 설계#p1]",
+    "[MDDR | Req. 2 | 설계#p2]",
+    "[MDSR | 3.4 일반적 제한 | 본문#p1]",
+    "[MDSR | Req. 2 | 기준#p1]",
+    "[MDSR | Req. 2 | 설명]",
+    "[XXCS | IA-02 | 시험방법#p1]",
+    "[XXCS | IA-02 | 확인결과#p1]",
+    "[XXCS | IA-06 | 시험방법#p2]",
+    "[XXCS | IA-06 | 확인결과#p2]",
+    "[XXCS | IA-06 | 확인결과#p3]"
+   ],
+   "issue_list": [
+    {
+     "type": "V6b",
+     "site": "[MDSR | 3.4 일반적 제한 | 본문#p2]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 3 | 설명]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 3 | 기준#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 3 | 기준#p2]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDSR | Req. 14 | 기준#p2]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDDR | Req. 3 | 설계#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDDR | Req. 3 | 설계#p2]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDDR | Req. 3 | 설계#p3]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[MDDR | Req. 14 | 설계#p2]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | UC-03 | 시험방법#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | UC-03 | 시험방법#p2]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | UC-03 | 확인결과#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | UC-03 | 확인결과#p2]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | UC-06 | 시험방법#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | UC-06 | 시험방법#p2]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | UC-06 | 시험방법#p3]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | UC-06 | 확인결과#p1]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | UC-06 | 확인결과#p2]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    },
+    {
+     "type": "V6b",
+     "site": "[XXCS | UC-06 | 확인결과#p3]",
+     "detail": "옛 값 15분과(와) 같은 값이 있는 칸: 같은 사실인지 확인"
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "issues": 19,
+   "real_issues": 19,
+   "by_type": {
+    "V6b": 19
+   },
+   "edits": 10,
+   "tokens": 15657,
+   "unchanged": true
+  }
+ ],
+ "files_read": [
+  "data/sleepcoach_v0.3.1/cases/T1_07/input/MDSR.docx",
+  "data/sleepcoach_v0.3.1/cases/T1_07/input/MDDR.docx",
+  "data/sleepcoach_v0.3.1/cases/T1_07/input/XXCS.docx",
+  "src/cascade/domain_packs/ec_sw/rules_table.yaml",
+  "data/sleepcoach_v0.3.1/cases/T1_07/input/request.txt",
+  "data/regulation_corpus/regs.jsonl",
+  "data/regulation_corpus/regs.sha256",
+  "data/regulation_corpus/cache/bge-m3_b591b760d35e.jsonl",
+  "src/cascade/prompts/locator_v2.txt",
+  "src/cascade/prompts/editor_ops_v1.txt",
+  "work/cascade_full/T1_07/round0/MDSR.docx",
+  "work/cascade_full/T1_07/round0/MDDR.docx",
+  "work/cascade_full/T1_07/round0/XXCS.docx",
+  "work/cascade_full/T1_07/final/MDSR.docx",
+  "work/cascade_full/T1_07/final/MDDR.docx",
+  "work/cascade_full/T1_07/final/XXCS.docx"
+ ],
+ "violations": [],
+ "seconds": 260.537,
+ "gate": {
+  "rolled_back": [],
+  "approved": true,
+  "fingerprint_ok": true,
+  "final_dir": "work/cascade_full/T1_07/final",
+  "final_issues": {
+   "V6b": 19
+  },
+  "structural_deficit": 0,
+  "consistency_regression": 0
+ },
+ "locator": {
+  "judgments": [
+   {
+    "id": 0,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | 3.4 일반적 제한 | 본문#p1]"
+    ],
+    "relevant": true,
+    "reason": "계정 잠금 시간인 '십오 분'이 명시되어 있으며, 변경 요청과 동일한 사실을 다룬다."
+   },
+   {
+    "id": 1,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | 3.4 일반적 제한 | 본문#p2]"
+    ],
+    "relevant": false,
+    "reason": "세션 종료 시간을 나타내며, 계정 잠금 시간과는 다른 사실이다."
+   },
+   {
+    "id": 2,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 2 | 설명]"
+    ],
+    "relevant": true,
+    "reason": "계정 잠금 시간인 '15분'이 명시되어 있으며, 변경 요청과 동일한 사실을 다룬다."
+   },
+   {
+    "id": 3,
+    "kind": "origin",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 2 | 기준#p1]"
+    ],
+    "relevant": true,
+    "reason": "계정 잠금 시간인 '15 분'이 명시되어 있으며, 변경 요청과 동일한 사실을 다룬다."
+   },
+   {
+    "id": 4,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 3 | 설명]"
+    ],
+    "relevant": false,
+    "reason": "세션 종료 시간을 나타내며, 계정 잠금 시간과는 다른 사실이다."
+   },
+   {
+    "id": 5,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 3 | 기준#p1]"
+    ],
+    "relevant": false,
+    "reason": "세션 종료 시간을 나타내며, 계정 잠금 시간과는 다른 사실이다."
+   },
+   {
+    "id": 6,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 3 | 기준#p2]"
+    ],
+    "relevant": false,
+    "reason": "세션 종료 15 분 전 안내를 나타내며, 계정 잠금 시간과는 다른 사실이다."
+   },
+   {
+    "id": 7,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDSR | Req. 14 | 기준#p2]"
+    ],
+    "relevant": false,
+    "reason": "알림 반복 간격을 나타내며, 계정 잠금 시간과는 다른 사실이다."
+   },
+   {
+    "id": 8,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 2 | 설계#p1]"
+    ],
+    "relevant": true,
+    "reason": "계정 잠금 시간인 '15분'이 명시되어 있으며, 변경 요청과 동일한 사실을 다룬다."
+   },
+   {
+    "id": 9,
+    "kind": "same_id",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 2 | 설계#p2]"
+    ],
+    "relevant": true,
+    "reason": "계정 잠금 시간인 '15 분'이 명시되어 있으며, 변경 요청과 동일한 사실을 다룬다."
+   },
+   {
+    "id": 10,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 3 | 설계#p1]"
+    ],
+    "relevant": false,
+    "reason": "세션 종료 시간을 나타내며, 계정 잠금 시간과는 다른 사실이다."
+   },
+   {
+    "id": 11,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 3 | 설계#p2]"
+    ],
+    "relevant": false,
+    "reason": "의료진 대시보드 세션 종료 시간을 나타내며, 계정 잠금 시간과는 다른 사실이다."
+   },
+   {
+    "id": 12,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 3 | 설계#p3]"
+    ],
+    "relevant": false,
+    "reason": "세션 잠금 해제 안내 시간을 나타내며, 계정 잠금 시간과는 다른 사실이다."
+   },
+   {
+    "id": 13,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[MDDR | Req. 14 | 설계#p2]"
+    ],
+    "relevant": false,
+    "reason": "알림 반복 간격을 나타내며, 계정 잠금 시간과는 다른 사실이다."
+   },
+   {
+    "id": 14,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-02 | 시험방법#p1]"
+    ],
+    "relevant": true,
+    "reason": "계정 잠금 시간을 시험 조건으로 다루며, 변경 요청과 동일한 사실을 다룬다."
+   },
+   {
+    "id": 15,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-02 | 확인결과#p1]"
+    ],
+    "relevant": true,
+    "reason": "계정 잠금 시간을 시험 결과로 다루며, 변경 요청과 동일한 사실을 다룬다."
+   },
+   {
+    "id": 16,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-06 | 시험방법#p2]"
+    ],
+    "relevant": true,
+    "reason": "계정 잠금 시간을 시험 조건으로 다루며, 변경 요청과 동일한 사실을 다룬다."
+   },
+   {
+    "id": 17,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-06 | 확인결과#p2]"
+    ],
+    "relevant": true,
+    "reason": "계정 잠금 시간을 시험 결과로 다루며, 변경 요청과 동일한 사실을 다룬다."
+   },
+   {
+    "id": 18,
+    "kind": "trace",
+    "sec": "",
+    "sites": [
+     "[XXCS | IA-06 | 확인결과#p3]"
+    ],
+    "relevant": true,
+    "reason": "계정 잠금 시간을 시험 결과로 다루며, 변경 요청과 동일한 사실을 다룬다."
+   },
+   {
+    "id": 19,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-03 | 시험방법#p1]"
+    ],
+    "relevant": false,
+    "reason": "세션 종료 시간을 나타내며, 계정 잠금 시간과는 다른 사실이다."
+   },
+   {
+    "id": 20,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-03 | 시험방법#p2]"
+    ],
+    "relevant": false,
+    "reason": "의료진 대시보드 세션 종료 시간을 나타내며, 계정 잠금 시간과는 다른 사실이다."
+   },
+   {
+    "id": 21,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-03 | 확인결과#p1]"
+    ],
+    "relevant": false,
+    "reason": "세션 종료 시간을 나타내며, 계정 잠금 시간과는 다른 사실이다."
+   },
+   {
+    "id": 22,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-03 | 확인결과#p2]"
+    ],
+    "relevant": false,
+    "reason": "의료진 대시보드 세션 종료 시간을 나타내며, 계정 잠금 시간과는 다른 사실이다."
+   },
+   {
+    "id": 23,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-06 | 시험방법#p1]"
+    ],
+    "relevant": false,
+    "reason": "타임스탬프 기반 세션 종료 시간을 나타내며, 계정 잠금 시간과는 다른 사실이다."
+   },
+   {
+    "id": 24,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-06 | 시험방법#p2]"
+    ],
+    "relevant": false,
+    "reason": "잠금 해제 안내 시간을 나타내며, 계정 잠금 시간과는 다른 사실이다."
+   },
+   {
+    "id": 25,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-06 | 시험방법#p3]"
+    ],
+    "relevant": false,
+    "reason": "의료진 대시보드 세션 종료 시간을 나타내며, 계정 잠금 시간과는 다른 사실이다."
+   },
+   {
+    "id": 26,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-06 | 확인결과#p1]"
+    ],
+    "relevant": false,
+    "reason": "타임스탬프 기반 세션 종료 시간을 나타내며, 계정 잠금 시간과는 다른 사실이다."
+   },
+   {
+    "id": 27,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-06 | 확인결과#p2]"
+    ],
+    "relevant": false,
+    "reason": "잠금 해제 안내 시간을 나타내며, 계정 잠금 시간과는 다른 사실이다."
+   },
+   {
+    "id": 28,
+    "kind": "value",
+    "sec": "",
+    "sites": [
+     "[XXCS | UC-06 | 확인결과#p3]"
+    ],
+    "relevant": false,
+    "reason": "의료진 대시보드 세션 종료 시간을 나타내며, 계정 잠금 시간과는 다른 사실이다."
+   }
+  ],
+  "anchors": {},
+  "rule_info": {}
+ },
+ "stop_reason": "no_change",
+ "complexity": {
+  "n_docs": 3,
+  "n_cells": 975,
+  "doc_chars": 24729,
+  "doc_tokens": 12364,
+  "n_candidates": 29,
+  "n_relevant": 10,
+  "n_retrieved": 0,
+  "context_tokens": 7096,
+  "llm_calls": 3,
+  "rounds": 2,
+  "tokens_in": 12959,
+  "tokens_out": 2698,
+  "cost_usd": 0.0,
+  "seconds": 260.52
+ }
+}

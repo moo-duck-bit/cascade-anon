@@ -1,0 +1,1 @@
+docs/deploying/fastcgi.rst 'Debugging'의 값을 http://cherokee-project.com/에서 https://cherokee-project.com/(으)로 변경한다.

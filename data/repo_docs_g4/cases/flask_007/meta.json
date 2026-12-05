@@ -1,0 +1,24 @@
+{
+ "case_id": "flask_007",
+ "repo": "flask",
+ "sha": "d8259eb11900285af9b80b0fa47f841174c054e3",
+ "parent": "38b4c1e19b50494cfcdc9332899e09b7fed34979",
+ "cover": 0.963,
+ "files_changed": [
+  "docs/design.rst",
+  "docs/patterns/streaming.rst",
+  "docs/patterns/wtforms.rst",
+  "docs/quickstart.rst",
+  "docs/templating.rst",
+  "docs/web-security.rst"
+ ],
+ "inputs": [
+  "docs/design.rst",
+  "docs/patterns/streaming.rst",
+  "docs/patterns/wtforms.rst",
+  "docs/quickstart.rst",
+  "docs/templating.rst",
+  "docs/web-security.rst",
+  "docs/tutorial/install.rst"
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "case_id": "T3_67",
+ "case_type": "T3",
+ "method": "cascade_full",
+ "model": "qwen3-32b",
+ "config_hash": "cf2f33ed5676d2ba",
+ "seed": 20261103,
+ "propagation_type": "structural_add+constraint",
+ "edits": [
+  {
+   "site": "[MDSR | Req. 19 | 번호]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "번호",
+   "new_text": "Req. 19",
+   "op": "insert",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 제목]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "제목",
+   "new_text": "목표 달성 표시",
+   "op": "insert",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | UC-06 | 소프트웨어 기능 요구사항 번호]",
+   "doc": "MDSR",
+   "item": "UC-06",
+   "field": "소프트웨어 기능 요구사항 번호",
+   "new_text": "Req. 3, Req. 6, Req. 8, Req. 19, Req. 106",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | UC-06 | 해당 요구사항]",
+   "doc": "XXCS",
+   "item": "UC-06",
+   "field": "해당 요구사항",
+   "new_text": "Req. 3, Req. 6, Req. 8, Req. 19, Req. 106",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 설명]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "설명",
+   "new_text": "앱은 사용자가 수면 목표를 달성한 날을 표시하여야 하며, 달성 일시를 기기 시각 기준의 타임스탬프로 저장하여야 한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 목적]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "목적",
+   "new_text": "사용자가 수면 목표 달성 여부를 시각적으로 확인할 수 있도록 하며, 달성 일시를 정확히 기록하여 추후 분석 및 보고에 활용한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 기준#p1]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "기준#p1",
+   "new_text": "앱은 사용자가 설정한 수면 목표 달성 여부를 표시하여야 한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[MDSR | Req. 19 | 기준#p2]",
+   "doc": "MDSR",
+   "item": "Req. 19",
+   "field": "기준#p2",
+   "new_text": "달성 일시는 기기 시각 기준의 타임스탬프로 저장하여야 하며, 타임스탬프는 날짜 및 시간을 포함하여야 한다.",
+   "op": "insert",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | UC-02 | 체크리스트 적용 여부]",
+   "doc": "XXCS",
+   "item": "UC-02",
+   "field": "체크리스트 적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | UC-02 | 적용 여부]",
+   "doc": "XXCS",
+   "item": "UC-02",
+   "field": "적용 여부",
+   "new_text": "적용",
+   "op": "modify",
+   "source": "rule"
+  },
+  {
+   "site": "[XXCS | UC-02 | 체크리스트 입증 방법]",
+   "doc": "XXCS",
+   "item": "UC-02",
+   "field": "체크리스트 입증 방법",
+   "new_text": "의료기기 설계 문서, 사용자 설명서 등에서 정의된 모바일 코드 사용 통제 기능에 대해 정상 동작하는지 확인한다.",
+   "op": "modify",
+   "source": "llm"
+  },
+  {
+   "site": "[XXCS | UC-02 | 판정]",
+   "doc": "XXCS",
+   "item": "UC-02",
+   "field": "판정",
+   "new_text": "시험 예정",
+   "op": "modify",
+   "source": "llm"
+  }
+ ],
+ "parse_ok": true,
+ "truncated": false,
+ "error": null,
+ "stop_reason": "no_issues+max_rounds",
+ "changes": [
+  "T3_add",
+  "T2"
+ ],
+ "complexity": {
+  "n_docs": 2,
+  "n_cells": 812,
+  "doc_chars": 19715,
+  "doc_tokens": 9857,
+  "n_candidates": 66,
+  "n_relevant": 12,
+  "n_retrieved": 20,
+  "context_tokens": 13000,
+  "llm_calls": 7,
+  "rounds": 5,
+  "tokens_in": 21791,
+  "tokens_out": 2119,
+  "cost_usd": 0.0,
+  "seconds": 893.86
+ },
+ "n_pred": 12,
+ "input_tokens": 21791,
+ "output_tokens": 2119,
+ "n_calls": 7,
+ "exec_errors": 5,
+ "cost_usd": 0.0,
+ "seconds": 893.86,
+ "log_path": "logs/T3_67.json",
+ "rounds": 5,
+ "format_retry": false
+}

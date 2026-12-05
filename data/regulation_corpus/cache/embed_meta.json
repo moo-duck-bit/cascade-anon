@@ -1,0 +1,6 @@
+{
+ "model": "BAAI/bge-m3",
+ "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+ "corpus_sha256": "b591b760d35ee0a7f7c1a114218ee1214319859da993652555e4752513889c94",
+ "n": 495
+}
